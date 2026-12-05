@@ -14,6 +14,10 @@ local GGData = require( "lib.GGData" )
 local M = {}
 
 M.NYHETER = {
+	{ nr = 3, dato = "2026-12-05", linjer = {
+		"Back to the original hand-drawn look.",
+		"Lighter images, so the game runs smoother on phones (level 1 and the menu most of all).",
+	} },
 	{ nr = 2, dato = "2026-09-29", linjer = {
 		"Worm athletics is now on flat ground. Find the technique to move and jump!",
 		"100 m: a short tap when the head is at the back of the ring keeps the worm going.",
