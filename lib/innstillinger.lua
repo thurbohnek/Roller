@@ -27,70 +27,7 @@ function M.byttLyd()
 	data.lyd = not M.lydPaa()
 	data:save()
 	M.brukLyd()
-	require( "lib.lyd" ).oppdaterBakgrunn()
-	-- Musikken: "av", "mix" eller id-en til et spor (lib/lyd.lua M.SPOR).
--- Standard er "critters". (Fram til 2026-10-29 var det bare av/på i
--- data.musikk; false der betyr av.)
-function M.musikkValg()
-	if data.musikkValg then return data.musikkValg end
-	if data.musikk == false then return "av" end
-	return "critters"
-end
-
-function M.musikkPaa()
-	return M.musikkValg() ~= "av"
-end
-
-function M.settMusikk( valg )
-	data.musikkValg = valg
-	data:save()
-	require( "lib.lyd" ).oppdaterBakgrunn()
-end
-
--- Naturlydene i bakgrunnen (vind, fugler, drypp), av/på for seg.
-function M.naturPaa()
-	return data.natur ~= false
-end
-
-function M.byttNatur()
-	data.natur = not M.naturPaa()
-	data:save()
-	require( "lib.lyd" ).oppdaterBakgrunn()
-	return M.naturPaa()
-end
-
-return M.lydPaa()
-end
-
--- Musikken: "av", "mix" eller id-en til et spor (lib/lyd.lua M.SPOR).
--- Standard er "critters". (Fram til 2026-10-29 var det bare av/på i
--- data.musikk; false der betyr av.)
-function M.musikkValg()
-	if data.musikkValg then return data.musikkValg end
-	if data.musikk == false then return "av" end
-	return "critters"
-end
-
-function M.musikkPaa()
-	return M.musikkValg() ~= "av"
-end
-
-function M.settMusikk( valg )
-	data.musikkValg = valg
-	data:save()
-	require( "lib.lyd" ).oppdaterBakgrunn()
-end
-
--- Naturlydene i bakgrunnen (vind, fugler, drypp), av/på for seg.
-function M.naturPaa()
-	return data.natur ~= false
-end
-
-function M.byttNatur()
-	data.natur = not M.naturPaa()
-	data:save()
-	require( "lib.lyd" ).oppdaterBakgrunn()
-	return M.naturPaa()
+	return M.lydPaa()
 end
 
 return M

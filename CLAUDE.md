@@ -36,9 +36,13 @@
   ny versjon er klar kommer av seg selv (`lib/oppdatering.lua` sjekker
   `versjon.txt` som byggingen legger ut).
 
-- **Alt grensesnitt bygges med `lib/ui.lua`** (farger, skrift, knapper,
-  paneler, ikoner), og nye ikoner og bakgrunner tegnes i
-  `Util/grafikk/lag_ui.py`, så stilen er lik overalt.
+- **Spillet skal se hjemmelaget ut, slik Mathias har tegnet det.**
+  Banene, bakgrunnene, marken og menyene er hans egne tegninger, og
+  bevegelsen til marken har han finjustert selv. Ikke tegn om grafikk,
+  bytt stil eller endre hvordan marken beveger seg uten at han ber om
+  det. Bygg videre på det som er, og gjør det så jevnt og smooth som
+  mulig. (Et redesign i 2026-10 ble tatt bort igjen 2026-12-05; det
+  ligger i grenen `redesign-2026-10`.)
 
 Se `KODEBASE.md` for hvordan koden henger sammen og `SPILLIDE.md` for
 spillideen.

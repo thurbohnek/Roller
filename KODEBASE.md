@@ -1007,162 +1007,6 @@ fra før denne datoen er historikk.
   svarer med feil. Et bygg feilet 2026-09-29 fordi nedlastingen ga 92
   byte.
 
-## Ny grafisk stil, fase 1 (2026-10-28)
-
-Backup før redesignet: grenen `backup-for-redesign-2026-10-28` på GitHub.
-
-Stilen er en blanding av lys eng (bane 1-2) og varm jordhule (bane 3-9 og
-menyene, som ligger i markens hjem under bakken). Valgt av Mathias etter
-skisser av tre stiler.
-
-- **`lib/ui.lua`** er det felles grafiske systemet: farger (`ui.F`),
-  knappefarger (`ui.KNAPP`), skrifta Fredoka (`Fredoka-*.ttf`, lisens i
-  `OFL-Fredoka.txt`), `ui.tekst`, `ui.tittel`, `ui.knapp`, `ui.rundKnapp`,
-  `ui.pille`, `ui.panel`, `ui.hinne`, `ui.ikon`, `ui.bakgrunn`, `ui.inn`
-  og `ui.sprett`. Alt nytt grensesnitt bygges med disse.
-- **`Util/grafikk/lag_ui.py`** tegner ikonene i `ui/` (128 px, vist i 64
-  eller mindre), `pauseknapp.png` og bakgrunnene `ui/hjem_bg.jpg` og
-  `ui/banevalg_bg.jpg`. Bakgrunnene er 1200 x 720 enheter med innholdet
-  (960 x 540) i midten, så de dekker 4:3 til 20:9 uten skalering.
-  Rommene i hjemmet og stoppene i banevalget står både i skriptet og i
-  Lua-scenene, og må endres begge steder.
-- **Scener:** `scenes/hjem.lua` (ny meny; `gotomenu` går hit),
-  `scenes/banevalg.lua` (erstatter rutenettet i `chooselevel`;
-  `gotochooselevel` går hit), `scenes/fullfort.lua` (overlay når målet
-  nås, i stedet for `gotonextlevel` direkte), og nye utgaver av
-  `pausemenu1`, `dodmenu1`, `adoffer`, `innstillinger` og `minispill`.
-  Spillereglene er de samme: å forlate en bane fra pause eller død koster
-  ett forsøk (`lib/navigasjon.lua` `forlatBane`).
-- **Under spill:** `lib/hud.lua` lager en gruppe i banegruppa som regner
-  seg tilbake fra 0,6-skaleringen hvert bilde. Banepille øverst til
-  venstre, forsøk (`lib/liv.lua`) og pauseknapp øverst til høyre.
-  Banefilene kaller `hud.pauseKnapp( knapp1 )`; `camera:add( knapp1, 2 )`
-  er kommentert bort i bane 1 og 5-9.
-- **`lib/framgang.lua`**: dråper (pengene), reddede unger per bane,
-  fullførte baner og daglig gave (20, 30, 40, 60, 80, 100, 150 dråper,
-  dag 1-7 på rad). `lm.unlockNextLevel()` registrerer fullført bane.
-- **`lib/lasting.lua`**: lasteskjerm for `gotomenu`, `gotoretry`,
-  `gotolevel1`, `gotochooselevel` og `gotonextlevel`.
-- `build.settings` holder `Util/`, `*.md` og `*.py` utenfor spillet.
-
-**Rettet underveis:** en ny spiller fikk krasj første gang et mål ble
-nådd, fordi `levelInfo.locked` bare ble laget av det gamle banevalget.
-
-**Ikke brukt lenger** (slettes når fase 2 er ferdig): `scenes/menu.lua`,
-`scenes/chooselevel.lua`, `scenes/kontroller.lua` og de gamle
-knappebildene (`pausemenu*.png`, `knapp_*.png`, `*knapp.png` unntatt
-`pauseknapp.png`).
-
-## Ny grafisk stil, fase 2 og 3 (2026-10-28)
-
-**Banegrafikken** lages av verktøy i `Util/grafikk/` (kjøres med en
-Python som har PIL, numpy, scipy og lupa, her `python3.13`):
-
-- `lag_baner.py [N ...] [--ny-maske]` maler `levelN/1-4.png` på nytt.
-  Formen hentes fra `Util/grafikk/masker/levelN_K.png` (0 luft, 1 bakke,
-  2 is), som ble laget fra de gamle flisbildene og kollisjonsformene i
-  `lib/shapedefs*.lua`: bakke er det som både var tegnet og ligger
-  innenfor 12 px av kollisjonen, pluss selve kollisjonen; is er der
-  kollisjonen har friksjon under 1 (is = 0,05). Pynt uten kollisjon er
-  tatt bort, så det man ser er det man kolliderer med. Bane 1-2: gress og
-  lys jord. Bane 3-9: lyskant på toppen og jord som blir kaldere og
-  mørkere nedover. Lages bane 5-9 på nytt med `hule.py`, kjør
-  `lag_baner.py N --ny-maske` etterpå. Bane 1 sine fliser var lagret i
-  dobbel størrelse og er nå 3840x2351 som de andre (visningen er lik).
-- `lag_bakgrunn.py` lager `background/baneN_1/2/3.png` (stripene i lag
-  3-5, samme bånd for grotta som før) og `baneN_bunn.jpg` (lag 6).
-  Banefilene peker på disse; de gamle `back_cave*`/`dirt1` er slettet.
-- `lag_mark.py` lager marken (`hale.png`, `del1.png`, `hode.png` i roten
-  er standarddrakten) og alle drakter i `mark/<drakt>/` og hatter i
-  `mark/hatt_<navn>.png`. Samme visningsstørrelse som før; fysikken er
-  ikke rørt.
-- `lag_samling.py` lager `lib/samleN.lua`: en "kule" følger toppen av
-  bakken fra startpunktet til målet (hopper over kløfter og fall), og
-  dråpene legges langs veien med 330 enheters mellomrom, ungene litt
-  høyere ved 30, 62 og 90 % av veien. Posisjonene er regnet fra sentrum
-  av flis 1, så de følger teststart. `--vis` lager et kontrollbilde.
-- `lib/morke.lua`: ingen mørke i bane 1-2, svakere i resten.
-
-**Samling i banen:** `lib/samling.lua`, kalt fra banefilene rett etter
-`morke`. Ingen fysikk: hvert bilde måles avstanden fra leddene i marken
-til tingene i nærheten. Dråper lagres fortløpende (til disk høyst én gang
-i sekundet), unger med en gang. HUD-raden under banenavnet viser dråper
-fra runden og de tre ungeplassene. `scenes/fullfort.lua` viser dråpene
-fra runden og gir 25 dråper første gang en bane klares
-(`framgang.taBonus`).
-
-**Butikken:** `lib/oppgradering.lua` (data, priser, valg) og
-`scenes/butikk.lua`. Evnene endrer ikke fysikken: magnet (dråper fanges
-1,6/2,2 ganger lenger unna), flaks (1/6 eller 1/3 av dråpene teller
-dobbelt) og radar (pil ved marken mot nærmeste unge som mangler). Drakt
-og hatt brukes i banene (`oppgradering.drakt( "hale.png" )`,
-`oppgradering.settPaaHatt( camera, del9 )`) og i Worm athletics
-(`lib/markfysikk.lua`).
-
-**Oppdrag:** `lib/oppdrag.lua` trekker tre oppdrag per uke (mandag, likt
-for alle), og spillet melder hendelser (`draape`, `unge`, `bane`,
-`sport`, `gave`). `scenes/oppdrag.lua` viser dem og deler ut dråpene.
-Hjemmet viser et rødt merke når et oppdrag er klart.
-
-**Blader i stedet for dråper (2026-10-28, etter Mathias):** pengene er
-blader (meitemark drar blader ned i gangene sine). Ikon `ui/blad.png` og
-`ui/blad_gull.png` (verdt 5) fra `lag_ui.py`. I koden og lagringen heter
-det fortsatt `draaper`/`draape`, så gamle lagringer virker.
-`lib/samleN.lua` har nå `blader = { { x, y, verdi }, ... }`, lagt i
-mønstre av `lag_samling.py`: buer over hoppene, rekker (flate, bølge,
-stigende) med varierende avstand, klaser i søkk og gylne blader høyt over
-de to lengste hoppene. Unge 1 i et søkk tidlig, unge 2 i toppen av en
-hoppbue midt i banen, unge 3 høyt mot slutten. Funne unger følger etter
-marken resten av banen (bare grafikk).
-
-**Sjekkpunkter (2026-10-29):** `lib/sjekkpunkt.lua`. `lag_samling.py`
-velger opptil 3 per bane, litt før lange hopp (≥ 250 enheter) og store
-fall, på en flate der hele marken får plass. Posisjonene står i
-`lib/samleN.lua` (`sjekkpunkter`). Marken må starte i (0, 0), så hele
-banen flyttes: bane 1-4 trekker `SJ` (fra `sjekkpunkt.forskyvning`) fra
-flis 1, målet og dødslinja; bane 5-9 gjør det i `lib/teststart.lua`
-(sjekkpunkt går foran teststart). Flagget tegnes og sjekkes i
-`lib/samling.lua`. Sjekkpunktet huskes bare i minnet og nullstilles når
-banen klares, når den velges i banevalget og i hjemmet.
-
-**Pynt (2026-10-29):** blomster, gress, sopp, krystaller og stein
-(`ui/pynt/`, tegnet i `lag_ui.py`), plassert langs veien av
-`lag_samling.py` (`pynt` i `samleN.lua`) og lagt bak flisene av
-`lib/samling.lua`.
-
-**Ungene som følger etter** (2026-10-29, tredje forsøk; de to første,
-avspilling av marken sin positur og en Snake-kjede langs marken sitt spor,
-ble hakkete fordi de svevde der marken hoppet): små krøllede marker som
-følger marken sin vei bortover med fast avstand og ruller på bakken.
-Høyden finnes med `physics.rayCast` rett ned, som bare teller flisene
-(`type` som begynner på "firkant"); koordinatene er lokale i kameralag 1.
-Uten bakke under (kløft) følger de marken sin bue. Glattet, ingen fysikk.
-
-**Musikk (2026-10-29):** spor fra OpenGameArt i `lyd/musikk/` (Matthew
-Pablo CC-BY 3.0, krediteres i Settings; Komiku og Zane Little CC0; kilder
-i `lyd/musikk/KILDER.txt`). Spilleren velger i Settings (av, ett spor,
-eller "mix"), lagret som `innstillinger.musikkValg()`. Det valgte sporet
-går overalt på kanal 2 og fortsetter når skjermen byttes. Naturlydene
-ligger svakt under på kanal 1.
-
-**Lyd:** `Util/grafikk/lag_lyd.py` syntetiserer alle lydene (ingen
-lisens å ta vare på) til `lyd/`. `lib/lyd.lua` spiller dem:
-`lyd.spill( "klikk" | "draape" | "unge" | "mal" | "dod" | "kjop" | "gave" )`.
-Knappelyden kommer fra `ui.trykkbar`, dråpelyden stiger i tone når flere
-tas på rad. Musikken ble tatt bort etter tilbakemelding (plagsom); i stedet
-er det naturlyder i bakgrunnen: `lyd.bakgrunn( "eng" | "hule" )`
-(`lyd/stemning_*.wav`, 11025 Hz, krysstonet løkke), på kanal 1, med egen
-av/på-knapp i Settings (`innstillinger.naturPaa`).
-
-**Worm athletics** bruker ny stil fra `lib/minisport.lua`: arena under
-jorda (`ui/arena_bg.jpg` fra `lag_ui.py`), knapper og tekst fra
-`lib/ui.lua`, og kameraet viser verden i 0,48 (var 0,36), så marken synes
-bedre. Fysikken er uendret.
-
-**Slettet 2026-10-28:** `scenes/menu.lua`, `scenes/chooselevel.lua`,
-`scenes/kontroller.lua`, de gamle knappe- og menybildene og
-`Util/knapper/lag_knapper.py`.
-
 ## Mørket i hulen (2026-09-28)
 
 `lib/morke.lua` legger et mørkt lag over banen, tettere for hver bane
@@ -1488,3 +1332,14 @@ bedre. Fysikken er uendret.
    å nå banens visningsgruppe på. `pausemenu1.lua`/`dodmenu1.lua` og
    `gotoX`-filene har sin egen, selvstendige `grp`/`camera` som ikke er
    bekreftet delt med noe annet (lavere prioritet, ikke rørt ennå).
+
+## Tilbake til Mathias sin egen grafikk (2026-12-05)
+
+Mathias var ikke fornøyd med redesignet fra oktober 2026 (ny grafikk,
+blader, butikk, oppdrag, musikk osv.). Hele spillet er satt tilbake til
+slik det var før redesignet (commit 8e499d0, grenen
+`backup-for-redesign-2026-10-28`). Redesignet ligger i grenen
+`redesign-2026-10` hvis noe derfra skal hentes inn igjen senere.
+Videre arbeid: bygge på hans egne tegninger og hans bevegelse, og gjøre
+spillet så jevnt som mulig.
+
