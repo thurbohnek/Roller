@@ -4,14 +4,14 @@
 return {
     fliser = {
         { x = 2800, y = 1155 },
-        { x = 7500, y = 3443 },
-        { x = 12680, y = 5759 },
-        { x = 17540, y = 8103 },
+        { x = 7260, y = 3443 },
+        { x = 11720, y = 5577 },
+        { x = 15780, y = 7711 },
     },
-    dod = { x = 8679, y = 5169, rotasjon = 24.07 },
-    mal2 = { x = 17359, y = 8035 },
-    kamera = { x_maks = 15859, y_maks = 7449 },
+    dod = { x = 8679, y = 5536, rotasjon = 26.22 },
+    mal2 = { x = 17359, y = 8856 },
+    kamera = { x_maks = 15859, y_maks = 8148 },
     -- BARE FOR TESTING: banen flyttes så marken starter 1500 px før slutten.
-    teststart = { x = 14659, y = 6896 },
-    bakgrunn = { rotasjon = 24.84, steg_x = 1814, steg_y = 840 },
+    teststart = { x = 14659, y = 7473 },
+    bakgrunn = { rotasjon = 27.03, steg_x = 1781, steg_y = 908 },
 }

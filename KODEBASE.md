@@ -1362,6 +1362,7 @@ i, ikke svevende plattformer, med sprekker og fall man må hoppe over.
   hver kant (sprekk eller fall) holdes taket over kanten 650 px, så marken
   har luft i hoppet. Taket har `OVER_HULE` = 230 px stein over seg i
   flisene.
+- **Rolige bølger i gulvet** (`felt_for(..., rolig=True)`, 7 px i stedet for 16), og bakkene er 20-28 grader, så marken ikke stopper på flate partier (den gjorde det ved 15 grader med store bølger).
 - **`g.fall(ned)`** er en brå kant ned til en lavere hylle i samme gulv
   (ingen sprekk).
 - **Pynt** (`pynt_hule`): røtter som henger fra taket (ikke rett over et

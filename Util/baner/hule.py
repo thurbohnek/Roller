@@ -302,7 +302,7 @@ def organisk_kontur(pkt, fro, store=16.0, liten=False):
     return np.stack([x + nx * forsk, y + ny * forsk], axis=1)
 
 
-def felt_for(masser, ox, oy, bredde, hoyde, fro):
+def felt_for(masser, ox, oy, bredde, hoyde, fro, rolig=False):
     """Glatt felt (0..1) for et utsnitt av verden, pluss en maske per masse."""
     felt = np.zeros((hoyde, bredde), np.float32)
     per = {}
@@ -311,7 +311,10 @@ def felt_for(masser, ox, oy, bredde, hoyde, fro):
         ys = [p[1] - oy for p in pkt]
         if max(xs) < -200 or min(xs) > bredde + 200 or max(ys) < -200 or min(ys) > hoyde + 200:
             continue
-        kontur = organisk_kontur(pkt, fro + i, liten=navn.startswith("drypp"))
+        # rolig: lukket hule, mindre bølger i gulvet, så marken ikke
+        # stopper på flate partier mellom bølgene
+        store = 7.0 if rolig and navn.startswith("gulv") else 16.0
+        kontur = organisk_kontur(pkt, fro + i, store=store, liten=navn.startswith("drypp"))
         lokal = [(float(x - ox), float(y - oy)) for x, y in kontur]
         im = Image.new("L", (bredde, hoyde), 0)
         ImageDraw.Draw(im).polygon(lokal, fill=255)
@@ -451,16 +454,16 @@ def bane5(g):
     g.lukket_hule(250, drypp=(1700, 2700, 4300, 7200))
     g.bakke(1300, 28, bue=6)
     g.hopp(330, 230, "sprekk")
-    g.bakke(1000, 18, bue=-6)
+    g.bakke(1000, 22, bue=-4)
     g.fall(180, tekst="fall")
-    g.bakke(1000, 20, bue=6)
+    g.bakke(1000, 22, bue=6)
     g.hopp(420, 250, "sprekk")
-    g.bakke(1100, 18, bue=-6)
+    g.bakke(1100, 22, bue=-4)
     g.fall(200, tekst="fall")
-    g.bakke(1100, 22, bue=8)
+    g.bakke(1100, 23, bue=6)
     g.hopp(500, 265, "maks-hopp")
-    g.bakke(1400, 18, bue=-6)
-    g.bakke(1000, 20)
+    g.bakke(1400, 22, bue=-4)
+    g.bakke(1000, 24)
 
 
 def bane6(g):
@@ -666,7 +669,7 @@ def tegn_flis(bane, g, masser, origo, k, pad=400):
     ox, oy = origo[k]
     bx, by = ox - pad, oy - pad
     bw, bh = W + 2 * pad, H + 2 * pad
-    felt, per = felt_for(masser, bx, by, bw, bh, 1000 * bane)
+    felt, per = felt_for(masser, bx, by, bw, bh, 1000 * bane, rolig=g.hule is not None)
     felt = np.minimum(felt, innenfor(origo, bx, by, bw, bh))
     ism = is_maske(g, per, bx, by, bw, bh) & (felt >= 0.5)
     bilde = L.mal(felt, 10 * bane + k)
