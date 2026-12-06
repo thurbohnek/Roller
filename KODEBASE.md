@@ -1355,7 +1355,7 @@ i, ikke svevende plattformer, med sprekker og fall man må hoppe over.
   skjermkanten), og der det er et hopp, slutter gulvet med en loddrett,
   litt ujevn vegg. Hoppene blir da sprekker som går ned i mørket, og de
   utvider seg nedover, så marken ikke kiler seg fast.
-- **Taket går over hele banen** (`hultak`), `klaring` px over det høyeste
+- **Taket går over hele banen** (`hultak`), `klaring` px (bane 5: 190, så taket synes i toppen av skjermen med kameraet som ser fremover og ned) over det høyeste
   gulvet like bak (`tak_y`, vindu x-250..x+100, glattet), så det er plass
   over hopp og fall. Taket har `OVER_HULE` = 230 px stein over seg i
   flisene.

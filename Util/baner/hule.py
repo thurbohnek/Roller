@@ -225,7 +225,7 @@ class Grotte:
             m["hultak"] = under + over
             for k, x in enumerate(self.hule[1]):
                 y = self.tak_y(x)
-                lang = rng.uniform(70, 110)
+                lang = rng.uniform(45, 70)
                 b = rng.uniform(40, 60)
                 m["drypp_h%d" % k] = [(x - b, y - 40), (x - b * 0.3, y + lang * 0.6), (x, y + lang),
                                       (x + b * 0.35, y + lang * 0.55), (x + b, y - 40)]
@@ -441,7 +441,7 @@ def bane5(g):
     banen, gulvet går helt ned, sprekker man må hoppe over og to brå fall
     ned til en lavere hylle. Lettest av grottene: sprekkene er 70-100 %
     av maks-hoppet i bane 4."""
-    g.lukket_hule(300, drypp=(1700, 3300, 5650, 7900))
+    g.lukket_hule(190, drypp=(1700, 2700, 4300, 7200))
     g.bakke(1300, 28, bue=6)
     g.hopp(330, 230, "sprekk")
     g.bakke(1000, 18, bue=-6)
@@ -627,8 +627,8 @@ def pynt_hule(bilde, g, maske, bx, by, fro):
     rotter, steiner = [], []
     x = x0 + rng.uniform(100, 300)
     while x < x1:
-        rotter.append((x, rng.uniform(50, 150), int(rng.integers(1 << 30))))
-        x += rng.uniform(220, 520)
+        rotter.append((x, rng.uniform(30, 85), int(rng.integers(1 << 30))))
+        x += rng.uniform(180, 420)
     x = x0 + rng.uniform(50, 200)
     while x < x1:
         for over in (False, True):

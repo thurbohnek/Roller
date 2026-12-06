@@ -45,19 +45,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3720, -1099  ,  -3708, -1105  ,  -3708, -945  ,  -3720, -939  }
+                    shape = {  -3720, -1319  ,  -3708, -1325  ,  -3708, -1165  ,  -3720, -1159  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3720, -939  ,  -3708, -945  ,  -3708, -625  ,  -3720, -619  }
+                    shape = {  -3720, -1159  ,  -3708, -1165  ,  -3708, -845  ,  -3720, -839  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3720, -619  ,  -3708, -625  ,  -3708, -355  ,  -3720, -363  }
+                    shape = {  -3720, -839  ,  -3708, -845  ,  -3708, -575  ,  -3720, -583  }
                     }
                      ,
                     {
@@ -75,19 +75,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3708, -1105  ,  -3696, -1111  ,  -3696, -951  ,  -3708, -945  }
+                    shape = {  -3708, -1325  ,  -3696, -1331  ,  -3696, -1171  ,  -3708, -1165  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3708, -945  ,  -3696, -951  ,  -3696, -631  ,  -3708, -625  }
+                    shape = {  -3708, -1165  ,  -3696, -1171  ,  -3696, -851  ,  -3708, -845  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3708, -625  ,  -3696, -631  ,  -3696, -347  ,  -3708, -355  }
+                    shape = {  -3708, -845  ,  -3696, -851  ,  -3696, -567  ,  -3708, -575  }
                     }
                      ,
                     {
@@ -105,19 +105,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3696, -1111  ,  -3670, -1125  ,  -3670, -965  ,  -3696, -951  }
+                    shape = {  -3696, -1331  ,  -3670, -1345  ,  -3670, -1185  ,  -3696, -1171  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3696, -951  ,  -3670, -965  ,  -3670, -645  ,  -3696, -631  }
+                    shape = {  -3696, -1171  ,  -3670, -1185  ,  -3670, -865  ,  -3696, -851  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3696, -631  ,  -3670, -645  ,  -3670, -327  ,  -3696, -347  }
+                    shape = {  -3696, -851  ,  -3670, -865  ,  -3670, -547  ,  -3696, -567  }
                     }
                      ,
                     {
@@ -135,19 +135,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3670, -1125  ,  -3620, -1143  ,  -3620, -983  ,  -3670, -965  }
+                    shape = {  -3670, -1345  ,  -3620, -1363  ,  -3620, -1203  ,  -3670, -1185  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3670, -965  ,  -3620, -983  ,  -3620, -663  ,  -3670, -645  }
+                    shape = {  -3670, -1185  ,  -3620, -1203  ,  -3620, -883  ,  -3670, -865  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3670, -645  ,  -3620, -663  ,  -3620, -293  ,  -3670, -327  }
+                    shape = {  -3670, -865  ,  -3620, -883  ,  -3620, -513  ,  -3670, -547  }
                     }
                      ,
                     {
@@ -165,19 +165,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3620, -1143  ,  -3520, -1127  ,  -3520, -967  ,  -3620, -983  }
+                    shape = {  -3620, -1363  ,  -3520, -1347  ,  -3520, -1187  ,  -3620, -1203  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3620, -983  ,  -3520, -967  ,  -3520, -647  ,  -3620, -663  }
+                    shape = {  -3620, -1203  ,  -3520, -1187  ,  -3520, -867  ,  -3620, -883  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3620, -663  ,  -3520, -647  ,  -3520, -237  ,  -3620, -293  }
+                    shape = {  -3620, -883  ,  -3520, -867  ,  -3520, -457  ,  -3620, -513  }
                     }
                      ,
                     {
@@ -195,19 +195,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3520, -1127  ,  -3320, -1011  ,  -3320, -851  ,  -3520, -967  }
+                    shape = {  -3520, -1347  ,  -3320, -1231  ,  -3320, -1071  ,  -3520, -1187  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3520, -967  ,  -3320, -851  ,  -3320, -531  ,  -3520, -647  }
+                    shape = {  -3520, -1187  ,  -3320, -1071  ,  -3320, -751  ,  -3520, -867  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3520, -647  ,  -3320, -531  ,  -3320, -141  ,  -3520, -237  }
+                    shape = {  -3520, -867  ,  -3320, -751  ,  -3320, -361  ,  -3520, -457  }
                     }
                      ,
                     {
@@ -225,19 +225,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3320, -1011  ,  -3120, -913  ,  -3120, -753  ,  -3320, -851  }
+                    shape = {  -3320, -1231  ,  -3120, -1133  ,  -3120, -973  ,  -3320, -1071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3320, -851  ,  -3120, -753  ,  -3120, -433  ,  -3320, -531  }
+                    shape = {  -3320, -1071  ,  -3120, -973  ,  -3120, -653  ,  -3320, -751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3320, -531  ,  -3120, -433  ,  -3120, -43  ,  -3320, -141  }
+                    shape = {  -3320, -751  ,  -3120, -653  ,  -3120, -263  ,  -3320, -361  }
                     }
                      ,
                     {
@@ -255,19 +255,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3120, -913  ,  -2920, -831  ,  -2920, -671  ,  -3120, -753  }
+                    shape = {  -3120, -1133  ,  -2920, -1051  ,  -2920, -891  ,  -3120, -973  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3120, -753  ,  -2920, -671  ,  -2920, -351  ,  -3120, -433  }
+                    shape = {  -3120, -973  ,  -2920, -891  ,  -2920, -571  ,  -3120, -653  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -3120, -433  ,  -2920, -351  ,  -2920, 91  ,  -3120, -43  }
+                    shape = {  -3120, -653  ,  -2920, -571  ,  -2920, -129  ,  -3120, -263  }
                     }
                      ,
                     {
@@ -291,19 +291,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2920, -831  ,  -2720, -723  ,  -2720, -563  ,  -2920, -671  }
+                    shape = {  -2920, -1051  ,  -2720, -943  ,  -2720, -783  ,  -2920, -891  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2920, -671  ,  -2720, -563  ,  -2720, -243  ,  -2920, -351  }
+                    shape = {  -2920, -891  ,  -2720, -783  ,  -2720, -463  ,  -2920, -571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2920, -351  ,  -2720, -243  ,  -2720, 227  ,  -2920, 91  }
+                    shape = {  -2920, -571  ,  -2720, -463  ,  -2720, 7  ,  -2920, -129  }
                     }
                      ,
                     {
@@ -327,19 +327,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2720, -723  ,  -2520, -603  ,  -2520, -443  ,  -2720, -563  }
+                    shape = {  -2720, -943  ,  -2520, -823  ,  -2520, -663  ,  -2720, -783  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2720, -563  ,  -2520, -443  ,  -2520, -123  ,  -2720, -243  }
+                    shape = {  -2720, -783  ,  -2520, -663  ,  -2520, -343  ,  -2720, -463  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2720, -243  ,  -2520, -123  ,  -2520, 311  ,  -2720, 227  }
+                    shape = {  -2720, -463  ,  -2520, -343  ,  -2520, 91  ,  -2720, 7  }
                     }
                      ,
                     {
@@ -363,19 +363,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2520, -603  ,  -2320, -509  ,  -2320, -349  ,  -2520, -443  }
+                    shape = {  -2520, -823  ,  -2320, -729  ,  -2320, -569  ,  -2520, -663  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2520, -443  ,  -2320, -349  ,  -2320, -29  ,  -2520, -123  }
+                    shape = {  -2520, -663  ,  -2320, -569  ,  -2320, -249  ,  -2520, -343  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2520, -123  ,  -2320, -29  ,  -2320, 379  ,  -2520, 311  }
+                    shape = {  -2520, -343  ,  -2320, -249  ,  -2320, 159  ,  -2520, 91  }
                     }
                      ,
                     {
@@ -399,19 +399,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2320, -509  ,  -2120, -411  ,  -2120, -251  ,  -2320, -349  }
+                    shape = {  -2320, -729  ,  -2120, -631  ,  -2120, -471  ,  -2320, -569  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2320, -349  ,  -2120, -251  ,  -2120, 69  ,  -2320, -29  }
+                    shape = {  -2320, -569  ,  -2120, -471  ,  -2120, -151  ,  -2320, -249  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2320, -29  ,  -2120, 69  ,  -2120, 477  ,  -2320, 379  }
+                    shape = {  -2320, -249  ,  -2120, -151  ,  -2120, 257  ,  -2320, 159  }
                     }
                      ,
                     {
@@ -435,19 +435,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2120, -411  ,  -1920, -283  ,  -1920, -123  ,  -2120, -251  }
+                    shape = {  -2120, -631  ,  -1920, -503  ,  -1920, -343  ,  -2120, -471  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2120, -251  ,  -1920, -123  ,  -1920, 197  ,  -2120, 69  }
+                    shape = {  -2120, -471  ,  -1920, -343  ,  -1920, -23  ,  -2120, -151  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2120, 69  ,  -1920, 197  ,  -1920, 593  ,  -2120, 477  }
+                    shape = {  -2120, -151  ,  -1920, -23  ,  -1920, 373  ,  -2120, 257  }
                     }
                      ,
                     {
@@ -471,19 +471,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1920, -283  ,  -1720, -167  ,  -1720, -7  ,  -1920, -123  }
+                    shape = {  -1920, -503  ,  -1720, -387  ,  -1720, -227  ,  -1920, -343  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1920, -123  ,  -1720, -7  ,  -1720, 313  ,  -1920, 197  }
+                    shape = {  -1920, -343  ,  -1720, -227  ,  -1720, 93  ,  -1920, -23  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1920, 197  ,  -1720, 313  ,  -1720, 705  ,  -1920, 593  }
+                    shape = {  -1920, -23  ,  -1720, 93  ,  -1720, 485  ,  -1920, 373  }
                     }
                      ,
                     {
@@ -513,19 +513,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1720, -167  ,  -1520, -71  ,  -1520, 89  ,  -1720, -7  }
+                    shape = {  -1720, -387  ,  -1520, -291  ,  -1520, -131  ,  -1720, -227  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1720, -7  ,  -1520, 89  ,  -1520, 409  ,  -1720, 313  }
+                    shape = {  -1720, -227  ,  -1520, -131  ,  -1520, 189  ,  -1720, 93  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1720, 313  ,  -1520, 409  ,  -1520, 849  ,  -1720, 705  }
+                    shape = {  -1720, 93  ,  -1520, 189  ,  -1520, 629  ,  -1720, 485  }
                     }
                      ,
                     {
@@ -555,19 +555,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1520, -71  ,  -1320, 51  ,  -1320, 211  ,  -1520, 89  }
+                    shape = {  -1520, -291  ,  -1320, -169  ,  -1320, -9  ,  -1520, -131  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1520, 89  ,  -1320, 211  ,  -1320, 531  ,  -1520, 409  }
+                    shape = {  -1520, -131  ,  -1320, -9  ,  -1320, 311  ,  -1520, 189  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1520, 409  ,  -1320, 531  ,  -1320, 1003  ,  -1520, 849  }
+                    shape = {  -1520, 189  ,  -1320, 311  ,  -1320, 783  ,  -1520, 629  }
                     }
                      ,
                     {
@@ -597,19 +597,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1320, 51  ,  -1120, 189  ,  -1120, 349  ,  -1320, 211  }
+                    shape = {  -1320, -169  ,  -1120, -31  ,  -1120, 129  ,  -1320, -9  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1320, 211  ,  -1120, 349  ,  -1120, 669  ,  -1320, 531  }
+                    shape = {  -1320, -9  ,  -1120, 129  ,  -1120, 449  ,  -1320, 311  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1320, 531  ,  -1120, 669  ,  -1120, 1101  ,  -1320, 1003  }
+                    shape = {  -1320, 311  ,  -1120, 449  ,  -1120, 881  ,  -1320, 783  }
                     }
                      ,
                     {
@@ -639,19 +639,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1120, 189  ,  -1108, 199  ,  -1108, 359  ,  -1120, 349  }
+                    shape = {  -1120, -31  ,  -1108, -21  ,  -1108, 139  ,  -1120, 129  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1120, 349  ,  -1108, 359  ,  -1108, 679  ,  -1120, 669  }
+                    shape = {  -1120, 129  ,  -1108, 139  ,  -1108, 459  ,  -1120, 449  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1120, 669  ,  -1108, 679  ,  -1108, 919  ,  -1120, 1101  }
+                    shape = {  -1120, 449  ,  -1108, 459  ,  -1108, 699  ,  -1120, 881  }
                     }
                      ,
                     {
@@ -681,25 +681,25 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1108, 199  ,  -1096, 209  ,  -1096, 369  ,  -1108, 359  }
+                    shape = {  -1108, -21  ,  -1096, -11  ,  -1096, 149  ,  -1108, 139  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1108, 359  ,  -1096, 369  ,  -1096, 689  ,  -1108, 679  }
+                    shape = {  -1108, 139  ,  -1096, 149  ,  -1096, 469  ,  -1108, 459  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1108, 679  ,  -1096, 689  ,  -1096, 867  ,  -1108, 919  }
+                    shape = {  -1108, 459  ,  -1096, 469  ,  -1096, 647  ,  -1108, 699  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1108, 991  ,  -1096, 1033  ,  -1096, 1105  ,  -1108, 1103  }
+                    shape = {  -1108, 771  ,  -1096, 813  ,  -1096, 885  ,  -1108, 883  }
                     }
                      ,
                     {
@@ -729,25 +729,25 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1096, 209  ,  -1084, 221  ,  -1084, 381  ,  -1096, 369  }
+                    shape = {  -1096, -11  ,  -1084, 1  ,  -1084, 161  ,  -1096, 149  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1096, 369  ,  -1084, 381  ,  -1084, 701  ,  -1096, 689  }
+                    shape = {  -1096, 149  ,  -1084, 161  ,  -1084, 481  ,  -1096, 469  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1096, 689  ,  -1084, 701  ,  -1084, 813  ,  -1096, 867  }
+                    shape = {  -1096, 469  ,  -1084, 481  ,  -1084, 593  ,  -1096, 647  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1096, 1033  ,  -1084, 1059  ,  -1084, 1101  ,  -1096, 1105  }
+                    shape = {  -1096, 813  ,  -1084, 839  ,  -1084, 881  ,  -1096, 885  }
                     }
                      ,
                     {
@@ -777,25 +777,25 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1084, 221  ,  -1078, 227  ,  -1078, 387  ,  -1084, 381  }
+                    shape = {  -1084, 1  ,  -1078, 7  ,  -1078, 167  ,  -1084, 161  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1084, 381  ,  -1078, 387  ,  -1078, 707  ,  -1084, 701  }
+                    shape = {  -1084, 161  ,  -1078, 167  ,  -1078, 487  ,  -1084, 481  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1084, 701  ,  -1078, 707  ,  -1078, 751  ,  -1084, 813  }
+                    shape = {  -1084, 481  ,  -1078, 487  ,  -1078, 531  ,  -1084, 593  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1084, 1059  ,  -1078, 1075  ,  -1078, 1095  ,  -1084, 1101  }
+                    shape = {  -1084, 839  ,  -1078, 855  ,  -1078, 875  ,  -1084, 881  }
                     }
                      ,
                     {
@@ -825,13 +825,13 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1078, 227  ,  -1070, 237  ,  -1070, 397  ,  -1078, 387  }
+                    shape = {  -1078, 7  ,  -1070, 17  ,  -1070, 177  ,  -1078, 167  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1078, 387  ,  -1070, 397  ,  -1070, 645  ,  -1078, 751  }
+                    shape = {  -1078, 167  ,  -1070, 177  ,  -1070, 425  ,  -1078, 531  }
                     }
                      ,
                     {
@@ -861,13 +861,13 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1070, 237  ,  -1058, 259  ,  -1058, 419  ,  -1070, 397  }
+                    shape = {  -1070, 17  ,  -1058, 39  ,  -1058, 199  ,  -1070, 177  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1070, 397  ,  -1058, 419  ,  -1058, 491  ,  -1070, 645  }
+                    shape = {  -1070, 177  ,  -1058, 199  ,  -1058, 271  ,  -1070, 425  }
                     }
                      ,
                     {
@@ -897,7 +897,7 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1058, 259  ,  -1050, 295  ,  -1050, 371  ,  -1058, 491  }
+                    shape = {  -1058, 39  ,  -1050, 75  ,  -1050, 151  ,  -1058, 271  }
                     }
                      ,
                     {
@@ -1095,7 +1095,7 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -396, 725  ,  -384, 705  ,  -384, 859  ,  -396, 809  }
+                    shape = {  -396, 505  ,  -384, 485  ,  -384, 639  ,  -396, 589  }
                     }
                      ,
                     {
@@ -1125,7 +1125,7 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -384, 705  ,  -378, 701  ,  -378, 879  ,  -384, 859  }
+                    shape = {  -384, 485  ,  -378, 481  ,  -378, 659  ,  -384, 639  }
                     }
                      ,
                     {
@@ -1155,7 +1155,7 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -378, 701  ,  -370, 695  ,  -370, 903  ,  -378, 879  }
+                    shape = {  -378, 481  ,  -370, 475  ,  -370, 683  ,  -378, 659  }
                     }
                      ,
                     {
@@ -1185,19 +1185,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -370, 695  ,  -320, 693  ,  -320, 853  ,  -370, 855  }
+                    shape = {  -370, 475  ,  -320, 473  ,  -320, 633  ,  -370, 635  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -370, 855  ,  -320, 853  ,  -320, 1175  ,  -370, 903  }
+                    shape = {  -370, 635  ,  -320, 633  ,  -320, 955  ,  -370, 683  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -370, 1489  ,  -320, 1361  ,  -320, 1599  ,  -370, 1553  }
+                    shape = {  -370, 1269  ,  -320, 1141  ,  -320, 1379  ,  -370, 1333  }
                     }
                      ,
                     {
@@ -1227,37 +1227,37 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 693  ,  -308, 697  ,  -308, 857  ,  -320, 853  }
+                    shape = {  -320, 473  ,  -308, 477  ,  -308, 637  ,  -320, 633  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 853  ,  -308, 857  ,  -308, 1177  ,  -320, 1173  }
+                    shape = {  -320, 633  ,  -308, 637  ,  -308, 957  ,  -320, 953  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 1173  ,  -308, 1177  ,  -308, 1603  ,  -320, 1175  }
+                    shape = {  -320, 953  ,  -308, 957  ,  -308, 1383  ,  -320, 955  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 1361  ,  -308, 697  ,  -308, 857  ,  -320, 1521  }
+                    shape = {  -320, 1141  ,  -308, 477  ,  -308, 637  ,  -320, 1301  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 1521  ,  -308, 857  ,  -308, 1177  ,  -320, 1599  }
+                    shape = {  -320, 1301  ,  -308, 637  ,  -308, 957  ,  -320, 1379  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -320, 1599  ,  -308, 1177  ,  -308, 1603  }
+                    shape = {  -320, 1379  ,  -308, 957  ,  -308, 1383  }
                     }
                      ,
                     {
@@ -1287,19 +1287,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -308, 697  ,  -296, 701  ,  -296, 861  ,  -308, 857  }
+                    shape = {  -308, 477  ,  -296, 481  ,  -296, 641  ,  -308, 637  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -308, 857  ,  -296, 861  ,  -296, 1181  ,  -308, 1177  }
+                    shape = {  -308, 637  ,  -296, 641  ,  -296, 961  ,  -308, 957  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -308, 1177  ,  -296, 1181  ,  -296, 1609  ,  -308, 1603  }
+                    shape = {  -308, 957  ,  -296, 961  ,  -296, 1389  ,  -308, 1383  }
                     }
                      ,
                     {
@@ -1329,19 +1329,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -296, 701  ,  -270, 715  ,  -270, 875  ,  -296, 861  }
+                    shape = {  -296, 481  ,  -270, 495  ,  -270, 655  ,  -296, 641  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -296, 861  ,  -270, 875  ,  -270, 1195  ,  -296, 1181  }
+                    shape = {  -296, 641  ,  -270, 655  ,  -270, 975  ,  -296, 961  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -296, 1181  ,  -270, 1195  ,  -270, 1617  ,  -296, 1609  }
+                    shape = {  -296, 961  ,  -270, 975  ,  -270, 1397  ,  -296, 1389  }
                     }
                      ,
                     {
@@ -1371,19 +1371,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -270, 715  ,  -220, 743  ,  -220, 903  ,  -270, 875  }
+                    shape = {  -270, 495  ,  -220, 523  ,  -220, 683  ,  -270, 655  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -270, 875  ,  -220, 903  ,  -220, 1223  ,  -270, 1195  }
+                    shape = {  -270, 655  ,  -220, 683  ,  -220, 1003  ,  -270, 975  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -270, 1195  ,  -220, 1223  ,  -220, 1631  ,  -270, 1617  }
+                    shape = {  -270, 975  ,  -220, 1003  ,  -220, 1411  ,  -270, 1397  }
                     }
                      ,
                     {
@@ -1413,19 +1413,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 743  ,  -120, 791  ,  -120, 951  ,  -220, 903  }
+                    shape = {  -220, 523  ,  -120, 571  ,  -120, 731  ,  -220, 683  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 903  ,  -120, 951  ,  -120, 1271  ,  -220, 1223  }
+                    shape = {  -220, 683  ,  -120, 731  ,  -120, 1051  ,  -220, 1003  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 1223  ,  -120, 1271  ,  -120, 1669  ,  -220, 1631  }
+                    shape = {  -220, 1003  ,  -120, 1051  ,  -120, 1449  ,  -220, 1411  }
                     }
                      ,
                     {
@@ -1455,19 +1455,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -120, 791  ,  80, 867  ,  80, 1027  ,  -120, 951  }
+                    shape = {  -120, 571  ,  80, 647  ,  80, 807  ,  -120, 731  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -120, 951  ,  80, 1027  ,  80, 1347  ,  -120, 1271  }
+                    shape = {  -120, 731  ,  80, 807  ,  80, 1127  ,  -120, 1051  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -120, 1271  ,  80, 1347  ,  80, 1753  ,  -120, 1669  }
+                    shape = {  -120, 1051  ,  80, 1127  ,  80, 1533  ,  -120, 1449  }
                     }
                      ,
                     {
@@ -1497,19 +1497,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  80, 867  ,  280, 907  ,  280, 1067  ,  80, 1027  }
+                    shape = {  80, 647  ,  280, 687  ,  280, 847  ,  80, 807  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  80, 1027  ,  280, 1067  ,  280, 1387  ,  80, 1347  }
+                    shape = {  80, 807  ,  280, 847  ,  280, 1167  ,  80, 1127  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  80, 1347  ,  280, 1387  ,  280, 1863  ,  80, 1753  }
+                    shape = {  80, 1127  ,  280, 1167  ,  280, 1643  ,  80, 1533  }
                     }
                      ,
                     {
@@ -1539,19 +1539,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  280, 907  ,  480, 971  ,  480, 1131  ,  280, 1067  }
+                    shape = {  280, 687  ,  480, 751  ,  480, 911  ,  280, 847  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  280, 1067  ,  480, 1131  ,  480, 1451  ,  280, 1387  }
+                    shape = {  280, 847  ,  480, 911  ,  480, 1231  ,  280, 1167  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  280, 1387  ,  480, 1451  ,  480, 1925  ,  280, 1863  }
+                    shape = {  280, 1167  ,  480, 1231  ,  480, 1705  ,  280, 1643  }
                     }
                      ,
                     {
@@ -1581,25 +1581,25 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  480, 169  ,  580, 169  ,  580, 391  ,  480, 183  }
+                    shape = {  480, 169  ,  580, 169  ,  580, 325  ,  480, 183  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  480, 971  ,  580, 1021  ,  580, 1181  ,  480, 1131  }
+                    shape = {  480, 751  ,  580, 801  ,  580, 961  ,  480, 911  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  480, 1131  ,  580, 1181  ,  580, 1501  ,  480, 1451  }
+                    shape = {  480, 911  ,  580, 961  ,  580, 1281  ,  480, 1231  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  480, 1451  ,  580, 1501  ,  580, 1931  ,  480, 1925  }
+                    shape = {  480, 1231  ,  580, 1281  ,  580, 1711  ,  480, 1705  }
                     }
                      ,
                     {
@@ -1629,25 +1629,25 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  580, 169  ,  680, 169  ,  680, 247  ,  580, 391  }
+                    shape = {  580, 169  ,  680, 169  ,  680, 247  ,  580, 325  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  580, 1021  ,  680, 1067  ,  680, 1227  ,  580, 1181  }
+                    shape = {  580, 801  ,  680, 847  ,  680, 1007  ,  580, 961  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  580, 1181  ,  680, 1227  ,  680, 1547  ,  580, 1501  }
+                    shape = {  580, 961  ,  680, 1007  ,  680, 1327  ,  580, 1281  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  580, 1501  ,  680, 1547  ,  680, 1933  ,  580, 1931  }
+                    shape = {  580, 1281  ,  680, 1327  ,  680, 1713  ,  580, 1711  }
                     }
                      ,
                     {
@@ -1683,19 +1683,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  680, 1067  ,  880, 1127  ,  880, 1287  ,  680, 1227  }
+                    shape = {  680, 847  ,  880, 907  ,  880, 1067  ,  680, 1007  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  680, 1227  ,  880, 1287  ,  880, 1607  ,  680, 1547  }
+                    shape = {  680, 1007  ,  880, 1067  ,  880, 1387  ,  680, 1327  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  680, 1547  ,  880, 1607  ,  880, 1965  ,  680, 1933  }
+                    shape = {  680, 1327  ,  880, 1387  ,  880, 1745  ,  680, 1713  }
                     }
                      ,
                     {
@@ -1731,19 +1731,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  880, 1127  ,  1080, 1157  ,  1080, 1317  ,  880, 1287  }
+                    shape = {  880, 907  ,  1080, 937  ,  1080, 1097  ,  880, 1067  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  880, 1287  ,  1080, 1317  ,  1080, 1637  ,  880, 1607  }
+                    shape = {  880, 1067  ,  1080, 1097  ,  1080, 1417  ,  880, 1387  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  880, 1607  ,  1080, 1637  ,  1080, 2057  ,  880, 1965  }
+                    shape = {  880, 1387  ,  1080, 1417  ,  1080, 1837  ,  880, 1745  }
                     }
                      ,
                     {
@@ -1779,19 +1779,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1080, 1157  ,  1280, 1219  ,  1280, 1379  ,  1080, 1317  }
+                    shape = {  1080, 937  ,  1280, 999  ,  1280, 1159  ,  1080, 1097  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1080, 1317  ,  1280, 1379  ,  1280, 1699  ,  1080, 1637  }
+                    shape = {  1080, 1097  ,  1280, 1159  ,  1280, 1479  ,  1080, 1417  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1080, 1637  ,  1280, 1699  ,  1280, 2143  ,  1080, 2057  }
+                    shape = {  1080, 1417  ,  1280, 1479  ,  1280, 1923  ,  1080, 1837  }
                     }
                      ,
                     {
@@ -1827,19 +1827,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1280, 1219  ,  1480, 1303  ,  1480, 1463  ,  1280, 1379  }
+                    shape = {  1280, 999  ,  1480, 1083  ,  1480, 1243  ,  1280, 1159  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1280, 1379  ,  1480, 1463  ,  1480, 1783  ,  1280, 1699  }
+                    shape = {  1280, 1159  ,  1480, 1243  ,  1480, 1563  ,  1280, 1479  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1280, 1699  ,  1480, 1783  ,  1480, 2195  ,  1280, 2143  }
+                    shape = {  1280, 1479  ,  1480, 1563  ,  1480, 1975  ,  1280, 1923  }
                     }
                      ,
                     {
@@ -1875,19 +1875,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1480, 1303  ,  1580, 1351  ,  1580, 1511  ,  1480, 1463  }
+                    shape = {  1480, 1083  ,  1580, 1131  ,  1580, 1291  ,  1480, 1243  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1480, 1463  ,  1580, 1511  ,  1580, 1831  ,  1480, 1783  }
+                    shape = {  1480, 1243  ,  1580, 1291  ,  1580, 1611  ,  1480, 1563  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1480, 1783  ,  1580, 1831  ,  1580, 2239  ,  1480, 2195  }
+                    shape = {  1480, 1563  ,  1580, 1611  ,  1580, 2019  ,  1480, 1975  }
                     }
                      ,
                     {
@@ -1923,19 +1923,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1580, 1351  ,  1630, 1419  ,  1630, 1579  ,  1580, 1511  }
+                    shape = {  1580, 1131  ,  1630, 1199  ,  1630, 1359  ,  1580, 1291  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1580, 1511  ,  1630, 1579  ,  1630, 1899  ,  1580, 1831  }
+                    shape = {  1580, 1291  ,  1630, 1359  ,  1630, 1679  ,  1580, 1611  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1580, 1831  ,  1630, 1899  ,  1630, 2305  ,  1580, 2239  }
+                    shape = {  1580, 1611  ,  1630, 1679  ,  1630, 2085  ,  1580, 2019  }
                     }
                      ,
                     {
@@ -1971,19 +1971,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1630, 1419  ,  1680, 1527  ,  1680, 1687  ,  1630, 1579  }
+                    shape = {  1630, 1199  ,  1680, 1307  ,  1680, 1467  ,  1630, 1359  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1630, 1579  ,  1680, 1687  ,  1680, 2007  ,  1630, 1899  }
+                    shape = {  1630, 1359  ,  1680, 1467  ,  1680, 1787  ,  1630, 1679  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1630, 1899  ,  1680, 2007  ,  1680, 2351  ,  1630, 2305  }
+                    shape = {  1630, 1679  ,  1680, 1787  ,  1680, 2273  ,  1630, 2085  }
                     }
                      ,
                     {
@@ -2019,19 +2019,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1680, 1527  ,  1780, 1673  ,  1780, 1833  ,  1680, 1687  }
+                    shape = {  1680, 1307  ,  1780, 1453  ,  1780, 1613  ,  1680, 1467  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1680, 1687  ,  1780, 1833  ,  1780, 2153  ,  1680, 2007  }
+                    shape = {  1680, 1467  ,  1780, 1613  ,  1780, 1933  ,  1680, 1787  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1680, 2007  ,  1780, 2153  ,  1780, 2351  ,  1680, 2351  }
+                    shape = {  1680, 1787  ,  1780, 1933  ,  1780, 2351  ,  1680, 2273  }
                     }
                      ,
                     {
@@ -2067,19 +2067,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1780, 1673  ,  1880, 1727  ,  1880, 1887  ,  1780, 1833  }
+                    shape = {  1780, 1453  ,  1880, 1507  ,  1880, 1667  ,  1780, 1613  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1780, 1833  ,  1880, 1887  ,  1880, 2207  ,  1780, 2153  }
+                    shape = {  1780, 1613  ,  1880, 1667  ,  1880, 1987  ,  1780, 1933  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1780, 2153  ,  1880, 2207  ,  1880, 2351  ,  1780, 2351  }
+                    shape = {  1780, 1933  ,  1880, 1987  ,  1880, 2351  ,  1780, 2351  }
                     }
                      ,
                     {
@@ -2115,19 +2115,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1880, 1727  ,  1980, 1771  ,  1980, 1931  ,  1880, 1887  }
+                    shape = {  1880, 1507  ,  1980, 1551  ,  1980, 1711  ,  1880, 1667  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1880, 1887  ,  1980, 1931  ,  1980, 2251  ,  1880, 2207  }
+                    shape = {  1880, 1667  ,  1980, 1711  ,  1980, 2031  ,  1880, 1987  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1880, 2207  ,  1980, 2251  ,  1980, 2351  ,  1880, 2351  }
+                    shape = {  1880, 1987  ,  1980, 2031  ,  1980, 2351  ,  1880, 2351  }
                     }
                      ,
                     {
@@ -2163,19 +2163,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1980, 1771  ,  2080, 1817  ,  2080, 1977  ,  1980, 1931  }
+                    shape = {  1980, 1551  ,  2080, 1597  ,  2080, 1757  ,  1980, 1711  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1980, 1931  ,  2080, 1977  ,  2080, 2297  ,  1980, 2251  }
+                    shape = {  1980, 1711  ,  2080, 1757  ,  2080, 2077  ,  1980, 2031  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1980, 2251  ,  2080, 2297  ,  2080, 2351  ,  1980, 2351  }
+                    shape = {  1980, 2031  ,  2080, 2077  ,  2080, 2351  ,  1980, 2351  }
                     }
                      ,
                     {
@@ -2211,13 +2211,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2080, 1817  ,  2280, 1873  ,  2280, 2033  ,  2080, 1977  }
+                    shape = {  2080, 1597  ,  2280, 1653  ,  2280, 1813  ,  2080, 1757  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2080, 1977  ,  2280, 2033  ,  2280, 2351  ,  2080, 2351  }
+                    shape = {  2080, 1757  ,  2280, 1813  ,  2280, 2133  ,  2080, 2077  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2080, 2077  ,  2280, 2133  ,  2280, 2351  ,  2080, 2351  }
                     }
                      ,
                     {
@@ -2253,55 +2259,115 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2280, 1873  ,  2480, 1921  ,  2480, 2081  ,  2280, 2033  }
+                    shape = {  2280, 1653  ,  2480, 1701  ,  2480, 1861  ,  2280, 1813  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2280, 2033  ,  2480, 2081  ,  2480, 2351  ,  2280, 2351  }
+                    shape = {  2280, 1813  ,  2480, 1861  ,  2480, 2181  ,  2280, 2133  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, -1743  ,  2680, -1633  ,  2680, -1473  ,  2480, -1583  }
+                    shape = {  2280, 2133  ,  2480, 2181  ,  2480, 2351  ,  2280, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, -1583  ,  2680, -1473  ,  2680, -1153  ,  2480, -1263  }
+                    shape = {  2480, -1743  ,  2580, -1681  ,  2580, -1521  ,  2480, -1583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, -1263  ,  2680, -1153  ,  2680, -513  ,  2480, -623  }
+                    shape = {  2480, -1583  ,  2580, -1521  ,  2580, -1201  ,  2480, -1263  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, -623  ,  2680, -513  ,  2680, 767  ,  2480, 657  }
+                    shape = {  2480, -1263  ,  2580, -1201  ,  2580, -561  ,  2480, -623  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, 657  ,  2680, 767  ,  2680, 1195  ,  2480, 1071  }
+                    shape = {  2480, -623  ,  2580, -561  ,  2580, 719  ,  2480, 657  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, 1921  ,  2680, 2003  ,  2680, 2163  ,  2480, 2081  }
+                    shape = {  2480, 657  ,  2580, 719  ,  2580, 1219  ,  2480, 1071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2480, 2081  ,  2680, 2163  ,  2680, 2351  ,  2480, 2351  }
+                    shape = {  2480, 1701  ,  2580, 1731  ,  2580, 1891  ,  2480, 1861  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2480, 1861  ,  2580, 1891  ,  2580, 2211  ,  2480, 2181  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2480, 2181  ,  2580, 2211  ,  2580, 2351  ,  2480, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, -1681  ,  2680, -1633  ,  2680, -1473  ,  2580, -1521  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, -1521  ,  2680, -1473  ,  2680, -1153  ,  2580, -1201  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, -1201  ,  2680, -1153  ,  2680, -513  ,  2580, -561  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, -561  ,  2680, -513  ,  2680, 767  ,  2580, 719  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, 719  ,  2680, 767  ,  2680, 1195  ,  2580, 1219  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, 1731  ,  2680, 1783  ,  2680, 1943  ,  2580, 1891  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, 1891  ,  2680, 1943  ,  2680, 2263  ,  2580, 2211  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2580, 2211  ,  2680, 2263  ,  2680, 2351  ,  2580, 2351  }
                     }
                      ,
                     {
@@ -2337,13 +2403,19 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, 2003  ,  2880, 2101  ,  2880, 2261  ,  2680, 2163  }
+                    shape = {  2680, 1783  ,  2880, 1881  ,  2880, 2041  ,  2680, 1943  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, 2163  ,  2880, 2261  ,  2880, 2351  ,  2680, 2351  }
+                    shape = {  2680, 1943  ,  2880, 2041  ,  2880, 2351  ,  2680, 2263  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  2680, 2263  ,  2880, 2351  ,  2680, 2351  }
                     }
                      ,
                     {
@@ -2379,13 +2451,13 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2880, 2101  ,  3080, 2163  ,  3080, 2323  ,  2880, 2261  }
+                    shape = {  2880, 1881  ,  3080, 1943  ,  3080, 2103  ,  2880, 2041  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2880, 2261  ,  3080, 2323  ,  3080, 2351  ,  2880, 2351  }
+                    shape = {  2880, 2041  ,  3080, 2103  ,  3080, 2351  ,  2880, 2351  }
                     }
                      ,
                     {
@@ -2421,7 +2493,13 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3080, 2163  ,  3280, 2223  ,  3280, 2351  ,  3080, 2351  }
+                    shape = {  3080, 1943  ,  3280, 2003  ,  3280, 2163  ,  3080, 2103  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3080, 2103  ,  3280, 2163  ,  3280, 2351  ,  3080, 2351  }
                     }
                      ,
                     {
@@ -2457,247 +2535,175 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3280, 2223  ,  3480, 2319  ,  3480, 2351  ,  3280, 2351  }
+                    shape = {  3280, 2003  ,  3480, 2099  ,  3480, 2259  ,  3280, 2163  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, -1315  ,  3504, -1307  ,  3504, -1147  ,  3480, -1155  }
+                    shape = {  3280, 2163  ,  3480, 2259  ,  3480, 2351  ,  3280, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, -1155  ,  3504, -1147  ,  3504, -827  ,  3480, -835  }
+                    shape = {  3480, -1315  ,  3680, -1211  ,  3680, -1051  ,  3480, -1155  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, -835  ,  3504, -827  ,  3504, -187  ,  3480, -195  }
+                    shape = {  3480, -1155  ,  3680, -1051  ,  3680, -731  ,  3480, -835  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, -195  ,  3504, -187  ,  3504, 1093  ,  3480, 1085  }
+                    shape = {  3480, -835  ,  3680, -731  ,  3680, -91  ,  3480, -195  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, 1085  ,  3504, 1093  ,  3504, 1513  ,  3480, 1507  }
+                    shape = {  3480, -195  ,  3680, -91  ,  3680, 1189  ,  3480, 1085  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3480, 2319  ,  3504, 2335  ,  3504, 2351  ,  3480, 2351  }
+                    shape = {  3480, 1085  ,  3680, 1189  ,  3680, 1571  ,  3480, 1507  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3504, -1307  ,  3516, -1301  ,  3516, -1141  ,  3504, -1147  }
+                    shape = {  3480, 2099  ,  3680, 2223  ,  3680, 2351  ,  3480, 2259  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3504, -1147  ,  3516, -1141  ,  3516, -821  ,  3504, -827  }
+                    shape = {  3480, 2259  ,  3680, 2351  ,  3480, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3504, -827  ,  3516, -821  ,  3516, -181  ,  3504, -187  }
+                    shape = {  3680, -1211  ,  3688, -1207  ,  3688, -1047  ,  3680, -1051  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3504, -187  ,  3516, -181  ,  3516, 1099  ,  3504, 1093  }
+                    shape = {  3680, -1051  ,  3688, -1047  ,  3688, -727  ,  3680, -731  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3504, 1093  ,  3516, 1099  ,  3516, 1515  ,  3504, 1513  }
+                    shape = {  3680, -731  ,  3688, -727  ,  3688, -87  ,  3680, -91  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3516, -1301  ,  3522, -1299  ,  3522, -1139  ,  3516, -1141  }
+                    shape = {  3680, -91  ,  3688, -87  ,  3688, 1193  ,  3680, 1189  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3516, -1141  ,  3522, -1139  ,  3522, -819  ,  3516, -821  }
+                    shape = {  3680, 1189  ,  3688, 1193  ,  3688, 1573  ,  3680, 1571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3516, -821  ,  3522, -819  ,  3522, -179  ,  3516, -181  }
+                    shape = {  3680, 2223  ,  3688, 2243  ,  3688, 2297  ,  3680, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3516, -181  ,  3522, -179  ,  3522, 1101  ,  3516, 1099  }
+                    shape = {  3688, -1207  ,  3698, -1205  ,  3698, -1045  ,  3688, -1047  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3516, 1099  ,  3522, 1101  ,  3522, 1517  ,  3516, 1515  }
+                    shape = {  3688, -1047  ,  3698, -1045  ,  3698, -725  ,  3688, -727  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3522, -1299  ,  3530, -1295  ,  3530, -1135  ,  3522, -1139  }
+                    shape = {  3688, -727  ,  3698, -725  ,  3698, -85  ,  3688, -87  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3522, -1139  ,  3530, -1135  ,  3530, -815  ,  3522, -819  }
+                    shape = {  3688, -87  ,  3698, -85  ,  3698, 1195  ,  3688, 1193  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3522, -819  ,  3530, -815  ,  3530, -175  ,  3522, -179  }
+                    shape = {  3688, 1193  ,  3698, 1195  ,  3698, 1577  ,  3688, 1573  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3522, -179  ,  3530, -175  ,  3530, 1105  ,  3522, 1101  }
+                    shape = {  3698, -1205  ,  3718, -1197  ,  3718, -1037  ,  3698, -1045  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3522, 1101  ,  3530, 1105  ,  3530, 1519  ,  3522, 1517  }
+                    shape = {  3698, -1045  ,  3718, -1037  ,  3718, -717  ,  3698, -725  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3530, -1295  ,  3580, -1269  ,  3580, -1109  ,  3530, -1135  }
+                    shape = {  3698, -725  ,  3718, -717  ,  3718, -77  ,  3698, -85  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3530, -1135  ,  3580, -1109  ,  3580, -789  ,  3530, -815  }
+                    shape = {  3698, -85  ,  3718, -77  ,  3718, 1203  ,  3698, 1195  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3530, -815  ,  3580, -789  ,  3580, -149  ,  3530, -175  }
+                    shape = {  3698, 1195  ,  3718, 1203  ,  3718, 1581  ,  3698, 1577  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3530, -175  ,  3580, -149  ,  3580, 1131  ,  3530, 1105  }
+                    shape = {  3718, -1197  ,  3728, -113  ,  3728, 47  ,  3718, -1037  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3530, 1105  ,  3580, 1131  ,  3580, 1537  ,  3530, 1519  }
+                    shape = {  3718, -1037  ,  3728, 47  ,  3728, 367  ,  3718, -717  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3580, -1269  ,  3680, -1211  ,  3680, -1051  ,  3580, -1109  }
+                    shape = {  3718, -717  ,  3728, 367  ,  3728, 1007  ,  3718, -77  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3580, -1109  ,  3680, -1051  ,  3680, -731  ,  3580, -789  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3580, -789  ,  3680, -731  ,  3680, -91  ,  3580, -149  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3580, -149  ,  3680, -91  ,  3680, 1189  ,  3580, 1131  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3580, 1131  ,  3680, 1189  ,  3680, 1571  ,  3580, 1537  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3680, -1211  ,  3718, -1197  ,  3718, -1037  ,  3680, -1051  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3680, -1051  ,  3718, -1037  ,  3718, -717  ,  3680, -731  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3680, -731  ,  3718, -717  ,  3718, -77  ,  3680, -91  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3680, -91  ,  3718, -77  ,  3718, 1203  ,  3680, 1189  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3680, 1189  ,  3718, 1203  ,  3718, 1581  ,  3680, 1571  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -1197  ,  3728, -165  ,  3728, -5  ,  3718, -1037  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -1037  ,  3728, -5  ,  3728, 315  ,  3718, -717  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -717  ,  3728, 315  ,  3728, 955  ,  3718, -77  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -77  ,  3728, 955  ,  3728, 1583  ,  3718, 1203  }
+                    shape = {  3718, -77  ,  3728, 1007  ,  3728, 1583  ,  3718, 1203  }
                     }
                      ,
                     {
@@ -2709,73 +2715,73 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3728, -165  ,  3738, -149  ,  3738, 11  ,  3728, -5  }
+                    shape = {  3728, -113  ,  3738, -97  ,  3738, 63  ,  3728, 47  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3728, -5  ,  3738, 11  ,  3738, 331  ,  3728, 315  }
+                    shape = {  3728, 47  ,  3738, 63  ,  3738, 383  ,  3728, 367  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3728, 315  ,  3738, 331  ,  3738, 971  ,  3728, 955  }
+                    shape = {  3728, 367  ,  3738, 383  ,  3738, 1023  ,  3728, 1007  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3728, 955  ,  3738, 971  ,  3738, 1603  ,  3728, 1583  }
+                    shape = {  3728, 1007  ,  3738, 1023  ,  3738, 1585  ,  3728, 1583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3738, -149  ,  3758, -137  ,  3758, 23  ,  3738, 11  }
+                    shape = {  3738, -97  ,  3758, -85  ,  3758, 75  ,  3738, 63  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3738, 11  ,  3758, 23  ,  3758, 343  ,  3738, 331  }
+                    shape = {  3738, 63  ,  3758, 75  ,  3758, 395  ,  3738, 383  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3738, 331  ,  3758, 343  ,  3758, 983  ,  3738, 971  }
+                    shape = {  3738, 383  ,  3758, 395  ,  3758, 1035  ,  3738, 1023  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3738, 971  ,  3758, 983  ,  3758, 1671  ,  3738, 1603  }
+                    shape = {  3738, 1023  ,  3758, 1035  ,  3758, 1589  ,  3738, 1585  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3758, -137  ,  3838, -129  ,  3838, 31  ,  3758, 23  }
+                    shape = {  3758, -85  ,  3838, -77  ,  3838, 83  ,  3758, 75  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3758, 23  ,  3838, 31  ,  3838, 351  ,  3758, 343  }
+                    shape = {  3758, 75  ,  3838, 83  ,  3838, 403  ,  3758, 395  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3758, 343  ,  3838, 351  ,  3838, 991  ,  3758, 983  }
+                    shape = {  3758, 395  ,  3838, 403  ,  3838, 1043  ,  3758, 1035  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3758, 983  ,  3838, 991  ,  3838, 1681  ,  3758, 1671  }
+                    shape = {  3758, 1035  ,  3838, 1043  ,  3838, 1617  ,  3758, 1589  }
                     }
 		}
 		,
@@ -2783,2131 +2789,2161 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2968, 249  ,  -2868, 249  ,  -2868, 409  ,  -2968, 251  }
+                    shape = {  -3074, 197  ,  -2874, 197  ,  -2874, 295  ,  -3074, 203  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2968, 251  ,  -2868, 409  ,  -2868, 529  }
+                    shape = {  -2874, 197  ,  -2674, 197  ,  -2674, 305  ,  -2874, 295  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2868, 249  ,  -2768, 249  ,  -2768, 409  ,  -2868, 409  }
+                    shape = {  -2674, 197  ,  -2474, 197  ,  -2474, 363  ,  -2674, 305  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2868, 409  ,  -2768, 409  ,  -2768, 559  ,  -2868, 529  }
+                    shape = {  -2474, 197  ,  -2274, 197  ,  -2274, 357  ,  -2474, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2768, 249  ,  -2568, 249  ,  -2568, 409  ,  -2768, 409  }
+                    shape = {  -2474, 357  ,  -2274, 357  ,  -2274, 465  ,  -2474, 363  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2768, 409  ,  -2568, 409  ,  -2568, 575  ,  -2768, 559  }
+                    shape = {  -2274, 197  ,  -2074, 197  ,  -2074, 357  ,  -2274, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2568, 249  ,  -2368, 249  ,  -2368, 409  ,  -2568, 409  }
+                    shape = {  -2274, 357  ,  -2074, 357  ,  -2074, 549  ,  -2274, 465  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2568, 409  ,  -2368, 409  ,  -2368, 613  ,  -2568, 575  }
+                    shape = {  -2074, 197  ,  -1874, 197  ,  -1874, 357  ,  -2074, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2368, 249  ,  -2168, 249  ,  -2168, 409  ,  -2368, 409  }
+                    shape = {  -2074, 357  ,  -1874, 357  ,  -1874, 625  ,  -2074, 549  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2368, 409  ,  -2168, 409  ,  -2168, 705  ,  -2368, 613  }
+                    shape = {  -1874, 197  ,  -1674, 197  ,  -1674, 357  ,  -1874, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2168, 249  ,  -1968, 249  ,  -1968, 409  ,  -2168, 409  }
+                    shape = {  -1874, 357  ,  -1674, 357  ,  -1674, 729  ,  -1874, 625  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2168, 409  ,  -1968, 409  ,  -1968, 801  ,  -2168, 705  }
+                    shape = {  -1674, 197  ,  -1474, 197  ,  -1474, 357  ,  -1674, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1968, 249  ,  -1768, 249  ,  -1768, 409  ,  -1968, 409  }
+                    shape = {  -1674, 357  ,  -1474, 357  ,  -1474, 677  ,  -1674, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1968, 409  ,  -1768, 409  ,  -1768, 729  ,  -1968, 729  }
+                    shape = {  -1674, 677  ,  -1474, 677  ,  -1474, 813  ,  -1674, 729  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1968, 729  ,  -1768, 729  ,  -1768, 879  ,  -1968, 801  }
+                    shape = {  -1474, 197  ,  -1274, 197  ,  -1274, 357  ,  -1474, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1768, 249  ,  -1568, 249  ,  -1568, 409  ,  -1768, 409  }
+                    shape = {  -1474, 357  ,  -1274, 357  ,  -1274, 677  ,  -1474, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1768, 409  ,  -1568, 409  ,  -1568, 729  ,  -1768, 729  }
+                    shape = {  -1474, 677  ,  -1274, 677  ,  -1274, 847  ,  -1474, 813  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1768, 729  ,  -1568, 729  ,  -1568, 969  ,  -1768, 879  }
+                    shape = {  -1274, 197  ,  -1174, 197  ,  -1174, 357  ,  -1274, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1568, 249  ,  -1368, 249  ,  -1368, 409  ,  -1568, 409  }
+                    shape = {  -1274, 357  ,  -1174, 357  ,  -1174, 677  ,  -1274, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1568, 409  ,  -1368, 409  ,  -1368, 729  ,  -1568, 729  }
+                    shape = {  -1274, 677  ,  -1174, 677  ,  -1174, 867  ,  -1274, 847  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1568, 729  ,  -1368, 729  ,  -1368, 1063  ,  -1568, 969  }
+                    shape = {  -1174, 197  ,  -1150, 197  ,  -1150, 357  ,  -1174, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1368, 249  ,  -1168, 249  ,  -1168, 409  ,  -1368, 409  }
+                    shape = {  -1174, 357  ,  -1150, 357  ,  -1150, 677  ,  -1174, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1368, 409  ,  -1168, 409  ,  -1168, 729  ,  -1368, 729  }
+                    shape = {  -1174, 677  ,  -1150, 677  ,  -1150, 873  ,  -1174, 867  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1368, 729  ,  -1168, 729  ,  -1168, 1115  ,  -1368, 1063  }
+                    shape = {  -1150, 197  ,  -1138, 197  ,  -1138, 357  ,  -1150, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1168, 249  ,  -1068, 261  ,  -1068, 421  ,  -1168, 409  }
+                    shape = {  -1150, 357  ,  -1138, 357  ,  -1138, 677  ,  -1150, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1168, 409  ,  -1068, 421  ,  -1068, 741  ,  -1168, 729  }
+                    shape = {  -1150, 677  ,  -1138, 677  ,  -1138, 875  ,  -1150, 873  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1168, 729  ,  -1068, 741  ,  -1068, 1127  ,  -1168, 1115  }
+                    shape = {  -1138, 197  ,  -1132, 197  ,  -1132, 357  ,  -1138, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1068, 261  ,  -1018, 287  ,  -1018, 447  ,  -1068, 421  }
+                    shape = {  -1138, 357  ,  -1132, 357  ,  -1132, 677  ,  -1138, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1068, 421  ,  -1018, 447  ,  -1018, 767  ,  -1068, 741  }
+                    shape = {  -1138, 677  ,  -1132, 677  ,  -1132, 759  ,  -1138, 875  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1068, 741  ,  -1018, 767  ,  -1018, 1137  ,  -1068, 1127  }
+                    shape = {  -1132, 197  ,  -1124, 197  ,  -1124, 357  ,  -1132, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1018, 287  ,  -994, 299  ,  -994, 459  ,  -1018, 447  }
+                    shape = {  -1132, 357  ,  -1124, 357  ,  -1124, 677  ,  -1132, 677  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1018, 447  ,  -994, 459  ,  -994, 779  ,  -1018, 767  }
+                    shape = {  -1132, 677  ,  -1124, 677  ,  -1124, 713  ,  -1132, 759  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1018, 767  ,  -994, 779  ,  -994, 1143  ,  -1018, 1137  }
+                    shape = {  -1132, 789  ,  -1124, 825  ,  -1124, 877  ,  -1132, 875  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -994, 299  ,  -982, 305  ,  -982, 465  ,  -994, 459  }
+                    shape = {  -1124, 197  ,  -1112, 197  ,  -1112, 357  ,  -1124, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -994, 459  ,  -982, 465  ,  -982, 785  ,  -994, 779  }
+                    shape = {  -1124, 357  ,  -1112, 357  ,  -1112, 673  ,  -1124, 713  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -994, 779  ,  -982, 785  ,  -982, 1147  ,  -994, 1143  }
+                    shape = {  -1124, 825  ,  -1112, 859  ,  -1112, 869  ,  -1124, 877  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -982, 305  ,  -976, 307  ,  -976, 467  ,  -982, 465  }
+                    shape = {  -1112, 197  ,  -1100, 197  ,  -1100, 357  ,  -1112, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -982, 465  ,  -976, 467  ,  -976, 787  ,  -982, 785  }
+                    shape = {  -1112, 357  ,  -1100, 357  ,  -1100, 633  ,  -1112, 673  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -982, 785  ,  -976, 787  ,  -976, 1147  ,  -982, 1147  }
+                    shape = {  -1100, 197  ,  -1088, 245  ,  -1088, 405  ,  -1100, 357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 307  ,  -968, 313  ,  -968, 473  ,  -976, 467  }
+                    shape = {  -1100, 357  ,  -1088, 405  ,  -1088, 593  ,  -1100, 633  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 467  ,  -968, 473  ,  -968, 793  ,  -976, 787  }
+                    shape = {  -1088, 245  ,  -1074, 349  ,  -1074, 509  ,  -1088, 405  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 787  ,  -968, 793  ,  -968, 1003  ,  -976, 1147  }
+                    shape = {  -1088, 405  ,  -1074, 509  ,  -1074, 529  ,  -1088, 593  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 307  ,  -968, 1085  ,  -968, 1149  ,  -976, 467  }
+                    shape = {  -938, -2231  ,  -924, -2231  ,  -924, -2071  ,  -938, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 467  ,  -968, 1149  ,  -976, 787  }
+                    shape = {  -938, -2071  ,  -924, -2071  ,  -924, -1751  ,  -938, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -976, 787  ,  -968, 1149  ,  -976, 1147  }
+                    shape = {  -938, -1751  ,  -924, -1751  ,  -924, -1111  ,  -938, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -968, 313  ,  -956, 323  ,  -956, 483  ,  -968, 473  }
+                    shape = {  -938, -1111  ,  -924, -1111  ,  -924, -529  ,  -938, -535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -968, 473  ,  -956, 483  ,  -956, 803  ,  -968, 793  }
+                    shape = {  -924, -2231  ,  -874, -2231  ,  -874, -2071  ,  -924, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -968, 793  ,  -956, 803  ,  -956, 957  ,  -968, 1003  }
+                    shape = {  -924, -2071  ,  -874, -2071  ,  -874, -1751  ,  -924, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -968, 1085  ,  -956, 1119  ,  -956, 1145  ,  -968, 1149  }
+                    shape = {  -924, -1751  ,  -874, -1751  ,  -874, -1111  ,  -924, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -956, 323  ,  -944, 335  ,  -944, 495  ,  -956, 483  }
+                    shape = {  -924, -1111  ,  -874, -1111  ,  -874, -501  ,  -924, -529  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -956, 483  ,  -944, 495  ,  -944, 815  ,  -956, 803  }
+                    shape = {  -874, -2231  ,  -674, -2231  ,  -674, -2071  ,  -874, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -956, 803  ,  -944, 815  ,  -944, 919  ,  -956, 957  }
+                    shape = {  -874, -2071  ,  -674, -2071  ,  -674, -1751  ,  -874, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -944, 335  ,  -932, 485  ,  -932, 645  ,  -944, 495  }
+                    shape = {  -874, -1751  ,  -674, -1751  ,  -674, -1111  ,  -874, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -944, 495  ,  -932, 645  ,  -932, 879  ,  -944, 815  }
+                    shape = {  -874, -1111  ,  -674, -1111  ,  -674, -397  ,  -874, -501  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -944, 815  ,  -932, 879  ,  -944, 919  }
+                    shape = {  -674, -2231  ,  -474, -2231  ,  -474, -2071  ,  -674, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -932, 485  ,  -926, 533  ,  -926, 693  ,  -932, 645  }
+                    shape = {  -674, -2071  ,  -474, -2071  ,  -474, -1751  ,  -674, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -932, 645  ,  -926, 693  ,  -926, 857  ,  -932, 879  }
+                    shape = {  -674, -1751  ,  -474, -1751  ,  -474, -1111  ,  -674, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -926, 533  ,  -918, 585  ,  -918, 745  ,  -926, 693  }
+                    shape = {  -674, -1111  ,  -474, -1111  ,  -474, -297  ,  -674, -397  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -926, 693  ,  -918, 745  ,  -918, 823  ,  -926, 857  }
+                    shape = {  -474, -2231  ,  -274, -2231  ,  -274, -2071  ,  -474, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -918, 585  ,  -910, 681  ,  -910, 761  ,  -918, 823  }
+                    shape = {  -474, -2071  ,  -274, -2071  ,  -274, -1751  ,  -474, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -776, -2231  ,  -768, -2231  ,  -768, -2071  ,  -776, -2071  }
+                    shape = {  -474, -1751  ,  -274, -1751  ,  -274, -1111  ,  -474, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -776, -2071  ,  -768, -2071  ,  -768, -1751  ,  -776, -1751  }
+                    shape = {  -474, -1111  ,  -274, -1111  ,  -274, -207  ,  -474, -297  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -776, -1751  ,  -768, -1751  ,  -768, -1111  ,  -776, -1111  }
+                    shape = {  -274, -2231  ,  -224, -2231  ,  -224, -2071  ,  -274, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -776, -1111  ,  -768, -1111  ,  -768, -461  ,  -776, -439  }
+                    shape = {  -274, -2071  ,  -224, -2071  ,  -224, -1751  ,  -274, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -768, -2231  ,  -568, -2231  ,  -568, -2071  ,  -768, -2071  }
+                    shape = {  -274, -1751  ,  -224, -1751  ,  -224, -1111  ,  -274, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -768, -2071  ,  -568, -2071  ,  -568, -1751  ,  -768, -1751  }
+                    shape = {  -274, -1111  ,  -224, -1111  ,  -224, -187  ,  -274, -207  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -768, -1751  ,  -568, -1751  ,  -568, -1111  ,  -768, -1111  }
+                    shape = {  -224, -2231  ,  -212, -2231  ,  -212, -2071  ,  -224, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -768, -1111  ,  -568, -1111  ,  -568, -375  ,  -768, -461  }
+                    shape = {  -224, -2071  ,  -212, -2071  ,  -212, -1751  ,  -224, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -568, -2231  ,  -368, -2231  ,  -368, -2071  ,  -568, -2071  }
+                    shape = {  -224, -1751  ,  -212, -1751  ,  -212, -1111  ,  -224, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -568, -2071  ,  -368, -2071  ,  -368, -1751  ,  -568, -1751  }
+                    shape = {  -224, -1111  ,  -212, -1111  ,  -212, -181  ,  -224, -187  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -568, -1751  ,  -368, -1751  ,  -368, -1111  ,  -568, -1111  }
+                    shape = {  -212, -2231  ,  -200, -2231  ,  -200, -2071  ,  -212, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -568, -1111  ,  -368, -1111  ,  -368, -263  ,  -568, -375  }
+                    shape = {  -212, -2071  ,  -200, -2071  ,  -200, -1751  ,  -212, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -368, -2231  ,  -168, -2231  ,  -168, -2071  ,  -368, -2071  }
+                    shape = {  -212, -1751  ,  -200, -1751  ,  -200, -1111  ,  -212, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -368, -2071  ,  -168, -2071  ,  -168, -1751  ,  -368, -1751  }
+                    shape = {  -212, -1111  ,  -200, -1111  ,  -200, -177  ,  -212, -181  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -368, -1751  ,  -168, -1751  ,  -168, -1111  ,  -368, -1111  }
+                    shape = {  -200, -2231  ,  -188, -2231  ,  -188, -2071  ,  -200, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -368, -1111  ,  -168, -1111  ,  -168, -181  ,  -368, -263  }
+                    shape = {  -200, -2071  ,  -188, -2071  ,  -188, -1751  ,  -200, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -168, -2231  ,  -68, -2231  ,  -68, -2071  ,  -168, -2071  }
+                    shape = {  -200, -1751  ,  -188, -1751  ,  -188, -1111  ,  -200, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -168, -2071  ,  -68, -2071  ,  -68, -1751  ,  -168, -1751  }
+                    shape = {  -200, -1111  ,  -188, -1111  ,  -188, -171  ,  -200, -177  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -168, -1751  ,  -68, -1751  ,  -68, -1111  ,  -168, -1111  }
+                    shape = {  -200, 587  ,  -188, 579  ,  -188, 721  ,  -200, 643  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -168, -1111  ,  -68, -1111  ,  -68, -135  ,  -168, -181  }
+                    shape = {  -196, 827  ,  -188, 755  ,  -188, 971  ,  -196, 919  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -68, -2231  ,  -56, -2231  ,  -56, -2071  ,  -68, -2071  }
+                    shape = {  -188, -2231  ,  -182, -2231  ,  -182, -2071  ,  -188, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -68, -2071  ,  -56, -2071  ,  -56, -1751  ,  -68, -1751  }
+                    shape = {  -188, -2071  ,  -182, -2071  ,  -182, -1751  ,  -188, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -68, -1751  ,  -56, -1751  ,  -56, -1111  ,  -68, -1111  }
+                    shape = {  -188, -1751  ,  -182, -1751  ,  -182, -1111  ,  -188, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -68, -1111  ,  -56, -1111  ,  -56, -131  ,  -68, -135  }
+                    shape = {  -188, -1111  ,  -182, -1111  ,  -182, -169  ,  -188, -171  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -56, -2231  ,  -44, -2231  ,  -44, -2071  ,  -56, -2071  }
+                    shape = {  -188, 755  ,  -182, 577  ,  -182, 737  ,  -188, 915  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -56, -2071  ,  -44, -2071  ,  -44, -1751  ,  -56, -1751  }
+                    shape = {  -188, 915  ,  -182, 737  ,  -182, 1011  ,  -188, 971  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -56, -1751  ,  -44, -1751  ,  -44, -1111  ,  -56, -1111  }
+                    shape = {  -188, 1399  ,  -182, 1385  ,  -182, 1461  ,  -188, 1453  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -56, -1111  ,  -44, -1111  ,  -44, -127  ,  -56, -131  }
+                    shape = {  -182, -2231  ,  -174, -2231  ,  -174, -2071  ,  -182, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -44, -2231  ,  -32, -2231  ,  -32, -2071  ,  -44, -2071  }
+                    shape = {  -182, -2071  ,  -174, -2071  ,  -174, -1751  ,  -182, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -44, -2071  ,  -32, -2071  ,  -32, -1751  ,  -44, -1751  }
+                    shape = {  -182, -1751  ,  -174, -1751  ,  -174, -1111  ,  -182, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -44, -1751  ,  -32, -1751  ,  -32, -1111  ,  -44, -1111  }
+                    shape = {  -182, -1111  ,  -174, -1111  ,  -174, -165  ,  -182, -169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -44, -1111  ,  -32, -1111  ,  -32, -121  ,  -44, -127  }
+                    shape = {  -182, 577  ,  -174, 577  ,  -174, 737  ,  -182, 737  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -44, 867  ,  -32, 853  ,  -32, 955  ,  -44, 899  }
+                    shape = {  -182, 737  ,  -174, 737  ,  -174, 1057  ,  -182, 1011  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, -2231  ,  -26, -2231  ,  -26, -2071  ,  -32, -2071  }
+                    shape = {  -182, 1011  ,  -174, 1057  ,  -174, 1173  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, -2071  ,  -26, -2071  ,  -26, -1751  ,  -32, -1751  }
+                    shape = {  -182, 1385  ,  -174, 1367  ,  -174, 1469  ,  -182, 1461  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, -1751  ,  -26, -1751  ,  -26, -1111  ,  -32, -1111  }
+                    shape = {  -174, -2231  ,  -162, -2231  ,  -162, -2071  ,  -174, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, -1111  ,  -26, -1111  ,  -26, -119  ,  -32, -121  }
+                    shape = {  -174, -2071  ,  -162, -2071  ,  -162, -1751  ,  -174, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, 853  ,  -26, 851  ,  -26, 1011  ,  -32, 955  }
+                    shape = {  -174, -1751  ,  -162, -1751  ,  -162, -1111  ,  -174, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, 955  ,  -26, 1011  ,  -26, 1255  }
+                    shape = {  -174, -1111  ,  -162, -1111  ,  -162, -157  ,  -174, -165  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, 1065  ,  -26, 851  ,  -26, 1011  ,  -32, 1219  }
+                    shape = {  -174, 577  ,  -162, 579  ,  -162, 739  ,  -174, 737  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, 1219  ,  -26, 1011  ,  -26, 1255  }
+                    shape = {  -174, 737  ,  -162, 739  ,  -162, 1059  ,  -174, 1057  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -32, 1683  ,  -26, 1665  ,  -26, 1729  ,  -32, 1715  }
+                    shape = {  -174, 1057  ,  -162, 1059  ,  -162, 1239  ,  -174, 1173  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, -2231  ,  -18, -2231  ,  -18, -2071  ,  -26, -2071  }
+                    shape = {  -174, 1367  ,  -162, 1331  ,  -162, 1479  ,  -174, 1469  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, -2071  ,  -18, -2071  ,  -18, -1751  ,  -26, -1751  }
+                    shape = {  -162, -2231  ,  -150, -2231  ,  -150, -2071  ,  -162, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, -1751  ,  -18, -1751  ,  -18, -1111  ,  -26, -1111  }
+                    shape = {  -162, -2071  ,  -150, -2071  ,  -150, -1751  ,  -162, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, -1111  ,  -18, -1111  ,  -18, -115  ,  -26, -119  }
+                    shape = {  -162, -1751  ,  -150, -1751  ,  -150, -1111  ,  -162, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, 851  ,  -18, 849  ,  -18, 1009  ,  -26, 1011  }
+                    shape = {  -162, -1111  ,  -150, -1111  ,  -150, -151  ,  -162, -157  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, 1011  ,  -18, 1009  ,  -18, 1387  ,  -26, 1255  }
+                    shape = {  -162, 579  ,  -150, 581  ,  -150, 741  ,  -162, 739  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -26, 1665  ,  -18, 1647  ,  -18, 1737  ,  -26, 1729  }
+                    shape = {  -162, 739  ,  -150, 741  ,  -150, 1061  ,  -162, 1059  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, -2231  ,  -6, -2231  ,  -6, -2071  ,  -18, -2071  }
+                    shape = {  -162, 1059  ,  -150, 1061  ,  -150, 1483  ,  -162, 1239  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, -2071  ,  -6, -2071  ,  -6, -1751  ,  -18, -1751  }
+                    shape = {  -150, -2231  ,  -124, -2231  ,  -124, -2071  ,  -150, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, -1751  ,  -6, -1751  ,  -6, -1111  ,  -18, -1111  }
+                    shape = {  -150, -2071  ,  -124, -2071  ,  -124, -1751  ,  -150, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, -1111  ,  -6, -1111  ,  -6, -109  ,  -18, -115  }
+                    shape = {  -150, -1751  ,  -124, -1751  ,  -124, -1111  ,  -150, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, 849  ,  -6, 849  ,  -6, 1009  ,  -18, 1009  }
+                    shape = {  -150, -1111  ,  -124, -1111  ,  -124, -135  ,  -150, -151  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, 1009  ,  -6, 1009  ,  -6, 1329  ,  -18, 1329  }
+                    shape = {  -150, 581  ,  -124, 593  ,  -124, 753  ,  -150, 741  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, 1329  ,  -6, 1329  ,  -6, 1491  ,  -18, 1387  }
+                    shape = {  -150, 741  ,  -124, 753  ,  -124, 1073  ,  -150, 1061  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -18, 1647  ,  -6, 1617  ,  -6, 1747  ,  -18, 1737  }
+                    shape = {  -150, 1061  ,  -124, 1073  ,  -124, 1491  ,  -150, 1483  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, -2231  ,  6, -2231  ,  6, -2071  ,  -6, -2071  }
+                    shape = {  -124, -2231  ,  -74, -2231  ,  -74, -2071  ,  -124, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, -2071  ,  6, -2071  ,  6, -1751  ,  -6, -1751  }
+                    shape = {  -124, -2071  ,  -74, -2071  ,  -74, -1751  ,  -124, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, -1751  ,  6, -1751  ,  6, -1111  ,  -6, -1111  }
+                    shape = {  -124, -1751  ,  -74, -1751  ,  -74, -1111  ,  -124, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, -1111  ,  6, -1111  ,  6, -101  ,  -6, -109  }
+                    shape = {  -124, -1111  ,  -74, -1111  ,  -74, -95  ,  -124, -135  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 849  ,  6, 853  ,  6, 1013  ,  -6, 1009  }
+                    shape = {  -124, 593  ,  -74, 617  ,  -74, 777  ,  -124, 753  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 1009  ,  6, 1013  ,  6, 1333  ,  -6, 1329  }
+                    shape = {  -124, 753  ,  -74, 777  ,  -74, 1097  ,  -124, 1073  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 1329  ,  6, 1333  ,  6, 1755  ,  -6, 1491  }
+                    shape = {  -124, 1073  ,  -74, 1097  ,  -74, 1501  ,  -124, 1491  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 1617  ,  6, 853  ,  6, 1013  ,  -6, 1747  }
+                    shape = {  -74, -2231  ,  126, -2231  ,  126, -2071  ,  -74, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 1747  ,  6, 1013  ,  6, 1333  }
+                    shape = {  -74, -2071  ,  126, -2071  ,  126, -1751  ,  -74, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -6, 1747  ,  6, 1333  ,  6, 1755  }
+                    shape = {  -74, -1751  ,  126, -1751  ,  126, -1111  ,  -74, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, -2231  ,  32, -2231  ,  32, -2071  ,  6, -2071  }
+                    shape = {  -74, -1111  ,  126, -1111  ,  126, 33  ,  -74, -95  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, -2071  ,  32, -2071  ,  32, -1751  ,  6, -1751  }
+                    shape = {  -74, 617  ,  126, 675  ,  126, 835  ,  -74, 777  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, -1751  ,  32, -1751  ,  32, -1111  ,  6, -1111  }
+                    shape = {  -74, 777  ,  126, 835  ,  126, 1155  ,  -74, 1097  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, -1111  ,  32, -1111  ,  32, -85  ,  6, -101  }
+                    shape = {  -74, 1097  ,  126, 1155  ,  126, 1559  ,  -74, 1501  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, 853  ,  32, 863  ,  32, 1023  ,  6, 1013  }
+                    shape = {  126, -2231  ,  326, -2231  ,  326, -2071  ,  126, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, 1013  ,  32, 1023  ,  32, 1343  ,  6, 1333  }
+                    shape = {  126, -2071  ,  326, -2071  ,  326, -1751  ,  126, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  6, 1333  ,  32, 1343  ,  32, 1763  ,  6, 1755  }
+                    shape = {  126, -1751  ,  326, -1751  ,  326, -1111  ,  126, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, -2231  ,  232, -2231  ,  232, -2071  ,  32, -2071  }
+                    shape = {  126, -1111  ,  326, -1111  ,  326, 129  ,  126, 33  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, -2071  ,  232, -2071  ,  232, -1751  ,  32, -1751  }
+                    shape = {  126, 675  ,  326, 737  ,  326, 897  ,  126, 835  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, -1751  ,  232, -1751  ,  232, -1111  ,  32, -1111  }
+                    shape = {  126, 835  ,  326, 897  ,  326, 1217  ,  126, 1155  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, -1111  ,  232, -1111  ,  232, 51  ,  32, -85  }
+                    shape = {  126, 1155  ,  326, 1217  ,  326, 1611  ,  126, 1559  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, 863  ,  232, 929  ,  232, 1089  ,  32, 1023  }
+                    shape = {  326, -2231  ,  526, -2231  ,  526, -2071  ,  326, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, 1023  ,  232, 1089  ,  232, 1409  ,  32, 1343  }
+                    shape = {  326, -2071  ,  526, -2071  ,  526, -1751  ,  326, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  32, 1343  ,  232, 1409  ,  232, 1815  ,  32, 1763  }
+                    shape = {  326, -1751  ,  526, -1751  ,  526, -1111  ,  326, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, -2231  ,  432, -2231  ,  432, -2071  ,  232, -2071  }
+                    shape = {  326, -1111  ,  526, -1111  ,  526, 209  ,  326, 129  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, -2071  ,  432, -2071  ,  432, -1751  ,  232, -1751  }
+                    shape = {  326, 737  ,  526, 821  ,  526, 981  ,  326, 897  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, -1751  ,  432, -1751  ,  432, -1111  ,  232, -1111  }
+                    shape = {  326, 897  ,  526, 981  ,  526, 1301  ,  326, 1217  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, -1111  ,  432, -1111  ,  432, 165  ,  232, 51  }
+                    shape = {  326, 1217  ,  526, 1301  ,  526, 1699  ,  326, 1611  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, 929  ,  432, 995  ,  432, 1155  ,  232, 1089  }
+                    shape = {  526, -2231  ,  726, -2231  ,  726, -2071  ,  526, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, 1089  ,  432, 1155  ,  432, 1475  ,  232, 1409  }
+                    shape = {  526, -2071  ,  726, -2071  ,  726, -1751  ,  526, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  232, 1409  ,  432, 1475  ,  432, 1863  ,  232, 1815  }
+                    shape = {  526, -1751  ,  726, -1751  ,  726, -1111  ,  526, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, -2231  ,  632, -2231  ,  632, -2071  ,  432, -2071  }
+                    shape = {  526, -1111  ,  726, -1111  ,  726, 169  ,  526, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, -2071  ,  632, -2071  ,  632, -1751  ,  432, -1751  }
+                    shape = {  526, 169  ,  726, 169  ,  726, 295  ,  526, 209  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, -1751  ,  632, -1751  ,  632, -1111  ,  432, -1111  }
+                    shape = {  526, 821  ,  726, 893  ,  726, 1053  ,  526, 981  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, -1111  ,  632, -1111  ,  632, 239  ,  432, 165  }
+                    shape = {  526, 981  ,  726, 1053  ,  726, 1373  ,  526, 1301  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, 995  ,  632, 1069  ,  632, 1229  ,  432, 1155  }
+                    shape = {  526, 1301  ,  726, 1373  ,  726, 1815  ,  526, 1699  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, 1155  ,  632, 1229  ,  632, 1549  ,  432, 1475  }
+                    shape = {  726, -2231  ,  926, -2231  ,  926, -2071  ,  726, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  432, 1475  ,  632, 1549  ,  632, 1949  ,  432, 1863  }
+                    shape = {  726, -2071  ,  926, -2071  ,  926, -1751  ,  726, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, -2231  ,  832, -2231  ,  832, -2071  ,  632, -2071  }
+                    shape = {  726, -1751  ,  926, -1751  ,  926, -1111  ,  726, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, -2071  ,  832, -2071  ,  832, -1751  ,  632, -1751  }
+                    shape = {  726, -1111  ,  926, -1111  ,  926, 169  ,  726, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, -1751  ,  832, -1751  ,  832, -1111  ,  632, -1111  }
+                    shape = {  726, 169  ,  926, 169  ,  926, 383  ,  726, 295  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, -1111  ,  832, -1111  ,  832, 169  ,  632, 169  }
+                    shape = {  726, 893  ,  926, 943  ,  926, 1103  ,  726, 1053  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, 169  ,  832, 169  ,  832, 315  ,  632, 239  }
+                    shape = {  726, 1053  ,  926, 1103  ,  926, 1423  ,  726, 1373  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, 1069  ,  832, 1141  ,  832, 1301  ,  632, 1229  }
+                    shape = {  726, 1373  ,  926, 1423  ,  926, 1889  ,  726, 1815  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, 1229  ,  832, 1301  ,  832, 1621  ,  632, 1549  }
+                    shape = {  926, -2231  ,  1026, -2231  ,  1026, -2071  ,  926, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  632, 1549  ,  832, 1621  ,  832, 2061  ,  632, 1949  }
+                    shape = {  926, -2071  ,  1026, -2071  ,  1026, -1751  ,  926, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, -2231  ,  1032, -2231  ,  1032, -2071  ,  832, -2071  }
+                    shape = {  926, -1751  ,  1026, -1751  ,  1026, -1111  ,  926, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, -2071  ,  1032, -2071  ,  1032, -1751  ,  832, -1751  }
+                    shape = {  926, -1111  ,  1026, -1111  ,  1026, 169  ,  926, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, -1751  ,  1032, -1751  ,  1032, -1111  ,  832, -1111  }
+                    shape = {  926, 169  ,  1026, 169  ,  1026, 497  ,  926, 383  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, -1111  ,  1032, -1111  ,  1032, 169  ,  832, 169  }
+                    shape = {  926, 943  ,  1026, 975  ,  1026, 1135  ,  926, 1103  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, 169  ,  1032, 169  ,  1032, 415  ,  832, 315  }
+                    shape = {  926, 1103  ,  1026, 1135  ,  1026, 1455  ,  926, 1423  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, 1141  ,  1032, 1205  ,  1032, 1365  ,  832, 1301  }
+                    shape = {  926, 1423  ,  1026, 1455  ,  1026, 1909  ,  926, 1889  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, 1301  ,  1032, 1365  ,  1032, 1685  ,  832, 1621  }
+                    shape = {  1026, -2231  ,  1126, -2231  ,  1126, -2071  ,  1026, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  832, 1621  ,  1032, 1685  ,  1032, 2141  ,  832, 2061  }
+                    shape = {  1026, -2071  ,  1126, -2071  ,  1126, -1751  ,  1026, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, -2231  ,  1232, -2231  ,  1232, -2071  ,  1032, -2071  }
+                    shape = {  1026, -1751  ,  1126, -1751  ,  1126, -1111  ,  1026, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, -2071  ,  1232, -2071  ,  1232, -1751  ,  1032, -1751  }
+                    shape = {  1026, -1111  ,  1126, -1111  ,  1126, 169  ,  1026, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, -1751  ,  1232, -1751  ,  1232, -1111  ,  1032, -1111  }
+                    shape = {  1026, 169  ,  1126, 169  ,  1126, 447  ,  1026, 497  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, -1111  ,  1232, -1111  ,  1232, 169  ,  1032, 169  }
+                    shape = {  1026, 975  ,  1126, 1005  ,  1126, 1165  ,  1026, 1135  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, 169  ,  1232, 169  ,  1232, 489  ,  1032, 415  }
+                    shape = {  1026, 1135  ,  1126, 1165  ,  1126, 1485  ,  1026, 1455  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, 1205  ,  1232, 1263  ,  1232, 1423  ,  1032, 1365  }
+                    shape = {  1026, 1455  ,  1126, 1485  ,  1126, 1921  ,  1026, 1909  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, 1365  ,  1232, 1423  ,  1232, 1743  ,  1032, 1685  }
+                    shape = {  1126, -2231  ,  1326, -2231  ,  1326, -2071  ,  1126, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1032, 1685  ,  1232, 1743  ,  1232, 2185  ,  1032, 2141  }
+                    shape = {  1126, -2071  ,  1326, -2071  ,  1326, -1751  ,  1126, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, -2231  ,  1432, -2231  ,  1432, -2071  ,  1232, -2071  }
+                    shape = {  1126, -1751  ,  1326, -1751  ,  1326, -1111  ,  1126, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, -2071  ,  1432, -2071  ,  1432, -1751  ,  1232, -1751  }
+                    shape = {  1126, -1111  ,  1326, -1111  ,  1326, 169  ,  1126, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, -1751  ,  1432, -1751  ,  1432, -1111  ,  1232, -1111  }
+                    shape = {  1126, 169  ,  1326, 169  ,  1326, 497  ,  1126, 447  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, -1111  ,  1432, -1111  ,  1432, 169  ,  1232, 169  }
+                    shape = {  1126, 1005  ,  1326, 1073  ,  1326, 1233  ,  1126, 1165  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, 169  ,  1432, 169  ,  1432, 529  ,  1232, 489  }
+                    shape = {  1126, 1165  ,  1326, 1233  ,  1326, 1553  ,  1126, 1485  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, 1263  ,  1432, 1319  ,  1432, 1479  ,  1232, 1423  }
+                    shape = {  1126, 1485  ,  1326, 1553  ,  1326, 1959  ,  1126, 1921  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, 1423  ,  1432, 1479  ,  1432, 1799  ,  1232, 1743  }
+                    shape = {  1326, -2231  ,  1526, -2231  ,  1526, -2071  ,  1326, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1232, 1743  ,  1432, 1799  ,  1432, 2223  ,  1232, 2185  }
+                    shape = {  1326, -2071  ,  1526, -2071  ,  1526, -1751  ,  1326, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, -2231  ,  1632, -2197  ,  1632, -2037  ,  1432, -2071  }
+                    shape = {  1326, -1751  ,  1526, -1751  ,  1526, -1111  ,  1326, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, -2071  ,  1632, -2037  ,  1632, -1717  ,  1432, -1751  }
+                    shape = {  1326, -1111  ,  1526, -1111  ,  1526, 169  ,  1326, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, -1751  ,  1632, -1717  ,  1632, -1077  ,  1432, -1111  }
+                    shape = {  1326, 169  ,  1526, 169  ,  1526, 565  ,  1326, 497  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, -1111  ,  1632, -1077  ,  1632, 203  ,  1432, 169  }
+                    shape = {  1326, 1073  ,  1526, 1133  ,  1526, 1293  ,  1326, 1233  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, 169  ,  1632, 203  ,  1632, 593  ,  1432, 529  }
+                    shape = {  1326, 1233  ,  1526, 1293  ,  1526, 1613  ,  1326, 1553  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, 1319  ,  1632, 1391  ,  1632, 1551  ,  1432, 1479  }
+                    shape = {  1326, 1553  ,  1526, 1613  ,  1526, 2009  ,  1326, 1959  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, 1479  ,  1632, 1551  ,  1632, 1871  ,  1432, 1799  }
+                    shape = {  1526, -2231  ,  1726, -2179  ,  1726, -2019  ,  1526, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1432, 1799  ,  1632, 1871  ,  1632, 2263  ,  1432, 2223  }
+                    shape = {  1526, -2071  ,  1726, -2019  ,  1726, -1699  ,  1526, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, -2197  ,  1832, -2141  ,  1832, -1981  ,  1632, -2037  }
+                    shape = {  1526, -1751  ,  1726, -1699  ,  1726, -1059  ,  1526, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, -2037  ,  1832, -1981  ,  1832, -1661  ,  1632, -1717  }
+                    shape = {  1526, -1111  ,  1726, -1059  ,  1726, 221  ,  1526, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, -1717  ,  1832, -1661  ,  1832, -1021  ,  1632, -1077  }
+                    shape = {  1526, 169  ,  1726, 221  ,  1726, 647  ,  1526, 565  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, -1077  ,  1832, -1021  ,  1832, 259  ,  1632, 203  }
+                    shape = {  1526, 1133  ,  1726, 1187  ,  1726, 1347  ,  1526, 1293  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, 203  ,  1832, 259  ,  1832, 685  ,  1632, 593  }
+                    shape = {  1526, 1293  ,  1726, 1347  ,  1726, 1667  ,  1526, 1613  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, 1391  ,  1832, 1451  ,  1832, 1611  ,  1632, 1551  }
+                    shape = {  1526, 1613  ,  1726, 1667  ,  1726, 2059  ,  1526, 2009  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, 1551  ,  1832, 1611  ,  1832, 1931  ,  1632, 1871  }
+                    shape = {  1726, -2179  ,  1926, -2091  ,  1926, -1931  ,  1726, -2019  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1632, 1871  ,  1832, 1931  ,  1832, 2315  ,  1632, 2263  }
+                    shape = {  1726, -2019  ,  1926, -1931  ,  1926, -1611  ,  1726, -1699  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, -2141  ,  2032, -2069  ,  2032, -1909  ,  1832, -1981  }
+                    shape = {  1726, -1699  ,  1926, -1611  ,  1926, -971  ,  1726, -1059  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, -1981  ,  2032, -1909  ,  2032, -1589  ,  1832, -1661  }
+                    shape = {  1726, -1059  ,  1926, -971  ,  1926, 309  ,  1726, 221  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, -1661  ,  2032, -1589  ,  2032, -949  ,  1832, -1021  }
+                    shape = {  1726, 221  ,  1926, 309  ,  1926, 707  ,  1726, 647  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, -1021  ,  2032, -949  ,  2032, 331  ,  1832, 259  }
+                    shape = {  1726, 1187  ,  1926, 1243  ,  1926, 1403  ,  1726, 1347  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, 259  ,  2032, 331  ,  2032, 745  ,  1832, 685  }
+                    shape = {  1726, 1347  ,  1926, 1403  ,  1926, 1723  ,  1726, 1667  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, 1451  ,  2032, 1489  ,  2032, 1649  ,  1832, 1611  }
+                    shape = {  1726, 1667  ,  1926, 1723  ,  1926, 2133  ,  1726, 2059  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, 1611  ,  2032, 1649  ,  2032, 1969  ,  1832, 1931  }
+                    shape = {  1926, -2091  ,  1976, -2071  ,  1976, -1911  ,  1926, -1931  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1832, 1931  ,  2032, 1969  ,  2032, 2351  ,  1832, 2315  }
+                    shape = {  1926, -1931  ,  1976, -1911  ,  1976, -1591  ,  1926, -1611  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, -2069  ,  2132, -2021  ,  2132, -1861  ,  2032, -1909  }
+                    shape = {  1926, -1611  ,  1976, -1591  ,  1976, -951  ,  1926, -971  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, -1909  ,  2132, -1861  ,  2132, -1541  ,  2032, -1589  }
+                    shape = {  1926, -971  ,  1976, -951  ,  1976, 329  ,  1926, 309  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, -1589  ,  2132, -1541  ,  2132, -901  ,  2032, -949  }
+                    shape = {  1926, 309  ,  1976, 329  ,  1976, 715  ,  1926, 707  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, -949  ,  2132, -901  ,  2132, 379  ,  2032, 331  }
+                    shape = {  1926, 1243  ,  1976, 1299  ,  1976, 1459  ,  1926, 1403  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, 331  ,  2132, 379  ,  2132, 767  ,  2032, 745  }
+                    shape = {  1926, 1403  ,  1976, 1459  ,  1976, 1779  ,  1926, 1723  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, 1489  ,  2132, 1565  ,  2132, 1725  ,  2032, 1649  }
+                    shape = {  1926, 1723  ,  1976, 1779  ,  1976, 2187  ,  1926, 2133  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, 1649  ,  2132, 1725  ,  2132, 2045  ,  2032, 1969  }
+                    shape = {  1976, -2071  ,  2000, -2063  ,  2000, -1903  ,  1976, -1911  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2032, 1969  ,  2132, 2045  ,  2132, 2351  ,  2032, 2351  }
+                    shape = {  1976, -1911  ,  2000, -1903  ,  2000, -1583  ,  1976, -1591  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, -2021  ,  2182, -2005  ,  2182, -1845  ,  2132, -1861  }
+                    shape = {  1976, -1591  ,  2000, -1583  ,  2000, -943  ,  1976, -951  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, -1861  ,  2182, -1845  ,  2182, -1525  ,  2132, -1541  }
+                    shape = {  1976, -951  ,  2000, -943  ,  2000, 337  ,  1976, 329  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, -1541  ,  2182, -1525  ,  2182, -885  ,  2132, -901  }
+                    shape = {  1976, 329  ,  2000, 337  ,  2000, 719  ,  1976, 715  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, -901  ,  2182, -885  ,  2182, 395  ,  2132, 379  }
+                    shape = {  1976, 1299  ,  2000, 1341  ,  2000, 1501  ,  1976, 1459  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, 379  ,  2182, 395  ,  2182, 777  ,  2132, 767  }
+                    shape = {  1976, 1459  ,  2000, 1501  ,  2000, 1821  ,  1976, 1779  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, 1565  ,  2182, 1673  ,  2182, 1833  ,  2132, 1725  }
+                    shape = {  1976, 1779  ,  2000, 1821  ,  2000, 2245  ,  1976, 2187  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, 1725  ,  2182, 1833  ,  2182, 2153  ,  2132, 2045  }
+                    shape = {  2000, -2063  ,  2026, -2055  ,  2026, -1895  ,  2000, -1903  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2132, 2045  ,  2182, 2153  ,  2182, 2351  ,  2132, 2351  }
+                    shape = {  2000, -1903  ,  2026, -1895  ,  2026, -1575  ,  2000, -1583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, -2005  ,  2206, -1997  ,  2206, -1837  ,  2182, -1845  }
+                    shape = {  2000, -1583  ,  2026, -1575  ,  2026, -935  ,  2000, -943  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, -1845  ,  2206, -1837  ,  2206, -1517  ,  2182, -1525  }
+                    shape = {  2000, -943  ,  2026, -935  ,  2026, 345  ,  2000, 337  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, -1525  ,  2206, -1517  ,  2206, -877  ,  2182, -885  }
+                    shape = {  2000, 337  ,  2026, 345  ,  2026, 725  ,  2000, 719  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, -885  ,  2206, -877  ,  2206, 403  ,  2182, 395  }
+                    shape = {  2000, 1341  ,  2026, 1419  ,  2026, 1579  ,  2000, 1501  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, 395  ,  2206, 403  ,  2206, 781  ,  2182, 777  }
+                    shape = {  2000, 1501  ,  2026, 1579  ,  2026, 1899  ,  2000, 1821  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, 1673  ,  2206, 1815  ,  2206, 1975  ,  2182, 1833  }
+                    shape = {  2000, 1821  ,  2026, 1899  ,  2026, 2349  ,  2000, 2245  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, 1833  ,  2206, 1975  ,  2206, 2295  ,  2182, 2153  }
+                    shape = {  2026, -2055  ,  2038, -2051  ,  2038, -1891  ,  2026, -1895  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2182, 2153  ,  2206, 2295  ,  2206, 2351  ,  2182, 2351  }
+                    shape = {  2026, -1895  ,  2038, -1891  ,  2038, -1571  ,  2026, -1575  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -1997  ,  2232, -1987  ,  2232, -1827  ,  2206, -1837  }
+                    shape = {  2026, -1575  ,  2038, -1571  ,  2038, -931  ,  2026, -935  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -1837  ,  2232, -1827  ,  2232, -1507  ,  2206, -1517  }
+                    shape = {  2026, -935  ,  2038, -931  ,  2038, 349  ,  2026, 345  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -1517  ,  2232, -1507  ,  2232, -867  ,  2206, -877  }
+                    shape = {  2026, 345  ,  2038, 349  ,  2038, 727  ,  2026, 725  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -877  ,  2232, -867  ,  2232, 413  ,  2206, 403  }
+                    shape = {  2026, 1419  ,  2038, 1511  ,  2038, 1671  ,  2026, 1579  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, 403  ,  2232, 413  ,  2232, 787  ,  2206, 781  }
+                    shape = {  2026, 1579  ,  2038, 1671  ,  2038, 1991  ,  2026, 1899  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, 1815  ,  2232, 1871  ,  2232, 2031  ,  2206, 1975  }
+                    shape = {  2026, 1899  ,  2038, 1991  ,  2038, 2351  ,  2026, 2349  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, 1975  ,  2232, 2031  ,  2232, 2351  ,  2206, 2351  }
+                    shape = {  2038, -2051  ,  2050, -2047  ,  2050, -1887  ,  2038, -1891  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, -1987  ,  2332, -1939  ,  2332, -1779  ,  2232, -1827  }
+                    shape = {  2038, -1891  ,  2050, -1887  ,  2050, -1567  ,  2038, -1571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, -1827  ,  2332, -1779  ,  2332, -1459  ,  2232, -1507  }
+                    shape = {  2038, -1571  ,  2050, -1567  ,  2050, -927  ,  2038, -931  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, -1507  ,  2332, -1459  ,  2332, -819  ,  2232, -867  }
+                    shape = {  2038, -931  ,  2050, -927  ,  2050, 353  ,  2038, 349  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, -867  ,  2332, -819  ,  2332, 461  ,  2232, 413  }
+                    shape = {  2038, 349  ,  2050, 353  ,  2050, 731  ,  2038, 727  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, 413  ,  2332, 461  ,  2332, 835  ,  2232, 787  }
+                    shape = {  2038, 1511  ,  2050, 1555  ,  2050, 1715  ,  2038, 1671  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, 1871  ,  2332, 1961  ,  2332, 2121  ,  2232, 2031  }
+                    shape = {  2038, 1671  ,  2050, 1715  ,  2050, 2035  ,  2038, 1991  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2232, 2031  ,  2332, 2121  ,  2332, 2351  ,  2232, 2351  }
+                    shape = {  2038, 1991  ,  2050, 2035  ,  2050, 2351  ,  2038, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, -1939  ,  2432, -1903  ,  2432, -1743  ,  2332, -1779  }
+                    shape = {  2050, -2047  ,  2076, -2037  ,  2076, -1877  ,  2050, -1887  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, -1779  ,  2432, -1743  ,  2432, -1423  ,  2332, -1459  }
+                    shape = {  2050, -1887  ,  2076, -1877  ,  2076, -1557  ,  2050, -1567  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, -1459  ,  2432, -1423  ,  2432, -783  ,  2332, -819  }
+                    shape = {  2050, -1567  ,  2076, -1557  ,  2076, -917  ,  2050, -927  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, -819  ,  2432, -783  ,  2432, 497  ,  2332, 461  }
+                    shape = {  2050, -927  ,  2076, -917  ,  2076, 363  ,  2050, 353  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, 461  ,  2432, 497  ,  2432, 889  ,  2332, 835  }
+                    shape = {  2050, 353  ,  2076, 363  ,  2076, 737  ,  2050, 731  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, 1961  ,  2432, 1997  ,  2432, 2157  ,  2332, 2121  }
+                    shape = {  2050, 1555  ,  2076, 1605  ,  2076, 1765  ,  2050, 1715  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2332, 2121  ,  2432, 2157  ,  2432, 2351  ,  2332, 2351  }
+                    shape = {  2050, 1715  ,  2076, 1765  ,  2076, 2085  ,  2050, 2035  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, -1903  ,  2532, -1859  ,  2532, -1699  ,  2432, -1743  }
+                    shape = {  2050, 2035  ,  2076, 2085  ,  2076, 2351  ,  2050, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, -1743  ,  2532, -1699  ,  2532, -1379  ,  2432, -1423  }
+                    shape = {  2076, -2037  ,  2126, -2015  ,  2126, -1855  ,  2076, -1877  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, -1423  ,  2532, -1379  ,  2532, -739  ,  2432, -783  }
+                    shape = {  2076, -1877  ,  2126, -1855  ,  2126, -1535  ,  2076, -1557  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, -783  ,  2532, -739  ,  2532, 541  ,  2432, 497  }
+                    shape = {  2076, -1557  ,  2126, -1535  ,  2126, -895  ,  2076, -917  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, 497  ,  2532, 541  ,  2532, 959  ,  2432, 889  }
+                    shape = {  2076, -917  ,  2126, -895  ,  2126, 385  ,  2076, 363  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, 1997  ,  2532, 2019  ,  2532, 2179  ,  2432, 2157  }
+                    shape = {  2076, 363  ,  2126, 385  ,  2126, 759  ,  2076, 737  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2432, 2157  ,  2532, 2179  ,  2532, 2351  ,  2432, 2351  }
+                    shape = {  2076, 1605  ,  2126, 1661  ,  2126, 1821  ,  2076, 1765  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, -1859  ,  2632, -1785  ,  2632, -1625  ,  2532, -1699  }
+                    shape = {  2076, 1765  ,  2126, 1821  ,  2126, 2141  ,  2076, 2085  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, -1699  ,  2632, -1625  ,  2632, -1305  ,  2532, -1379  }
+                    shape = {  2076, 2085  ,  2126, 2141  ,  2126, 2351  ,  2076, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, -1379  ,  2632, -1305  ,  2632, -665  ,  2532, -739  }
+                    shape = {  2126, -2015  ,  2326, -1935  ,  2326, -1775  ,  2126, -1855  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, -739  ,  2632, -665  ,  2632, 615  ,  2532, 541  }
+                    shape = {  2126, -1855  ,  2326, -1775  ,  2326, -1455  ,  2126, -1535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, 541  ,  2632, 615  ,  2632, 1047  ,  2532, 959  }
+                    shape = {  2126, -1535  ,  2326, -1455  ,  2326, -815  ,  2126, -895  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, 2019  ,  2632, 2051  ,  2632, 2211  ,  2532, 2179  }
+                    shape = {  2126, -895  ,  2326, -815  ,  2326, 465  ,  2126, 385  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2532, 2179  ,  2632, 2211  ,  2632, 2351  ,  2532, 2351  }
+                    shape = {  2126, 385  ,  2326, 465  ,  2326, 869  ,  2126, 759  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, -1785  ,  2732, -1711  ,  2732, -1551  ,  2632, -1625  }
+                    shape = {  2126, 1661  ,  2326, 1737  ,  2326, 1897  ,  2126, 1821  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, -1625  ,  2732, -1551  ,  2732, -1231  ,  2632, -1305  }
+                    shape = {  2126, 1821  ,  2326, 1897  ,  2326, 2217  ,  2126, 2141  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, -1305  ,  2732, -1231  ,  2732, -591  ,  2632, -665  }
+                    shape = {  2126, 2141  ,  2326, 2217  ,  2326, 2351  ,  2126, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, -665  ,  2732, -591  ,  2732, 689  ,  2632, 615  }
+                    shape = {  2326, -1935  ,  2526, -1799  ,  2526, -1639  ,  2326, -1775  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, 615  ,  2732, 689  ,  2732, 1113  ,  2632, 1047  }
+                    shape = {  2326, -1775  ,  2526, -1639  ,  2526, -1319  ,  2326, -1455  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, 2051  ,  2732, 2095  ,  2732, 2255  ,  2632, 2211  }
+                    shape = {  2326, -1455  ,  2526, -1319  ,  2526, -679  ,  2326, -815  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2632, 2211  ,  2732, 2255  ,  2732, 2351  ,  2632, 2351  }
+                    shape = {  2326, -815  ,  2526, -679  ,  2526, 601  ,  2326, 465  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, -1711  ,  2832, -1603  ,  2832, -1443  ,  2732, -1551  }
+                    shape = {  2326, 465  ,  2526, 601  ,  2526, 1031  ,  2326, 869  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, -1551  ,  2832, -1443  ,  2832, -1123  ,  2732, -1231  }
+                    shape = {  2326, 1737  ,  2526, 1803  ,  2526, 1963  ,  2326, 1897  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, -1231  ,  2832, -1123  ,  2832, -483  ,  2732, -591  }
+                    shape = {  2326, 1897  ,  2526, 1963  ,  2526, 2283  ,  2326, 2217  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, -591  ,  2832, -483  ,  2832, 797  ,  2732, 689  }
+                    shape = {  2326, 2217  ,  2526, 2283  ,  2526, 2351  ,  2326, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, 689  ,  2832, 797  ,  2832, 1189  ,  2732, 1113  }
+                    shape = {  2526, -1799  ,  2726, -1607  ,  2726, -1447  ,  2526, -1639  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, 2095  ,  2832, 2131  ,  2832, 2291  ,  2732, 2255  }
+                    shape = {  2526, -1639  ,  2726, -1447  ,  2726, -1127  ,  2526, -1319  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2732, 2255  ,  2832, 2291  ,  2832, 2351  ,  2732, 2351  }
+                    shape = {  2526, -1319  ,  2726, -1127  ,  2726, -487  ,  2526, -679  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, -1603  ,  3032, -1457  ,  3032, -1297  ,  2832, -1443  }
+                    shape = {  2526, -679  ,  2726, -487  ,  2726, 793  ,  2526, 601  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, -1443  ,  3032, -1297  ,  3032, -977  ,  2832, -1123  }
+                    shape = {  2526, 601  ,  2726, 793  ,  2726, 1171  ,  2526, 1031  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, -1123  ,  3032, -977  ,  3032, -337  ,  2832, -483  }
+                    shape = {  2526, 1803  ,  2726, 1881  ,  2726, 2041  ,  2526, 1963  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, -483  ,  3032, -337  ,  3032, 943  ,  2832, 797  }
+                    shape = {  2526, 1963  ,  2726, 2041  ,  2726, 2351  ,  2526, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, 797  ,  3032, 943  ,  3032, 1315  ,  2832, 1189  }
+                    shape = {  2726, -1607  ,  2926, -1477  ,  2926, -1317  ,  2726, -1447  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2832, 2131  ,  3032, 2223  ,  3032, 2351  ,  2832, 2351  }
+                    shape = {  2726, -1447  ,  2926, -1317  ,  2926, -997  ,  2726, -1127  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, -1457  ,  3232, -1369  ,  3232, -1209  ,  3032, -1297  }
+                    shape = {  2726, -1127  ,  2926, -997  ,  2926, -357  ,  2726, -487  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, -1297  ,  3232, -1209  ,  3232, -889  ,  3032, -977  }
+                    shape = {  2726, -487  ,  2926, -357  ,  2926, 923  ,  2726, 793  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, -977  ,  3232, -889  ,  3232, -249  ,  3032, -337  }
+                    shape = {  2726, 793  ,  2926, 923  ,  2926, 1307  ,  2726, 1171  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, -337  ,  3232, -249  ,  3232, 1031  ,  3032, 943  }
+                    shape = {  2726, 1881  ,  2926, 1967  ,  2926, 2127  ,  2726, 2041  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, 943  ,  3232, 1031  ,  3232, 1449  ,  3032, 1315  }
+                    shape = {  2726, 2041  ,  2926, 2127  ,  2926, 2351  ,  2726, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3032, 2223  ,  3232, 2293  ,  3232, 2351  ,  3032, 2351  }
+                    shape = {  2926, -1477  ,  3126, -1395  ,  3126, -1235  ,  2926, -1317  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, -1369  ,  3332, -1315  ,  3332, -1155  ,  3232, -1209  }
+                    shape = {  2926, -1317  ,  3126, -1235  ,  3126, -915  ,  2926, -997  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, -1209  ,  3332, -1155  ,  3332, -835  ,  3232, -889  }
+                    shape = {  2926, -997  ,  3126, -915  ,  3126, -275  ,  2926, -357  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, -889  ,  3332, -835  ,  3332, -195  ,  3232, -249  }
+                    shape = {  2926, -357  ,  3126, -275  ,  3126, 1005  ,  2926, 923  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, -249  ,  3332, -195  ,  3332, 1085  ,  3232, 1031  }
+                    shape = {  2926, 923  ,  3126, 1005  ,  3126, 1435  ,  2926, 1307  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, 1031  ,  3332, 1085  ,  3332, 1517  ,  3232, 1449  }
+                    shape = {  2926, 1967  ,  3126, 2041  ,  3126, 2201  ,  2926, 2127  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3232, 2293  ,  3332, 2327  ,  3332, 2351  ,  3232, 2351  }
+                    shape = {  2926, 2127  ,  3126, 2201  ,  3126, 2351  ,  2926, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3332, -1315  ,  3382, -1289  ,  3382, -1129  ,  3332, -1155  }
+                    shape = {  3126, -1395  ,  3326, -1295  ,  3326, -1135  ,  3126, -1235  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3332, -1155  ,  3382, -1129  ,  3382, -809  ,  3332, -835  }
+                    shape = {  3126, -1235  ,  3326, -1135  ,  3326, -815  ,  3126, -915  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3332, -835  ,  3382, -809  ,  3382, -169  ,  3332, -195  }
+                    shape = {  3126, -915  ,  3326, -815  ,  3326, -175  ,  3126, -275  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3332, -195  ,  3382, -169  ,  3382, 1111  ,  3332, 1085  }
+                    shape = {  3126, -275  ,  3326, -175  ,  3326, 1105  ,  3126, 1005  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3332, 1085  ,  3382, 1111  ,  3382, 1539  ,  3332, 1517  }
+                    shape = {  3126, 1005  ,  3326, 1105  ,  3326, 1517  ,  3126, 1435  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3382, -1289  ,  3406, -1277  ,  3406, -1117  ,  3382, -1129  }
+                    shape = {  3126, 2041  ,  3326, 2113  ,  3326, 2273  ,  3126, 2201  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3382, -1129  ,  3406, -1117  ,  3406, -797  ,  3382, -809  }
+                    shape = {  3126, 2201  ,  3326, 2273  ,  3326, 2351  ,  3126, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3382, -809  ,  3406, -797  ,  3406, -157  ,  3382, -169  }
+                    shape = {  3326, -1295  ,  3526, -1191  ,  3526, -1031  ,  3326, -1135  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3382, -169  ,  3406, -157  ,  3406, 1123  ,  3382, 1111  }
+                    shape = {  3326, -1135  ,  3526, -1031  ,  3526, -711  ,  3326, -815  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3382, 1111  ,  3406, 1123  ,  3406, 1547  ,  3382, 1539  }
+                    shape = {  3326, -815  ,  3526, -711  ,  3526, -71  ,  3326, -175  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3406, -1277  ,  3418, -1273  ,  3418, -1113  ,  3406, -1117  }
+                    shape = {  3326, -175  ,  3526, -71  ,  3526, 1209  ,  3326, 1105  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3406, -1117  ,  3418, -1113  ,  3418, -793  ,  3406, -797  }
+                    shape = {  3326, 1105  ,  3526, 1209  ,  3526, 1583  ,  3326, 1517  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3406, -797  ,  3418, -793  ,  3418, -153  ,  3406, -157  }
+                    shape = {  3326, 2113  ,  3526, 2209  ,  3526, 2351  ,  3326, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3406, -157  ,  3418, -153  ,  3418, 1127  ,  3406, 1123  }
+                    shape = {  3526, -1191  ,  3626, -1163  ,  3626, -1003  ,  3526, -1031  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3406, 1123  ,  3418, 1127  ,  3418, 1551  ,  3406, 1547  }
+                    shape = {  3526, -1031  ,  3626, -1003  ,  3626, -683  ,  3526, -711  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3418, -1273  ,  3432, -1267  ,  3432, -1107  ,  3418, -1113  }
+                    shape = {  3526, -711  ,  3626, -683  ,  3626, -43  ,  3526, -71  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3418, -1113  ,  3432, -1107  ,  3432, -787  ,  3418, -793  }
+                    shape = {  3526, -71  ,  3626, -43  ,  3626, 1237  ,  3526, 1209  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3418, -793  ,  3432, -787  ,  3432, -147  ,  3418, -153  }
+                    shape = {  3526, 1209  ,  3626, 1237  ,  3626, 1613  ,  3526, 1583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3418, -153  ,  3432, -147  ,  3432, 1133  ,  3418, 1127  }
+                    shape = {  3526, 2209  ,  3626, 2263  ,  3626, 2351  ,  3526, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3418, 1127  ,  3432, 1133  ,  3432, 1555  ,  3418, 1551  }
+                    shape = {  3626, -1163  ,  3676, -1145  ,  3676, -985  ,  3626, -1003  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3432, -1267  ,  3632, -1161  ,  3632, -1001  ,  3432, -1107  }
+                    shape = {  3626, -1003  ,  3676, -985  ,  3676, -665  ,  3626, -683  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3432, -1107  ,  3632, -1001  ,  3632, -681  ,  3432, -787  }
+                    shape = {  3626, -683  ,  3676, -665  ,  3676, -25  ,  3626, -43  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3432, -787  ,  3632, -681  ,  3632, -41  ,  3432, -147  }
+                    shape = {  3626, -43  ,  3676, -25  ,  3676, 1255  ,  3626, 1237  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3432, -147  ,  3632, -41  ,  3632, 1239  ,  3432, 1133  }
+                    shape = {  3626, 1237  ,  3676, 1255  ,  3676, 1637  ,  3626, 1613  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3432, 1133  ,  3632, 1239  ,  3632, 1619  ,  3432, 1555  }
+                    shape = {  3626, 2263  ,  3676, 2289  ,  3676, 2351  ,  3626, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3632, -1161  ,  3682, -1141  ,  3682, -981  ,  3632, -1001  }
+                    shape = {  3676, -1145  ,  3700, -1135  ,  3700, -975  ,  3676, -985  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3632, -1001  ,  3682, -981  ,  3682, -661  ,  3632, -681  }
+                    shape = {  3676, -985  ,  3700, -975  ,  3700, -655  ,  3676, -665  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3632, -681  ,  3682, -661  ,  3682, -21  ,  3632, -41  }
+                    shape = {  3676, -665  ,  3700, -655  ,  3700, -15  ,  3676, -25  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3632, -41  ,  3682, -21  ,  3682, 1259  ,  3632, 1239  }
+                    shape = {  3676, -25  ,  3700, -15  ,  3700, 1265  ,  3676, 1255  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3632, 1239  ,  3682, 1259  ,  3682, 1635  ,  3632, 1619  }
+                    shape = {  3676, 1255  ,  3700, 1265  ,  3700, 1651  ,  3676, 1637  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3682, -1141  ,  3706, -1133  ,  3706, -973  ,  3682, -981  }
+                    shape = {  3676, 2289  ,  3700, 2299  ,  3700, 2351  ,  3676, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3682, -981  ,  3706, -973  ,  3706, -653  ,  3682, -661  }
+                    shape = {  3700, -1135  ,  3712, -1131  ,  3712, -971  ,  3700, -975  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3682, -661  ,  3706, -653  ,  3706, -13  ,  3682, -21  }
+                    shape = {  3700, -975  ,  3712, -971  ,  3712, -651  ,  3700, -655  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3682, -21  ,  3706, -13  ,  3706, 1267  ,  3682, 1259  }
+                    shape = {  3700, -655  ,  3712, -651  ,  3712, -11  ,  3700, -15  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3682, 1259  ,  3706, 1267  ,  3706, 1641  ,  3682, 1635  }
+                    shape = {  3700, -15  ,  3712, -11  ,  3712, 1269  ,  3700, 1265  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3706, -1133  ,  3718, -1129  ,  3718, -969  ,  3706, -973  }
+                    shape = {  3700, 1265  ,  3712, 1269  ,  3712, 1657  ,  3700, 1651  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3706, -973  ,  3718, -969  ,  3718, -649  ,  3706, -653  }
+                    shape = {  3700, 2299  ,  3712, 2303  ,  3712, 2351  ,  3700, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3706, -653  ,  3718, -649  ,  3718, -9  ,  3706, -13  }
+                    shape = {  3712, -1131  ,  3718, -1129  ,  3718, -969  ,  3712, -971  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3706, -13  ,  3718, -9  ,  3718, 1271  ,  3706, 1267  }
+                    shape = {  3712, -971  ,  3718, -969  ,  3718, -649  ,  3712, -651  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3706, 1267  ,  3718, 1271  ,  3718, 1643  ,  3706, 1641  }
+                    shape = {  3712, -651  ,  3718, -649  ,  3718, -9  ,  3712, -11  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -1129  ,  3724, -247  ,  3724, -87  ,  3718, -969  }
+                    shape = {  3712, -11  ,  3718, -9  ,  3718, 1271  ,  3712, 1269  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -969  ,  3724, -87  ,  3724, 233  ,  3718, -649  }
+                    shape = {  3712, 1269  ,  3718, 1271  ,  3718, 1661  ,  3712, 1657  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -649  ,  3724, 233  ,  3724, 873  ,  3718, -9  }
+                    shape = {  3712, 2303  ,  3718, 2305  ,  3718, 2351  ,  3712, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, -9  ,  3724, 873  ,  3724, 1645  ,  3718, 1271  }
+                    shape = {  3718, -1129  ,  3726, 25  ,  3726, 185  ,  3718, -969  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3718, 1271  ,  3724, 1645  ,  3718, 1643  }
+                    shape = {  3718, -969  ,  3726, 185  ,  3726, 505  ,  3718, -649  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, -247  ,  3732, -229  ,  3732, -69  ,  3724, -87  }
+                    shape = {  3718, -649  ,  3726, 505  ,  3726, 1145  ,  3718, -9  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, -87  ,  3732, -69  ,  3732, 251  ,  3724, 233  }
+                    shape = {  3718, -9  ,  3726, 1145  ,  3726, 1665  ,  3718, 1271  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, 233  ,  3732, 251  ,  3732, 891  ,  3724, 873  }
+                    shape = {  3718, 1271  ,  3726, 1665  ,  3718, 1661  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, 873  ,  3732, 891  ,  3732, 1647  ,  3724, 1645  }
+                    shape = {  3718, 2305  ,  3726, 2307  ,  3726, 2351  ,  3718, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3732, -229  ,  3832, -201  ,  3832, -41  ,  3732, -69  }
+                    shape = {  3726, 25  ,  3782, 63  ,  3782, 223  ,  3726, 185  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3732, -69  ,  3832, -41  ,  3832, 279  ,  3732, 251  }
+                    shape = {  3726, 185  ,  3782, 223  ,  3782, 543  ,  3726, 505  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3732, 251  ,  3832, 279  ,  3832, 919  ,  3732, 891  }
+                    shape = {  3726, 505  ,  3782, 543  ,  3782, 1183  ,  3726, 1145  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3732, 891  ,  3832, 919  ,  3832, 1767  ,  3732, 1647  }
+                    shape = {  3726, 1145  ,  3782, 1183  ,  3782, 1697  ,  3726, 1665  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3726, 2307  ,  3782, 2325  ,  3782, 2351  ,  3726, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 63  ,  3838, 65  ,  3838, 225  ,  3782, 223  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 223  ,  3838, 225  ,  3838, 545  ,  3782, 543  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 543  ,  3838, 545  ,  3838, 1185  ,  3782, 1183  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 1183  ,  3838, 1185  ,  3838, 1723  ,  3782, 1697  }
                     }
 		}
 		,
@@ -4915,2041 +4951,2359 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2438, 321  ,  -2238, 321  ,  -2238, 439  ,  -2438, 323  }
+                    shape = {  -3072, 55  ,  -2972, 55  ,  -2972, 215  ,  -3072, 61  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2238, 321  ,  -2138, 321  ,  -2138, 481  ,  -2238, 439  }
+                    shape = {  -3072, 61  ,  -2972, 215  ,  -2972, 301  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2238, 439  ,  -2138, 481  ,  -2138, 769  }
+                    shape = {  -2972, 55  ,  -2872, 55  ,  -2872, 215  ,  -2972, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2138, 321  ,  -2038, 321  ,  -2038, 481  ,  -2138, 481  }
+                    shape = {  -2972, 215  ,  -2872, 215  ,  -2872, 345  ,  -2972, 301  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2138, 481  ,  -2038, 481  ,  -2038, 869  ,  -2138, 769  }
+                    shape = {  -2872, 55  ,  -2672, 55  ,  -2672, 215  ,  -2872, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2038, 321  ,  -1838, 321  ,  -1838, 481  ,  -2038, 481  }
+                    shape = {  -2872, 215  ,  -2672, 215  ,  -2672, 407  ,  -2872, 345  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2038, 481  ,  -1838, 481  ,  -1838, 801  ,  -2038, 801  }
+                    shape = {  -2672, 55  ,  -2472, 55  ,  -2472, 215  ,  -2672, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2038, 801  ,  -1838, 801  ,  -1838, 933  ,  -2038, 869  }
+                    shape = {  -2672, 215  ,  -2472, 215  ,  -2472, 449  ,  -2672, 407  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1838, 321  ,  -1638, 321  ,  -1638, 481  ,  -1838, 481  }
+                    shape = {  -2472, 55  ,  -2272, 55  ,  -2272, 215  ,  -2472, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1838, 481  ,  -1638, 481  ,  -1638, 801  ,  -1838, 801  }
+                    shape = {  -2472, 215  ,  -2272, 215  ,  -2272, 507  ,  -2472, 449  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1838, 801  ,  -1638, 801  ,  -1638, 973  ,  -1838, 933  }
+                    shape = {  -2272, 55  ,  -2072, 55  ,  -2072, 215  ,  -2272, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1638, 321  ,  -1438, 321  ,  -1438, 481  ,  -1638, 481  }
+                    shape = {  -2272, 215  ,  -2072, 215  ,  -2072, 583  ,  -2272, 507  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1638, 481  ,  -1438, 481  ,  -1438, 801  ,  -1638, 801  }
+                    shape = {  -2072, 55  ,  -1872, 55  ,  -1872, 215  ,  -2072, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1638, 801  ,  -1438, 801  ,  -1438, 1035  ,  -1638, 973  }
+                    shape = {  -2072, 215  ,  -1872, 215  ,  -1872, 535  ,  -2072, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1438, 321  ,  -1238, 321  ,  -1238, 481  ,  -1438, 481  }
+                    shape = {  -2072, 535  ,  -1872, 535  ,  -1872, 663  ,  -2072, 583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1438, 481  ,  -1238, 481  ,  -1238, 801  ,  -1438, 801  }
+                    shape = {  -1872, 55  ,  -1672, 55  ,  -1672, 215  ,  -1872, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1438, 801  ,  -1238, 801  ,  -1238, 1105  ,  -1438, 1035  }
+                    shape = {  -1872, 215  ,  -1672, 215  ,  -1672, 535  ,  -1872, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1238, 321  ,  -1038, 321  ,  -1038, 481  ,  -1238, 481  }
+                    shape = {  -1872, 535  ,  -1672, 535  ,  -1672, 767  ,  -1872, 663  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1238, 481  ,  -1038, 481  ,  -1038, 801  ,  -1238, 801  }
+                    shape = {  -1672, 55  ,  -1472, 55  ,  -1472, 215  ,  -1672, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1238, 801  ,  -1038, 801  ,  -1038, 1175  ,  -1238, 1105  }
+                    shape = {  -1672, 215  ,  -1472, 215  ,  -1472, 535  ,  -1672, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1038, 321  ,  -938, 333  ,  -938, 493  ,  -1038, 481  }
+                    shape = {  -1672, 535  ,  -1472, 535  ,  -1472, 893  ,  -1672, 767  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1038, 481  ,  -938, 493  ,  -938, 813  ,  -1038, 801  }
+                    shape = {  -1472, 55  ,  -1272, 55  ,  -1272, 215  ,  -1472, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1038, 801  ,  -938, 813  ,  -938, 1231  ,  -1038, 1175  }
+                    shape = {  -1472, 215  ,  -1272, 215  ,  -1272, 535  ,  -1472, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -938, 333  ,  -838, 387  ,  -838, 547  ,  -938, 493  }
+                    shape = {  -1472, 535  ,  -1272, 535  ,  -1272, 987  ,  -1472, 893  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -938, 493  ,  -838, 547  ,  -838, 867  ,  -938, 813  }
+                    shape = {  -1272, 55  ,  -1260, 51  ,  -1260, 211  ,  -1272, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -938, 813  ,  -838, 867  ,  -838, 1277  ,  -938, 1231  }
+                    shape = {  -1272, 215  ,  -1260, 211  ,  -1260, 531  ,  -1272, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -838, 387  ,  -638, 481  ,  -638, 641  ,  -838, 547  }
+                    shape = {  -1272, 535  ,  -1260, 531  ,  -1260, 991  ,  -1272, 987  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -838, 547  ,  -638, 641  ,  -638, 961  ,  -838, 867  }
+                    shape = {  -1260, -2231  ,  -1248, -2231  ,  -1248, -2071  ,  -1260, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -838, 867  ,  -638, 961  ,  -638, 1411  ,  -838, 1277  }
+                    shape = {  -1260, -2071  ,  -1248, -2071  ,  -1248, -1751  ,  -1260, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -638, 481  ,  -588, 509  ,  -588, 669  ,  -638, 641  }
+                    shape = {  -1260, -1751  ,  -1248, -1751  ,  -1248, -1111  ,  -1260, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -638, 641  ,  -588, 669  ,  -588, 989  ,  -638, 961  }
+                    shape = {  -1260, -1111  ,  -1248, -1111  ,  -1248, -567  ,  -1260, -573  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -638, 961  ,  -588, 989  ,  -588, 1433  ,  -638, 1411  }
+                    shape = {  -1260, 51  ,  -1248, 55  ,  -1248, 215  ,  -1260, 211  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -588, 509  ,  -564, 521  ,  -564, 681  ,  -588, 669  }
+                    shape = {  -1260, 211  ,  -1248, 215  ,  -1248, 535  ,  -1260, 531  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -588, 669  ,  -564, 681  ,  -564, 1001  ,  -588, 989  }
+                    shape = {  -1260, 531  ,  -1248, 535  ,  -1248, 993  ,  -1260, 991  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -588, 989  ,  -564, 1001  ,  -564, 1445  ,  -588, 1433  }
+                    shape = {  -1248, -2231  ,  -1222, -2231  ,  -1222, -2071  ,  -1248, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -564, 521  ,  -552, 527  ,  -552, 687  ,  -564, 681  }
+                    shape = {  -1248, -2071  ,  -1222, -2071  ,  -1222, -1751  ,  -1248, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -564, 681  ,  -552, 687  ,  -552, 1007  ,  -564, 1001  }
+                    shape = {  -1248, -1751  ,  -1222, -1751  ,  -1222, -1111  ,  -1248, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -564, 1001  ,  -552, 1007  ,  -552, 1451  ,  -564, 1445  }
+                    shape = {  -1248, -1111  ,  -1222, -1111  ,  -1222, -557  ,  -1248, -567  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -552, 527  ,  -546, 531  ,  -546, 691  ,  -552, 687  }
+                    shape = {  -1248, 55  ,  -1222, 67  ,  -1222, 227  ,  -1248, 215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -552, 687  ,  -546, 691  ,  -546, 1011  ,  -552, 1007  }
+                    shape = {  -1248, 215  ,  -1222, 227  ,  -1222, 547  ,  -1248, 535  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -552, 1007  ,  -546, 1011  ,  -546, 1453  ,  -552, 1451  }
+                    shape = {  -1248, 535  ,  -1222, 547  ,  -1222, 999  ,  -1248, 993  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -546, 531  ,  -538, 533  ,  -538, 693  ,  -546, 691  }
+                    shape = {  -1222, -2231  ,  -1172, -2231  ,  -1172, -2071  ,  -1222, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -546, 691  ,  -538, 693  ,  -538, 1013  ,  -546, 1011  }
+                    shape = {  -1222, -2071  ,  -1172, -2071  ,  -1172, -1751  ,  -1222, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -546, 1011  ,  -538, 1013  ,  -538, 1457  ,  -546, 1453  }
+                    shape = {  -1222, -1751  ,  -1172, -1751  ,  -1172, -1111  ,  -1222, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, -2231  ,  -488, -2231  ,  -488, -2071  ,  -538, -2071  }
+                    shape = {  -1222, -1111  ,  -1172, -1111  ,  -1172, -531  ,  -1222, -557  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, -2071  ,  -488, -2071  ,  -488, -1751  ,  -538, -1751  }
+                    shape = {  -1222, 67  ,  -1172, 93  ,  -1172, 253  ,  -1222, 227  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, -1751  ,  -488, -1751  ,  -488, -1111  ,  -538, -1111  }
+                    shape = {  -1222, 227  ,  -1172, 253  ,  -1172, 573  ,  -1222, 547  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, -1111  ,  -488, -1111  ,  -488, -177  ,  -538, -235  }
+                    shape = {  -1222, 547  ,  -1172, 573  ,  -1172, 1011  ,  -1222, 999  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, 533  ,  -488, 551  ,  -488, 711  ,  -538, 693  }
+                    shape = {  -1172, -2231  ,  -1072, -2231  ,  -1072, -2071  ,  -1172, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, 693  ,  -488, 711  ,  -488, 1031  ,  -538, 1013  }
+                    shape = {  -1172, -2071  ,  -1072, -2071  ,  -1072, -1751  ,  -1172, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -538, 1013  ,  -488, 1031  ,  -488, 1485  ,  -538, 1457  }
+                    shape = {  -1172, -1751  ,  -1072, -1751  ,  -1072, -1111  ,  -1172, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, -2231  ,  -438, -2231  ,  -438, -2071  ,  -488, -2071  }
+                    shape = {  -1172, -1111  ,  -1072, -1111  ,  -1072, -479  ,  -1172, -531  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, -2071  ,  -438, -2071  ,  -438, -1751  ,  -488, -1751  }
+                    shape = {  -1172, 93  ,  -1072, 133  ,  -1072, 293  ,  -1172, 253  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, -1751  ,  -438, -1751  ,  -438, -1111  ,  -488, -1111  }
+                    shape = {  -1172, 253  ,  -1072, 293  ,  -1072, 613  ,  -1172, 573  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, -1111  ,  -438, -1111  ,  -438, -281  ,  -488, -177  }
+                    shape = {  -1172, 573  ,  -1072, 613  ,  -1072, 1041  ,  -1172, 1011  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, 551  ,  -438, 567  ,  -438, 727  ,  -488, 711  }
+                    shape = {  -1072, -2231  ,  -972, -2231  ,  -972, -2071  ,  -1072, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, 711  ,  -438, 727  ,  -438, 1047  ,  -488, 1031  }
+                    shape = {  -1072, -2071  ,  -972, -2071  ,  -972, -1751  ,  -1072, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -488, 1031  ,  -438, 1047  ,  -438, 1509  ,  -488, 1485  }
+                    shape = {  -1072, -1751  ,  -972, -1751  ,  -972, -1111  ,  -1072, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, -2231  ,  -238, -2231  ,  -238, -2071  ,  -438, -2071  }
+                    shape = {  -1072, -1111  ,  -972, -1111  ,  -972, -449  ,  -1072, -479  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, -2071  ,  -238, -2071  ,  -238, -1751  ,  -438, -1751  }
+                    shape = {  -1072, 133  ,  -972, 179  ,  -972, 339  ,  -1072, 293  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, -1751  ,  -238, -1751  ,  -238, -1111  ,  -438, -1111  }
+                    shape = {  -1072, 293  ,  -972, 339  ,  -972, 659  ,  -1072, 613  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, -1111  ,  -238, -1111  ,  -238, -181  ,  -438, -281  }
+                    shape = {  -1072, 613  ,  -972, 659  ,  -972, 1079  ,  -1072, 1041  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, 567  ,  -238, 653  ,  -238, 813  ,  -438, 727  }
+                    shape = {  -972, -2231  ,  -922, -2231  ,  -922, -2071  ,  -972, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, 727  ,  -238, 813  ,  -238, 1133  ,  -438, 1047  }
+                    shape = {  -972, -2071  ,  -922, -2071  ,  -922, -1751  ,  -972, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -438, 1047  ,  -238, 1133  ,  -238, 1563  ,  -438, 1509  }
+                    shape = {  -972, -1751  ,  -922, -1751  ,  -922, -1111  ,  -972, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, -2231  ,  -38, -2231  ,  -38, -2071  ,  -238, -2071  }
+                    shape = {  -972, -1111  ,  -922, -1111  ,  -922, -435  ,  -972, -449  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, -2071  ,  -38, -2071  ,  -38, -1751  ,  -238, -1751  }
+                    shape = {  -972, 179  ,  -922, 211  ,  -922, 371  ,  -972, 339  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, -1751  ,  -38, -1751  ,  -38, -1111  ,  -238, -1111  }
+                    shape = {  -972, 339  ,  -922, 371  ,  -922, 691  ,  -972, 659  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, -1111  ,  -38, -1111  ,  -38, -115  ,  -238, -181  }
+                    shape = {  -972, 659  ,  -922, 691  ,  -922, 1091  ,  -972, 1079  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, 653  ,  -38, 753  ,  -38, 913  ,  -238, 813  }
+                    shape = {  -922, -2231  ,  -898, -2231  ,  -898, -2071  ,  -922, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, 813  ,  -38, 913  ,  -38, 1233  ,  -238, 1133  }
+                    shape = {  -922, -2071  ,  -898, -2071  ,  -898, -1751  ,  -922, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -238, 1133  ,  -38, 1233  ,  -38, 1631  ,  -238, 1563  }
+                    shape = {  -922, -1751  ,  -898, -1751  ,  -898, -1111  ,  -922, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, -2231  ,  -14, -2231  ,  -14, -2071  ,  -38, -2071  }
+                    shape = {  -922, -1111  ,  -898, -1111  ,  -898, -425  ,  -922, -435  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, -2071  ,  -14, -2071  ,  -14, -1751  ,  -38, -1751  }
+                    shape = {  -922, 211  ,  -898, 229  ,  -898, 389  ,  -922, 371  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, -1751  ,  -14, -1751  ,  -14, -1111  ,  -38, -1111  }
+                    shape = {  -922, 371  ,  -898, 389  ,  -898, 709  ,  -922, 691  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, -1111  ,  -14, -1111  ,  -14, -107  ,  -38, -115  }
+                    shape = {  -922, 691  ,  -898, 709  ,  -898, 1099  ,  -922, 1091  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, 753  ,  -14, 769  ,  -14, 929  ,  -38, 913  }
+                    shape = {  -898, -2231  ,  -886, -2231  ,  -886, -2071  ,  -898, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, 913  ,  -14, 929  ,  -14, 1249  ,  -38, 1233  }
+                    shape = {  -898, -2071  ,  -886, -2071  ,  -886, -1751  ,  -898, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -38, 1233  ,  -14, 1249  ,  -14, 1637  ,  -38, 1631  }
+                    shape = {  -898, -1751  ,  -886, -1751  ,  -886, -1111  ,  -898, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, -2231  ,  -2, -2231  ,  -2, -2071  ,  -14, -2071  }
+                    shape = {  -898, -1111  ,  -886, -1111  ,  -886, -421  ,  -898, -425  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, -2071  ,  -2, -2071  ,  -2, -1751  ,  -14, -1751  }
+                    shape = {  -898, 229  ,  -886, 237  ,  -886, 397  ,  -898, 389  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, -1751  ,  -2, -1751  ,  -2, -1111  ,  -14, -1111  }
+                    shape = {  -898, 389  ,  -886, 397  ,  -886, 717  ,  -898, 709  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, -1111  ,  -2, -1111  ,  -2, -101  ,  -14, -107  }
+                    shape = {  -898, 709  ,  -886, 717  ,  -886, 1101  ,  -898, 1099  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, 769  ,  -2, 779  ,  -2, 939  ,  -14, 929  }
+                    shape = {  -886, -2231  ,  -880, -2231  ,  -880, -2071  ,  -886, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, 929  ,  -2, 939  ,  -2, 1259  ,  -14, 1249  }
+                    shape = {  -886, -2071  ,  -880, -2071  ,  -880, -1751  ,  -886, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -14, 1249  ,  -2, 1259  ,  -2, 1639  ,  -14, 1637  }
+                    shape = {  -886, -1751  ,  -880, -1751  ,  -880, -1111  ,  -886, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, -2231  ,  4, -2231  ,  4, -2071  ,  -2, -2071  }
+                    shape = {  -886, -1111  ,  -880, -1111  ,  -880, -419  ,  -886, -421  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, -2071  ,  4, -2071  ,  4, -1751  ,  -2, -1751  }
+                    shape = {  -886, 237  ,  -880, 243  ,  -880, 403  ,  -886, 397  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, -1751  ,  4, -1751  ,  4, -1111  ,  -2, -1111  }
+                    shape = {  -886, 397  ,  -880, 403  ,  -880, 723  ,  -886, 717  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, -1111  ,  4, -1111  ,  4, -99  ,  -2, -101  }
+                    shape = {  -886, 717  ,  -880, 723  ,  -880, 869  ,  -886, 1101  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 779  ,  4, 785  ,  4, 945  ,  -2, 939  }
+                    shape = {  -880, -2231  ,  -872, -2231  ,  -872, -2071  ,  -880, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 939  ,  4, 945  ,  4, 1265  ,  -2, 1259  }
+                    shape = {  -880, -2071  ,  -872, -2071  ,  -872, -1751  ,  -880, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 1259  ,  4, 1265  ,  4, 1363  ,  -2, 1639  }
+                    shape = {  -880, -1751  ,  -872, -1751  ,  -872, -1111  ,  -880, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 779  ,  4, 1561  ,  4, 1639  ,  -2, 939  }
+                    shape = {  -880, -1111  ,  -872, -1111  ,  -872, -415  ,  -880, -419  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 939  ,  4, 1639  ,  -2, 1259  }
+                    shape = {  -880, 243  ,  -872, 249  ,  -872, 409  ,  -880, 403  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2, 1259  ,  4, 1639  ,  -2, 1639  }
+                    shape = {  -880, 403  ,  -872, 409  ,  -872, 729  ,  -880, 723  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, -2231  ,  12, -2231  ,  12, -2071  ,  4, -2071  }
+                    shape = {  -880, 723  ,  -872, 729  ,  -872, 799  ,  -880, 869  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, -2071  ,  12, -2071  ,  12, -1751  ,  4, -1751  }
+                    shape = {  -880, 995  ,  -872, 1043  ,  -872, 1101  ,  -880, 1101  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, -1751  ,  12, -1751  ,  12, -1111  ,  4, -1111  }
+                    shape = {  -872, -2231  ,  -860, -2231  ,  -860, -2071  ,  -872, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, -1111  ,  12, -1111  ,  12, -95  ,  4, -99  }
+                    shape = {  -872, -2071  ,  -860, -2071  ,  -860, -1751  ,  -872, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, 785  ,  12, 791  ,  12, 951  ,  4, 945  }
+                    shape = {  -872, -1751  ,  -860, -1751  ,  -860, -1111  ,  -872, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, 945  ,  12, 951  ,  12, 1271  ,  4, 1265  }
+                    shape = {  -872, -1111  ,  -860, -1111  ,  -860, -411  ,  -872, -415  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, 1265  ,  12, 1271  ,  12, 1319  ,  4, 1363  }
+                    shape = {  -872, 249  ,  -860, 263  ,  -860, 423  ,  -872, 409  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  4, 1561  ,  12, 1595  ,  12, 1637  ,  4, 1639  }
+                    shape = {  -872, 409  ,  -860, 423  ,  -860, 523  ,  -872, 799  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, -2231  ,  24, -2231  ,  24, -2071  ,  12, -2071  }
+                    shape = {  -872, 1043  ,  -864, 1069  ,  -864, 1097  ,  -872, 1101  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, -2071  ,  24, -2071  ,  24, -1751  ,  12, -1751  }
+                    shape = {  -860, -2231  ,  -848, -2231  ,  -848, -2071  ,  -860, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, -1751  ,  24, -1751  ,  24, -1111  ,  12, -1111  }
+                    shape = {  -860, -2071  ,  -848, -2071  ,  -848, -1751  ,  -860, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, -1111  ,  24, -1111  ,  24, -91  ,  12, -95  }
+                    shape = {  -860, -1751  ,  -848, -1751  ,  -848, -1111  ,  -860, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, 791  ,  24, 805  ,  24, 965  ,  12, 951  }
+                    shape = {  -860, -1111  ,  -848, -1111  ,  -848, -405  ,  -860, -411  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  12, 951  ,  24, 965  ,  24, 1025  ,  12, 1319  }
+                    shape = {  -860, 263  ,  -848, 277  ,  -848, 437  ,  -860, 423  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  24, -2231  ,  36, -2231  ,  36, -2071  ,  24, -2071  }
+                    shape = {  -860, 423  ,  -848, 437  ,  -848, 447  ,  -860, 523  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  24, -2071  ,  36, -2071  ,  36, -1751  ,  24, -1751  }
+                    shape = {  -848, -2231  ,  -836, -2231  ,  -836, -2071  ,  -848, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  24, -1751  ,  36, -1751  ,  36, -1111  ,  24, -1111  }
+                    shape = {  -848, -2071  ,  -836, -2071  ,  -836, -1751  ,  -848, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  24, -1111  ,  36, -1111  ,  36, -85  ,  24, -91  }
+                    shape = {  -848, -1751  ,  -836, -1751  ,  -836, -1111  ,  -848, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  24, 805  ,  36, 823  ,  36, 965  ,  24, 1025  }
+                    shape = {  -848, -1111  ,  -836, -1111  ,  -836, -399  ,  -848, -405  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  36, -2231  ,  48, -2231  ,  48, -2071  ,  36, -2071  }
+                    shape = {  -848, 277  ,  -836, 303  ,  -836, 385  ,  -848, 447  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  36, -2071  ,  48, -2071  ,  48, -1751  ,  36, -1751  }
+                    shape = {  -836, -2231  ,  -830, -2231  ,  -830, -2071  ,  -836, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  36, -1751  ,  48, -1751  ,  48, -1111  ,  36, -1111  }
+                    shape = {  -836, -2071  ,  -830, -2071  ,  -830, -1751  ,  -836, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  36, -1111  ,  48, -1111  ,  48, -79  ,  36, -85  }
+                    shape = {  -836, -1751  ,  -830, -1751  ,  -830, -1111  ,  -836, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  36, 823  ,  48, 859  ,  48, 889  ,  36, 965  }
+                    shape = {  -836, -1111  ,  -830, -1111  ,  -830, -397  ,  -836, -399  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  48, -2231  ,  54, -2231  ,  54, -2071  ,  48, -2071  }
+                    shape = {  -830, -2231  ,  -822, -2231  ,  -822, -2071  ,  -830, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  48, -2071  ,  54, -2071  ,  54, -1751  ,  48, -1751  }
+                    shape = {  -830, -2071  ,  -822, -2071  ,  -822, -1751  ,  -830, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  48, -1751  ,  54, -1751  ,  54, -1111  ,  48, -1111  }
+                    shape = {  -830, -1751  ,  -822, -1751  ,  -822, -1111  ,  -830, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  48, -1111  ,  54, -1111  ,  54, -77  ,  48, -79  }
+                    shape = {  -830, -1111  ,  -822, -1111  ,  -822, -393  ,  -830, -397  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  54, -2231  ,  62, -2231  ,  62, -2071  ,  54, -2071  }
+                    shape = {  -822, -2231  ,  -772, -2231  ,  -772, -2071  ,  -822, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  54, -2071  ,  62, -2071  ,  62, -1751  ,  54, -1751  }
+                    shape = {  -822, -2071  ,  -772, -2071  ,  -772, -1751  ,  -822, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  54, -1751  ,  62, -1751  ,  62, -1111  ,  54, -1111  }
+                    shape = {  -822, -1751  ,  -772, -1751  ,  -772, -1111  ,  -822, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  54, -1111  ,  62, -1111  ,  62, -73  ,  54, -77  }
+                    shape = {  -822, -1111  ,  -772, -1111  ,  -772, -373  ,  -822, -393  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  62, -2231  ,  162, -2231  ,  162, -2071  ,  62, -2071  }
+                    shape = {  -772, -2231  ,  -672, -2231  ,  -672, -2071  ,  -772, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  62, -2071  ,  162, -2071  ,  162, -1751  ,  62, -1751  }
+                    shape = {  -772, -2071  ,  -672, -2071  ,  -672, -1751  ,  -772, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  62, -1751  ,  162, -1751  ,  162, -1111  ,  62, -1111  }
+                    shape = {  -772, -1751  ,  -672, -1751  ,  -672, -1111  ,  -772, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  62, -1111  ,  162, -1111  ,  162, -35  ,  62, -73  }
+                    shape = {  -772, -1111  ,  -672, -1111  ,  -672, -337  ,  -772, -373  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  162, -2231  ,  362, -2231  ,  362, -2071  ,  162, -2071  }
+                    shape = {  -672, -2231  ,  -472, -2231  ,  -472, -2071  ,  -672, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  162, -2071  ,  362, -2071  ,  362, -1751  ,  162, -1751  }
+                    shape = {  -672, -2071  ,  -472, -2071  ,  -472, -1751  ,  -672, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  162, -1751  ,  362, -1751  ,  362, -1111  ,  162, -1111  }
+                    shape = {  -672, -1751  ,  -472, -1751  ,  -472, -1111  ,  -672, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  162, -1111  ,  362, -1111  ,  362, 77  ,  162, -35  }
+                    shape = {  -672, -1111  ,  -472, -1111  ,  -472, -215  ,  -672, -337  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  362, -2231  ,  562, -2231  ,  562, -2071  ,  362, -2071  }
+                    shape = {  -472, -2231  ,  -272, -2231  ,  -272, -2071  ,  -472, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  362, -2071  ,  562, -2071  ,  562, -1751  ,  362, -1751  }
+                    shape = {  -472, -2071  ,  -272, -2071  ,  -272, -1751  ,  -472, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  362, -1751  ,  562, -1751  ,  562, -1111  ,  362, -1111  }
+                    shape = {  -472, -1751  ,  -272, -1751  ,  -272, -1111  ,  -472, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  362, -1111  ,  562, -1111  ,  562, 185  ,  362, 77  }
+                    shape = {  -472, -1111  ,  -272, -1111  ,  -272, -107  ,  -472, -215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  562, -2231  ,  762, -2231  ,  762, -2071  ,  562, -2071  }
+                    shape = {  -272, -2231  ,  -72, -2231  ,  -72, -2071  ,  -272, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  562, -2071  ,  762, -2071  ,  762, -1751  ,  562, -1751  }
+                    shape = {  -272, -2071  ,  -72, -2071  ,  -72, -1751  ,  -272, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  562, -1751  ,  762, -1751  ,  762, -1111  ,  562, -1111  }
+                    shape = {  -272, -1751  ,  -72, -1751  ,  -72, -1111  ,  -272, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  562, -1111  ,  762, -1111  ,  762, 169  ,  562, 169  }
+                    shape = {  -272, -1111  ,  -72, -1111  ,  -72, -35  ,  -272, -107  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  562, 169  ,  762, 169  ,  762, 263  ,  562, 185  }
+                    shape = {  -72, -2231  ,  128, -2231  ,  128, -2071  ,  -72, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  762, -2231  ,  962, -2231  ,  962, -2071  ,  762, -2071  }
+                    shape = {  -72, -2071  ,  128, -2071  ,  128, -1751  ,  -72, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  762, -2071  ,  962, -2071  ,  962, -1751  ,  762, -1751  }
+                    shape = {  -72, -1751  ,  128, -1751  ,  128, -1111  ,  -72, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  762, -1751  ,  962, -1751  ,  962, -1111  ,  762, -1111  }
+                    shape = {  -72, -1111  ,  128, -1111  ,  128, 65  ,  -72, -35  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  762, -1111  ,  962, -1111  ,  962, 169  ,  762, 169  }
+                    shape = {  128, -2231  ,  178, -2231  ,  178, -2071  ,  128, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  762, 169  ,  962, 169  ,  962, 361  ,  762, 263  }
+                    shape = {  128, -2071  ,  178, -2071  ,  178, -1751  ,  128, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  962, -2231  ,  1062, -2231  ,  1062, -2071  ,  962, -2071  }
+                    shape = {  128, -1751  ,  178, -1751  ,  178, -1111  ,  128, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  962, -2071  ,  1062, -2071  ,  1062, -1751  ,  962, -1751  }
+                    shape = {  128, -1111  ,  178, -1111  ,  178, 95  ,  128, 65  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  962, -1751  ,  1062, -1751  ,  1062, -1111  ,  962, -1111  }
+                    shape = {  178, -2231  ,  202, -2231  ,  202, -2071  ,  178, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  962, -1111  ,  1062, -1111  ,  1062, 169  ,  962, 169  }
+                    shape = {  178, -2071  ,  202, -2071  ,  202, -1751  ,  178, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  962, 169  ,  1062, 169  ,  1062, 415  ,  962, 361  }
+                    shape = {  178, -1751  ,  202, -1751  ,  202, -1111  ,  178, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1062, -2231  ,  1074, -2231  ,  1074, -2071  ,  1062, -2071  }
+                    shape = {  178, -1111  ,  202, -1111  ,  202, 111  ,  178, 95  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1062, -2071  ,  1074, -2071  ,  1074, -1751  ,  1062, -1751  }
+                    shape = {  202, -2231  ,  214, -2231  ,  214, -2071  ,  202, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1062, -1751  ,  1074, -1751  ,  1074, -1111  ,  1062, -1111  }
+                    shape = {  202, -2071  ,  214, -2071  ,  214, -1751  ,  202, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1062, -1111  ,  1074, -1111  ,  1074, 169  ,  1062, 169  }
+                    shape = {  202, -1751  ,  214, -1751  ,  214, -1111  ,  202, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1062, 169  ,  1074, 169  ,  1074, 425  ,  1062, 415  }
+                    shape = {  202, -1111  ,  214, -1111  ,  214, 121  ,  202, 111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1074, -2231  ,  1086, -2231  ,  1086, -2071  ,  1074, -2071  }
+                    shape = {  206, 1071  ,  214, 1021  ,  214, 1181  ,  206, 1163  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1074, -2071  ,  1086, -2071  ,  1086, -1751  ,  1074, -1751  }
+                    shape = {  206, 1163  ,  214, 1181  ,  214, 1281  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1074, -1751  ,  1086, -1751  ,  1086, -1111  ,  1074, -1111  }
+                    shape = {  214, -2231  ,  220, -2231  ,  220, -2071  ,  214, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1074, -1111  ,  1086, -1111  ,  1086, 169  ,  1074, 169  }
+                    shape = {  214, -2071  ,  220, -2071  ,  220, -1751  ,  214, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1074, 169  ,  1086, 169  ,  1086, 433  ,  1074, 425  }
+                    shape = {  214, -1751  ,  220, -1751  ,  220, -1111  ,  214, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, -2231  ,  1098, -2231  ,  1098, -2071  ,  1086, -2071  }
+                    shape = {  214, -1111  ,  220, -1111  ,  220, 125  ,  214, 121  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, -2071  ,  1098, -2071  ,  1098, -1751  ,  1086, -1751  }
+                    shape = {  214, 847  ,  220, 837  ,  220, 909  ,  214, 871  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, -1751  ,  1098, -1751  ,  1098, -1111  ,  1086, -1111  }
+                    shape = {  214, 1021  ,  220, 981  ,  220, 1141  ,  214, 1181  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, -1111  ,  1098, -1111  ,  1098, 169  ,  1086, 169  }
+                    shape = {  214, 1181  ,  220, 1141  ,  220, 1411  ,  214, 1281  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, 169  ,  1098, 169  ,  1098, 443  ,  1086, 433  }
+                    shape = {  220, -2231  ,  228, -2231  ,  228, -2071  ,  220, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, 1609  ,  1098, 1535  ,  1098, 1695  ,  1086, 1701  }
+                    shape = {  220, -2071  ,  228, -2071  ,  228, -1751  ,  220, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1086, 1701  ,  1098, 1695  ,  1098, 1931  }
+                    shape = {  220, -1751  ,  228, -1751  ,  228, -1111  ,  220, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, -2231  ,  1104, -2231  ,  1104, -2071  ,  1098, -2071  }
+                    shape = {  220, -1111  ,  228, -1111  ,  228, 133  ,  220, 125  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, -2071  ,  1104, -2071  ,  1104, -1751  ,  1098, -1751  }
+                    shape = {  220, 981  ,  228, 833  ,  228, 993  ,  220, 1141  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, -1751  ,  1104, -1751  ,  1104, -1111  ,  1098, -1111  }
+                    shape = {  220, 1141  ,  228, 993  ,  228, 1313  ,  220, 1411  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, -1111  ,  1104, -1111  ,  1104, 169  ,  1098, 169  }
+                    shape = {  220, 1411  ,  228, 1313  ,  228, 1467  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 169  ,  1104, 169  ,  1104, 447  ,  1098, 443  }
+                    shape = {  220, 1603  ,  228, 1571  ,  228, 1649  ,  220, 1633  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1377  ,  1104, 1373  ,  1104, 1533  ,  1098, 1431  }
+                    shape = {  228, -2231  ,  240, -2231  ,  240, -2071  ,  228, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1431  ,  1104, 1533  ,  1104, 1853  }
+                    shape = {  228, -2071  ,  240, -2071  ,  240, -1751  ,  228, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1431  ,  1104, 1853  ,  1104, 1981  }
+                    shape = {  228, -1751  ,  240, -1751  ,  240, -1111  ,  228, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1535  ,  1104, 1373  ,  1104, 1533  ,  1098, 1695  }
+                    shape = {  228, -1111  ,  240, -1111  ,  240, 143  ,  228, 133  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1695  ,  1104, 1533  ,  1104, 1853  ,  1098, 1931  }
+                    shape = {  228, 833  ,  240, 831  ,  240, 991  ,  228, 993  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 1931  ,  1104, 1853  ,  1104, 1981  }
+                    shape = {  228, 993  ,  240, 991  ,  240, 1311  ,  228, 1313  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1098, 2155  ,  1104, 2127  ,  1104, 2181  ,  1098, 2161  }
+                    shape = {  228, 1313  ,  240, 1311  ,  240, 1661  ,  228, 1467  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, -2231  ,  1112, -2231  ,  1112, -2071  ,  1104, -2071  }
+                    shape = {  240, -2231  ,  252, -2231  ,  252, -2071  ,  240, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, -2071  ,  1112, -2071  ,  1112, -1751  ,  1104, -1751  }
+                    shape = {  240, -2071  ,  252, -2071  ,  252, -1751  ,  240, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, -1751  ,  1112, -1751  ,  1112, -1111  ,  1104, -1111  }
+                    shape = {  240, -1751  ,  252, -1751  ,  252, -1111  ,  240, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, -1111  ,  1112, -1111  ,  1112, 169  ,  1104, 169  }
+                    shape = {  240, -1111  ,  252, -1111  ,  252, 151  ,  240, 143  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, 169  ,  1112, 169  ,  1112, 453  ,  1104, 447  }
+                    shape = {  240, 831  ,  252, 831  ,  252, 991  ,  240, 991  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, 1373  ,  1112, 1371  ,  1112, 1531  ,  1104, 1533  }
+                    shape = {  240, 991  ,  252, 991  ,  252, 1311  ,  240, 1311  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, 1533  ,  1112, 1531  ,  1112, 1851  ,  1104, 1853  }
+                    shape = {  240, 1311  ,  252, 1311  ,  252, 1667  ,  240, 1661  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, 1853  ,  1112, 1851  ,  1112, 2041  ,  1104, 1981  }
+                    shape = {  252, -2231  ,  278, -2231  ,  278, -2071  ,  252, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1104, 2127  ,  1112, 2075  ,  1112, 2191  ,  1104, 2181  }
+                    shape = {  252, -2071  ,  278, -2071  ,  278, -1751  ,  252, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, -2231  ,  1124, -2231  ,  1124, -2071  ,  1112, -2071  }
+                    shape = {  252, -1751  ,  278, -1751  ,  278, -1111  ,  252, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, -2071  ,  1124, -2071  ,  1124, -1751  ,  1112, -1751  }
+                    shape = {  252, -1111  ,  278, -1111  ,  278, 169  ,  252, 151  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, -1751  ,  1124, -1751  ,  1124, -1111  ,  1112, -1111  }
+                    shape = {  252, 831  ,  278, 833  ,  278, 993  ,  252, 991  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, -1111  ,  1124, -1111  ,  1124, 169  ,  1112, 169  }
+                    shape = {  252, 991  ,  278, 993  ,  278, 1313  ,  252, 1311  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, 169  ,  1124, 169  ,  1124, 463  ,  1112, 453  }
+                    shape = {  252, 1311  ,  278, 1313  ,  278, 1681  ,  252, 1667  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, 1371  ,  1124, 1369  ,  1124, 1529  ,  1112, 1531  }
+                    shape = {  278, -2231  ,  328, -2231  ,  328, -2071  ,  278, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, 1531  ,  1124, 1529  ,  1124, 1849  ,  1112, 1851  }
+                    shape = {  278, -2071  ,  328, -2071  ,  328, -1751  ,  278, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1112, 1851  ,  1124, 1849  ,  1124, 2201  ,  1112, 2041  }
+                    shape = {  278, -1751  ,  328, -1751  ,  328, -1111  ,  278, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, -2231  ,  1136, -2231  ,  1136, -2071  ,  1124, -2071  }
+                    shape = {  278, -1111  ,  328, -1111  ,  328, 199  ,  278, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, -2071  ,  1136, -2071  ,  1136, -1751  ,  1124, -1751  }
+                    shape = {  278, 833  ,  328, 841  ,  328, 1001  ,  278, 993  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, -1751  ,  1136, -1751  ,  1136, -1111  ,  1124, -1111  }
+                    shape = {  278, 993  ,  328, 1001  ,  328, 1321  ,  278, 1313  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, -1111  ,  1136, -1111  ,  1136, 169  ,  1124, 169  }
+                    shape = {  278, 1313  ,  328, 1321  ,  328, 1701  ,  278, 1681  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, 169  ,  1136, 169  ,  1136, 473  ,  1124, 463  }
+                    shape = {  328, -2231  ,  528, -2231  ,  528, -2071  ,  328, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, 1369  ,  1136, 1369  ,  1136, 1529  ,  1124, 1529  }
+                    shape = {  328, -2071  ,  528, -2071  ,  528, -1751  ,  328, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, 1529  ,  1136, 1529  ,  1136, 1849  ,  1124, 1849  }
+                    shape = {  328, -1751  ,  528, -1751  ,  528, -1111  ,  328, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1124, 1849  ,  1136, 1849  ,  1136, 2207  ,  1124, 2201  }
+                    shape = {  328, -1111  ,  528, -1111  ,  528, 169  ,  328, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, -2231  ,  1162, -2231  ,  1162, -2071  ,  1136, -2071  }
+                    shape = {  328, 169  ,  528, 169  ,  528, 297  ,  328, 199  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, -2071  ,  1162, -2071  ,  1162, -1751  ,  1136, -1751  }
+                    shape = {  328, 841  ,  528, 889  ,  528, 1049  ,  328, 1001  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, -1751  ,  1162, -1751  ,  1162, -1111  ,  1136, -1111  }
+                    shape = {  328, 1001  ,  528, 1049  ,  528, 1369  ,  328, 1321  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, -1111  ,  1162, -1111  ,  1162, 169  ,  1136, 169  }
+                    shape = {  328, 1321  ,  528, 1369  ,  528, 1847  ,  328, 1701  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, 169  ,  1162, 169  ,  1162, 491  ,  1136, 473  }
+                    shape = {  528, -2231  ,  728, -2231  ,  728, -2071  ,  528, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, 1369  ,  1162, 1371  ,  1162, 1531  ,  1136, 1529  }
+                    shape = {  528, -2071  ,  728, -2071  ,  728, -1751  ,  528, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, 1529  ,  1162, 1531  ,  1162, 1851  ,  1136, 1849  }
+                    shape = {  528, -1751  ,  728, -1751  ,  728, -1111  ,  528, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1136, 1849  ,  1162, 1851  ,  1162, 2221  ,  1136, 2207  }
+                    shape = {  528, -1111  ,  728, -1111  ,  728, 169  ,  528, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, -2231  ,  1362, -2231  ,  1362, -2071  ,  1162, -2071  }
+                    shape = {  528, 169  ,  728, 169  ,  728, 365  ,  528, 297  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, -2071  ,  1362, -2071  ,  1362, -1751  ,  1162, -1751  }
+                    shape = {  528, 889  ,  728, 1003  ,  728, 1163  ,  528, 1049  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, -1751  ,  1362, -1751  ,  1362, -1111  ,  1162, -1111  }
+                    shape = {  528, 1049  ,  728, 1163  ,  728, 1483  ,  528, 1369  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, -1111  ,  1362, -1111  ,  1362, 169  ,  1162, 169  }
+                    shape = {  528, 1369  ,  728, 1483  ,  728, 1961  ,  528, 1847  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, 169  ,  1362, 169  ,  1362, 593  ,  1162, 491  }
+                    shape = {  728, -2231  ,  928, -2231  ,  928, -2071  ,  728, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, 1371  ,  1362, 1411  ,  1362, 1571  ,  1162, 1531  }
+                    shape = {  728, -2071  ,  928, -2071  ,  928, -1751  ,  728, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, 1531  ,  1362, 1571  ,  1362, 1891  ,  1162, 1851  }
+                    shape = {  728, -1751  ,  928, -1751  ,  928, -1111  ,  728, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1162, 1851  ,  1362, 1891  ,  1362, 2349  ,  1162, 2221  }
+                    shape = {  728, -1111  ,  928, -1111  ,  928, 169  ,  728, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, -2231  ,  1562, -2113  ,  1562, -1953  ,  1362, -2071  }
+                    shape = {  728, 169  ,  928, 169  ,  928, 457  ,  728, 365  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, -2071  ,  1562, -1953  ,  1562, -1633  ,  1362, -1751  }
+                    shape = {  728, 1003  ,  928, 1097  ,  928, 1257  ,  728, 1163  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, -1751  ,  1562, -1633  ,  1562, -993  ,  1362, -1111  }
+                    shape = {  728, 1163  ,  928, 1257  ,  928, 1577  ,  728, 1483  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, -1111  ,  1562, -993  ,  1562, 287  ,  1362, 169  }
+                    shape = {  728, 1483  ,  928, 1577  ,  928, 1985  ,  728, 1961  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, 169  ,  1562, 287  ,  1562, 665  ,  1362, 593  }
+                    shape = {  928, -2231  ,  1128, -2231  ,  1128, -2071  ,  928, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, 1411  ,  1562, 1513  ,  1562, 1673  ,  1362, 1571  }
+                    shape = {  928, -2071  ,  1128, -2071  ,  1128, -1751  ,  928, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, 1571  ,  1562, 1673  ,  1562, 1993  ,  1362, 1891  }
+                    shape = {  928, -1751  ,  1128, -1751  ,  1128, -1111  ,  928, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1362, 1891  ,  1562, 1993  ,  1562, 2351  ,  1362, 2349  }
+                    shape = {  928, -1111  ,  1128, -1111  ,  1128, 169  ,  928, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, -2113  ,  1762, -2027  ,  1762, -1867  ,  1562, -1953  }
+                    shape = {  928, 169  ,  1128, 169  ,  1128, 563  ,  928, 457  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, -1953  ,  1762, -1867  ,  1762, -1547  ,  1562, -1633  }
+                    shape = {  928, 1097  ,  1128, 1129  ,  1128, 1289  ,  928, 1257  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, -1633  ,  1762, -1547  ,  1762, -907  ,  1562, -993  }
+                    shape = {  928, 1257  ,  1128, 1289  ,  1128, 1609  ,  928, 1577  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, -993  ,  1762, -907  ,  1762, 373  ,  1562, 287  }
+                    shape = {  928, 1577  ,  1128, 1609  ,  1128, 2003  ,  928, 1985  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, 287  ,  1762, 373  ,  1762, 757  ,  1562, 665  }
+                    shape = {  1128, -2231  ,  1228, -2231  ,  1228, -2071  ,  1128, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, 1513  ,  1762, 1621  ,  1762, 1781  ,  1562, 1673  }
+                    shape = {  1128, -2071  ,  1228, -2071  ,  1228, -1751  ,  1128, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, 1673  ,  1762, 1781  ,  1762, 2101  ,  1562, 1993  }
+                    shape = {  1128, -1751  ,  1228, -1751  ,  1228, -1111  ,  1128, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1562, 1993  ,  1762, 2101  ,  1762, 2351  ,  1562, 2351  }
+                    shape = {  1128, -1111  ,  1228, -1111  ,  1228, 169  ,  1128, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, -2027  ,  1962, -1965  ,  1962, -1805  ,  1762, -1867  }
+                    shape = {  1128, 169  ,  1228, 169  ,  1228, 593  ,  1128, 563  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, -1867  ,  1962, -1805  ,  1962, -1485  ,  1762, -1547  }
+                    shape = {  1128, 1129  ,  1228, 1143  ,  1228, 1303  ,  1128, 1289  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, -1547  ,  1962, -1485  ,  1962, -845  ,  1762, -907  }
+                    shape = {  1128, 1289  ,  1228, 1303  ,  1228, 1623  ,  1128, 1609  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, -907  ,  1962, -845  ,  1962, 435  ,  1762, 373  }
+                    shape = {  1128, 1609  ,  1228, 1623  ,  1228, 2031  ,  1128, 2003  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, 373  ,  1962, 435  ,  1962, 861  ,  1762, 757  }
+                    shape = {  1228, -2231  ,  1328, -2179  ,  1328, -2019  ,  1228, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, 1621  ,  1962, 1661  ,  1962, 1821  ,  1762, 1781  }
+                    shape = {  1228, -2071  ,  1328, -2019  ,  1328, -1699  ,  1228, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, 1781  ,  1962, 1821  ,  1962, 2141  ,  1762, 2101  }
+                    shape = {  1228, -1751  ,  1328, -1699  ,  1328, -1059  ,  1228, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1762, 2101  ,  1962, 2141  ,  1962, 2351  ,  1762, 2351  }
+                    shape = {  1228, -1111  ,  1328, -1059  ,  1328, 221  ,  1228, 169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, -1965  ,  2162, -1887  ,  2162, -1727  ,  1962, -1805  }
+                    shape = {  1228, 169  ,  1328, 221  ,  1328, 627  ,  1228, 593  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, -1805  ,  2162, -1727  ,  2162, -1407  ,  1962, -1485  }
+                    shape = {  1228, 1143  ,  1328, 1169  ,  1328, 1329  ,  1228, 1303  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, -1485  ,  2162, -1407  ,  2162, -767  ,  1962, -845  }
+                    shape = {  1228, 1303  ,  1328, 1329  ,  1328, 1649  ,  1228, 1623  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, -845  ,  2162, -767  ,  2162, 513  ,  1962, 435  }
+                    shape = {  1228, 1623  ,  1328, 1649  ,  1328, 2077  ,  1228, 2031  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, 435  ,  2162, 513  ,  2162, 929  ,  1962, 861  }
+                    shape = {  1328, -2179  ,  1528, -2099  ,  1528, -1939  ,  1328, -2019  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, 1661  ,  2162, 1693  ,  2162, 1853  ,  1962, 1821  }
+                    shape = {  1328, -2019  ,  1528, -1939  ,  1528, -1619  ,  1328, -1699  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, 1821  ,  2162, 1853  ,  2162, 2173  ,  1962, 2141  }
+                    shape = {  1328, -1699  ,  1528, -1619  ,  1528, -979  ,  1328, -1059  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1962, 2141  ,  2162, 2173  ,  2162, 2351  ,  1962, 2351  }
+                    shape = {  1328, -1059  ,  1528, -979  ,  1528, 301  ,  1328, 221  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, -1887  ,  2362, -1795  ,  2362, -1635  ,  2162, -1727  }
+                    shape = {  1328, 221  ,  1528, 301  ,  1528, 675  ,  1328, 627  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, -1727  ,  2362, -1635  ,  2362, -1315  ,  2162, -1407  }
+                    shape = {  1328, 1169  ,  1528, 1271  ,  1528, 1431  ,  1328, 1329  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, -1407  ,  2362, -1315  ,  2362, -675  ,  2162, -767  }
+                    shape = {  1328, 1329  ,  1528, 1431  ,  1528, 1751  ,  1328, 1649  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, -767  ,  2362, -675  ,  2362, 605  ,  2162, 513  }
+                    shape = {  1328, 1649  ,  1528, 1751  ,  1528, 2169  ,  1328, 2077  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, 513  ,  2362, 605  ,  2362, 981  ,  2162, 929  }
+                    shape = {  1528, -2099  ,  1728, -2039  ,  1728, -1879  ,  1528, -1939  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, 1693  ,  2362, 1781  ,  2362, 1941  ,  2162, 1853  }
+                    shape = {  1528, -1939  ,  1728, -1879  ,  1728, -1559  ,  1528, -1619  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, 1853  ,  2362, 1941  ,  2362, 2261  ,  2162, 2173  }
+                    shape = {  1528, -1619  ,  1728, -1559  ,  1728, -919  ,  1528, -979  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2162, 2173  ,  2362, 2261  ,  2362, 2351  ,  2162, 2351  }
+                    shape = {  1528, -979  ,  1728, -919  ,  1728, 361  ,  1528, 301  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, -1795  ,  2562, -1729  ,  2562, -1569  ,  2362, -1635  }
+                    shape = {  1528, 301  ,  1728, 361  ,  1728, 847  ,  1528, 675  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, -1635  ,  2562, -1569  ,  2562, -1249  ,  2362, -1315  }
+                    shape = {  1528, 1271  ,  1728, 1363  ,  1728, 1523  ,  1528, 1431  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, -1315  ,  2562, -1249  ,  2562, -609  ,  2362, -675  }
+                    shape = {  1528, 1431  ,  1728, 1523  ,  1728, 1843  ,  1528, 1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, -675  ,  2562, -609  ,  2562, 671  ,  2362, 605  }
+                    shape = {  1528, 1751  ,  1728, 1843  ,  1728, 2219  ,  1528, 2169  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, 605  ,  2562, 671  ,  2562, 1057  ,  2362, 981  }
+                    shape = {  1728, -2039  ,  1928, -1985  ,  1928, -1825  ,  1728, -1879  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, 1781  ,  2562, 1885  ,  2562, 2045  ,  2362, 1941  }
+                    shape = {  1728, -1879  ,  1928, -1825  ,  1928, -1505  ,  1728, -1559  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, 1941  ,  2562, 2045  ,  2562, 2351  ,  2362, 2261  }
+                    shape = {  1728, -1559  ,  1928, -1505  ,  1928, -865  ,  1728, -919  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2362, 2261  ,  2562, 2351  ,  2362, 2351  }
+                    shape = {  1728, -919  ,  1928, -865  ,  1928, 415  ,  1728, 361  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, -1729  ,  2762, -1687  ,  2762, -1527  ,  2562, -1569  }
+                    shape = {  1728, 361  ,  1928, 415  ,  1928, 843  ,  1728, 847  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, -1569  ,  2762, -1527  ,  2762, -1207  ,  2562, -1249  }
+                    shape = {  1728, 1363  ,  1928, 1391  ,  1928, 1551  ,  1728, 1523  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, -1249  ,  2762, -1207  ,  2762, -567  ,  2562, -609  }
+                    shape = {  1728, 1523  ,  1928, 1551  ,  1928, 1871  ,  1728, 1843  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, -609  ,  2762, -567  ,  2762, 713  ,  2562, 671  }
+                    shape = {  1728, 1843  ,  1928, 1871  ,  1928, 2277  ,  1728, 2219  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, 671  ,  2762, 713  ,  2762, 1139  ,  2562, 1057  }
+                    shape = {  1928, -1985  ,  2128, -1911  ,  2128, -1751  ,  1928, -1825  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, 1885  ,  2762, 1927  ,  2762, 2087  ,  2562, 2045  }
+                    shape = {  1928, -1825  ,  2128, -1751  ,  2128, -1431  ,  1928, -1505  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2562, 2045  ,  2762, 2087  ,  2762, 2351  ,  2562, 2351  }
+                    shape = {  1928, -1505  ,  2128, -1431  ,  2128, -791  ,  1928, -865  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, -1687  ,  2962, -1613  ,  2962, -1453  ,  2762, -1527  }
+                    shape = {  1928, -865  ,  2128, -791  ,  2128, 489  ,  1928, 415  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, -1527  ,  2962, -1453  ,  2962, -1133  ,  2762, -1207  }
+                    shape = {  1928, 415  ,  2128, 489  ,  2128, 895  ,  1928, 843  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, -1207  ,  2962, -1133  ,  2962, -493  ,  2762, -567  }
+                    shape = {  1928, 1391  ,  2128, 1423  ,  2128, 1583  ,  1928, 1551  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, -567  ,  2962, -493  ,  2962, 787  ,  2762, 713  }
+                    shape = {  1928, 1551  ,  2128, 1583  ,  2128, 1903  ,  1928, 1871  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, 713  ,  2962, 787  ,  2962, 1201  ,  2762, 1139  }
+                    shape = {  1928, 1871  ,  2128, 1903  ,  2128, 2351  ,  1928, 2277  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, 1927  ,  2962, 1949  ,  2962, 2109  ,  2762, 2087  }
+                    shape = {  2128, -1911  ,  2328, -1831  ,  2328, -1671  ,  2128, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2762, 2087  ,  2962, 2109  ,  2962, 2351  ,  2762, 2351  }
+                    shape = {  2128, -1751  ,  2328, -1671  ,  2328, -1351  ,  2128, -1431  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, -1613  ,  3162, -1523  ,  3162, -1363  ,  2962, -1453  }
+                    shape = {  2128, -1431  ,  2328, -1351  ,  2328, -711  ,  2128, -791  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, -1453  ,  3162, -1363  ,  3162, -1043  ,  2962, -1133  }
+                    shape = {  2128, -791  ,  2328, -711  ,  2328, 569  ,  2128, 489  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, -1133  ,  3162, -1043  ,  3162, -403  ,  2962, -493  }
+                    shape = {  2128, 489  ,  2328, 569  ,  2328, 943  ,  2128, 895  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, -493  ,  3162, -403  ,  3162, 877  ,  2962, 787  }
+                    shape = {  2128, 1423  ,  2328, 1509  ,  2328, 1669  ,  2128, 1583  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, 787  ,  3162, 877  ,  3162, 1253  ,  2962, 1201  }
+                    shape = {  2128, 1583  ,  2328, 1669  ,  2328, 1989  ,  2128, 1903  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, 1949  ,  3162, 2021  ,  3162, 2181  ,  2962, 2109  }
+                    shape = {  2128, 1903  ,  2328, 1989  ,  2328, 2351  ,  2128, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2962, 2109  ,  3162, 2181  ,  3162, 2351  ,  2962, 2351  }
+                    shape = {  2328, -1831  ,  2528, -1779  ,  2528, -1619  ,  2328, -1671  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, -1523  ,  3362, -1473  ,  3362, -1313  ,  3162, -1363  }
+                    shape = {  2328, -1671  ,  2528, -1619  ,  2528, -1299  ,  2328, -1351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, -1363  ,  3362, -1313  ,  3362, -993  ,  3162, -1043  }
+                    shape = {  2328, -1351  ,  2528, -1299  ,  2528, -659  ,  2328, -711  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, -1043  ,  3362, -993  ,  3362, -353  ,  3162, -403  }
+                    shape = {  2328, -711  ,  2528, -659  ,  2528, 621  ,  2328, 569  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, -403  ,  3362, -353  ,  3362, 927  ,  3162, 877  }
+                    shape = {  2328, 569  ,  2528, 621  ,  2528, 1015  ,  2328, 943  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, 877  ,  3362, 927  ,  3362, 1313  ,  3162, 1253  }
+                    shape = {  2328, 1509  ,  2528, 1601  ,  2528, 1761  ,  2328, 1669  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, 2021  ,  3362, 2123  ,  3362, 2283  ,  3162, 2181  }
+                    shape = {  2328, 1669  ,  2528, 1761  ,  2528, 2081  ,  2328, 1989  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3162, 2181  ,  3362, 2283  ,  3362, 2351  ,  3162, 2351  }
+                    shape = {  2328, 1989  ,  2528, 2081  ,  2528, 2351  ,  2328, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, -1473  ,  3562, -1437  ,  3562, -1277  ,  3362, -1313  }
+                    shape = {  2528, -1779  ,  2728, -1739  ,  2728, -1579  ,  2528, -1619  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, -1313  ,  3562, -1277  ,  3562, -957  ,  3362, -993  }
+                    shape = {  2528, -1619  ,  2728, -1579  ,  2728, -1259  ,  2528, -1299  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, -993  ,  3562, -957  ,  3562, -317  ,  3362, -353  }
+                    shape = {  2528, -1299  ,  2728, -1259  ,  2728, -619  ,  2528, -659  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, -353  ,  3562, -317  ,  3562, 963  ,  3362, 927  }
+                    shape = {  2528, -659  ,  2728, -619  ,  2728, 661  ,  2528, 621  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, 927  ,  3562, 963  ,  3562, 1387  ,  3362, 1313  }
+                    shape = {  2528, 621  ,  2728, 661  ,  2728, 1089  ,  2528, 1015  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3362, 2123  ,  3562, 2167  ,  3562, 2351  ,  3362, 2351  }
+                    shape = {  2528, 1601  ,  2728, 1631  ,  2728, 1791  ,  2528, 1761  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, -1437  ,  3662, -1399  ,  3662, -1239  ,  3562, -1277  }
+                    shape = {  2528, 1761  ,  2728, 1791  ,  2728, 2111  ,  2528, 2081  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, -1277  ,  3662, -1239  ,  3662, -919  ,  3562, -957  }
+                    shape = {  2528, 2081  ,  2728, 2111  ,  2728, 2351  ,  2528, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, -957  ,  3662, -919  ,  3662, -279  ,  3562, -317  }
+                    shape = {  2728, -1739  ,  2928, -1665  ,  2928, -1505  ,  2728, -1579  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, -317  ,  3662, -279  ,  3662, 1001  ,  3562, 963  }
+                    shape = {  2728, -1579  ,  2928, -1505  ,  2928, -1185  ,  2728, -1259  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, 963  ,  3662, 1001  ,  3662, 1431  ,  3562, 1387  }
+                    shape = {  2728, -1259  ,  2928, -1185  ,  2928, -545  ,  2728, -619  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3562, 2167  ,  3662, 2171  ,  3662, 2351  ,  3562, 2351  }
+                    shape = {  2728, -619  ,  2928, -545  ,  2928, 735  ,  2728, 661  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, -1399  ,  3712, -1379  ,  3712, -1219  ,  3662, -1239  }
+                    shape = {  2728, 661  ,  2928, 735  ,  2928, 1141  ,  2728, 1089  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, -1239  ,  3712, -1219  ,  3712, -899  ,  3662, -919  }
+                    shape = {  2728, 1631  ,  2928, 1651  ,  2928, 1811  ,  2728, 1791  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, -919  ,  3712, -899  ,  3712, -259  ,  3662, -279  }
+                    shape = {  2728, 1791  ,  2928, 1811  ,  2928, 2131  ,  2728, 2111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, -279  ,  3712, -259  ,  3712, 1021  ,  3662, 1001  }
+                    shape = {  2728, 2111  ,  2928, 2131  ,  2928, 2351  ,  2728, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, 1001  ,  3712, 1021  ,  3712, 1445  ,  3662, 1431  }
+                    shape = {  2928, -1665  ,  3128, -1587  ,  3128, -1427  ,  2928, -1505  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3662, 2171  ,  3712, 2175  ,  3712, 2351  ,  3662, 2351  }
+                    shape = {  2928, -1505  ,  3128, -1427  ,  3128, -1107  ,  2928, -1185  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, -1379  ,  3724, -447  ,  3724, -287  ,  3712, -1219  }
+                    shape = {  2928, -1185  ,  3128, -1107  ,  3128, -467  ,  2928, -545  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, -1219  ,  3724, -287  ,  3724, 33  ,  3712, -899  }
+                    shape = {  2928, -545  ,  3128, -467  ,  3128, 813  ,  2928, 735  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, -899  ,  3724, 33  ,  3724, 673  ,  3712, -259  }
+                    shape = {  2928, 735  ,  3128, 813  ,  3128, 1187  ,  2928, 1141  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, -259  ,  3724, 673  ,  3724, 1447  ,  3712, 1021  }
+                    shape = {  2928, 1651  ,  3128, 1735  ,  3128, 1895  ,  2928, 1811  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, 1021  ,  3724, 1447  ,  3712, 1445  }
+                    shape = {  2928, 1811  ,  3128, 1895  ,  3128, 2215  ,  2928, 2131  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3712, 2175  ,  3724, 2175  ,  3724, 2351  ,  3712, 2351  }
+                    shape = {  2928, 2131  ,  3128, 2215  ,  3128, 2351  ,  2928, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, -447  ,  3736, -423  ,  3736, -263  ,  3724, -287  }
+                    shape = {  3128, -1587  ,  3328, -1547  ,  3328, -1387  ,  3128, -1427  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, -287  ,  3736, -263  ,  3736, 57  ,  3724, 33  }
+                    shape = {  3128, -1427  ,  3328, -1387  ,  3328, -1067  ,  3128, -1107  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, 33  ,  3736, 57  ,  3736, 697  ,  3724, 673  }
+                    shape = {  3128, -1107  ,  3328, -1067  ,  3328, -427  ,  3128, -467  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, 673  ,  3736, 697  ,  3736, 1449  ,  3724, 1447  }
+                    shape = {  3128, -467  ,  3328, -427  ,  3328, 853  ,  3128, 813  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3724, 2175  ,  3736, 2177  ,  3736, 2351  ,  3724, 2351  }
+                    shape = {  3128, 813  ,  3328, 853  ,  3328, 1245  ,  3128, 1187  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3736, -423  ,  3762, -407  ,  3762, -247  ,  3736, -263  }
+                    shape = {  3128, 1735  ,  3328, 1851  ,  3328, 2011  ,  3128, 1895  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3736, -263  ,  3762, -247  ,  3762, 73  ,  3736, 57  }
+                    shape = {  3128, 1895  ,  3328, 2011  ,  3328, 2331  ,  3128, 2215  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3736, 57  ,  3762, 73  ,  3762, 713  ,  3736, 697  }
+                    shape = {  3128, 2215  ,  3328, 2331  ,  3328, 2351  ,  3128, 2351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3736, 697  ,  3762, 713  ,  3762, 1453  ,  3736, 1449  }
+                    shape = {  3328, -1547  ,  3528, -1505  ,  3528, -1345  ,  3328, -1387  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3736, 2177  ,  3762, 2179  ,  3762, 2351  ,  3736, 2351  }
+                    shape = {  3328, -1387  ,  3528, -1345  ,  3528, -1025  ,  3328, -1067  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3762, -407  ,  3838, -401  ,  3838, -241  ,  3762, -247  }
+                    shape = {  3328, -1067  ,  3528, -1025  ,  3528, -385  ,  3328, -427  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3762, -247  ,  3838, -241  ,  3838, 79  ,  3762, 73  }
+                    shape = {  3328, -427  ,  3528, -385  ,  3528, 895  ,  3328, 853  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3762, 73  ,  3838, 79  ,  3838, 719  ,  3762, 713  }
+                    shape = {  3328, 853  ,  3528, 895  ,  3528, 1323  ,  3328, 1245  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3762, 713  ,  3838, 719  ,  3838, 1463  ,  3762, 1453  }
+                    shape = {  3328, 1851  ,  3528, 1905  ,  3528, 2065  ,  3328, 2011  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  3762, 2179  ,  3838, 2195  ,  3838, 2351  ,  3762, 2351  }
+                    shape = {  3328, 2011  ,  3528, 2065  ,  3528, 2351  ,  3328, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, -1505  ,  3628, -1463  ,  3628, -1303  ,  3528, -1345  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, -1345  ,  3628, -1303  ,  3628, -983  ,  3528, -1025  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, -1025  ,  3628, -983  ,  3628, -343  ,  3528, -385  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, -385  ,  3628, -343  ,  3628, 937  ,  3528, 895  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, 895  ,  3628, 937  ,  3628, 1363  ,  3528, 1323  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, 1905  ,  3628, 1917  ,  3628, 2077  ,  3528, 2065  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3528, 2065  ,  3628, 2077  ,  3628, 2351  ,  3528, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, -1463  ,  3678, -1439  ,  3678, -1279  ,  3628, -1303  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, -1303  ,  3678, -1279  ,  3678, -959  ,  3628, -983  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, -983  ,  3678, -959  ,  3678, -319  ,  3628, -343  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, -343  ,  3678, -319  ,  3678, 961  ,  3628, 937  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, 937  ,  3678, 961  ,  3678, 1381  ,  3628, 1363  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, 1917  ,  3678, 1925  ,  3678, 2085  ,  3628, 2077  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3628, 2077  ,  3678, 2085  ,  3678, 2351  ,  3628, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, -1439  ,  3702, -1427  ,  3702, -1267  ,  3678, -1279  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, -1279  ,  3702, -1267  ,  3702, -947  ,  3678, -959  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, -959  ,  3702, -947  ,  3702, -307  ,  3678, -319  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, -319  ,  3702, -307  ,  3702, 973  ,  3678, 961  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, 961  ,  3702, 973  ,  3702, 1385  ,  3678, 1381  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, 1925  ,  3702, 1929  ,  3702, 2089  ,  3678, 2085  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3678, 2085  ,  3702, 2089  ,  3702, 2351  ,  3678, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, -1427  ,  3714, -1423  ,  3714, -1263  ,  3702, -1267  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, -1267  ,  3714, -1263  ,  3714, -943  ,  3702, -947  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, -947  ,  3714, -943  ,  3714, -303  ,  3702, -307  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, -307  ,  3714, -303  ,  3714, 977  ,  3702, 973  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, 973  ,  3714, 977  ,  3714, 1389  ,  3702, 1385  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, 1929  ,  3714, 1933  ,  3714, 2093  ,  3702, 2089  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3702, 2089  ,  3714, 2093  ,  3714, 2351  ,  3702, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, -1423  ,  3720, -43  ,  3720, 117  ,  3714, -1263  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, -1263  ,  3720, 117  ,  3720, 437  ,  3714, -943  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, -943  ,  3720, 437  ,  3720, 1077  ,  3714, -303  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, -303  ,  3720, 1077  ,  3720, 1389  ,  3714, 977  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, 977  ,  3720, 1389  ,  3714, 1389  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, 1933  ,  3720, 1933  ,  3720, 2093  ,  3714, 2093  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3714, 2093  ,  3720, 2093  ,  3720, 2351  ,  3714, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, -43  ,  3728, -7  ,  3728, 153  ,  3720, 117  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, 117  ,  3728, 153  ,  3728, 473  ,  3720, 437  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, 437  ,  3728, 473  ,  3728, 1113  ,  3720, 1077  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, 1077  ,  3728, 1113  ,  3728, 1391  ,  3720, 1389  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, 1933  ,  3728, 1935  ,  3728, 2095  ,  3720, 2093  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3720, 2093  ,  3728, 2095  ,  3728, 2351  ,  3720, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, -7  ,  3782, 27  ,  3782, 187  ,  3728, 153  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, 153  ,  3782, 187  ,  3782, 507  ,  3728, 473  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, 473  ,  3782, 507  ,  3782, 1147  ,  3728, 1113  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, 1113  ,  3782, 1147  ,  3782, 1397  ,  3728, 1391  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, 1935  ,  3782, 1953  ,  3782, 2113  ,  3728, 2095  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3728, 2095  ,  3782, 2113  ,  3782, 2351  ,  3728, 2351  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 27  ,  3838, 29  ,  3838, 189  ,  3782, 187  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 187  ,  3838, 189  ,  3838, 509  ,  3782, 507  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 507  ,  3838, 509  ,  3838, 1149  ,  3782, 1147  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 1147  ,  3838, 1149  ,  3838, 1409  ,  3782, 1397  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 1953  ,  3838, 1977  ,  3838, 2137  ,  3782, 2113  }
+                    }
+                     ,
+                    {
+                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
+                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
+                    shape = {  3782, 2113  ,  3838, 2137  ,  3838, 2351  ,  3782, 2351  }
                     }
 		}
 		,
@@ -6957,1399 +7311,895 @@ function M.physicsData(scale)
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2694, 521  ,  -2494, 521  ,  -2494, 653  ,  -2694, 523  }
+                    shape = {  -2626, 91  ,  -2426, 91  ,  -2426, 195  ,  -2626, 93  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2494, 521  ,  -2294, 521  ,  -2294, 691  ,  -2494, 653  }
+                    shape = {  -2426, 91  ,  -2226, 91  ,  -2226, 219  ,  -2426, 195  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2294, 521  ,  -2094, 521  ,  -2094, 703  ,  -2294, 691  }
+                    shape = {  -2226, 91  ,  -2026, 91  ,  -2026, 207  ,  -2226, 219  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2094, 521  ,  -1894, 521  ,  -1894, 681  ,  -2094, 681  }
+                    shape = {  -2026, 91  ,  -1826, 91  ,  -1826, 249  ,  -2026, 207  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -2094, 681  ,  -1894, 681  ,  -1894, 765  ,  -2094, 703  }
+                    shape = {  -1826, 91  ,  -1626, 91  ,  -1626, 251  ,  -1826, 249  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1894, 521  ,  -1694, 521  ,  -1694, 681  ,  -1894, 681  }
+                    shape = {  -1826, 249  ,  -1626, 251  ,  -1626, 377  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1894, 681  ,  -1694, 681  ,  -1694, 859  ,  -1894, 765  }
+                    shape = {  -1626, 91  ,  -1426, 91  ,  -1426, 251  ,  -1626, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1694, 521  ,  -1494, 521  ,  -1494, 681  ,  -1694, 681  }
+                    shape = {  -1626, 251  ,  -1426, 251  ,  -1426, 471  ,  -1626, 377  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1694, 681  ,  -1494, 681  ,  -1494, 919  ,  -1694, 859  }
+                    shape = {  -1426, 91  ,  -1226, 91  ,  -1226, 251  ,  -1426, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1494, 521  ,  -1294, 521  ,  -1294, 681  ,  -1494, 681  }
+                    shape = {  -1426, 251  ,  -1226, 251  ,  -1226, 519  ,  -1426, 471  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1494, 681  ,  -1294, 681  ,  -1294, 969  ,  -1494, 919  }
+                    shape = {  -1226, 91  ,  -1026, 91  ,  -1026, 251  ,  -1226, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1294, 521  ,  -1094, 521  ,  -1094, 681  ,  -1294, 681  }
+                    shape = {  -1226, 251  ,  -1026, 251  ,  -1026, 595  ,  -1226, 519  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1294, 681  ,  -1094, 681  ,  -1094, 1069  ,  -1294, 969  }
+                    shape = {  -1026, 91  ,  -926, 91  ,  -926, 251  ,  -1026, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1094, 521  ,  -894, 521  ,  -894, 681  ,  -1094, 681  }
+                    shape = {  -1026, 251  ,  -926, 251  ,  -926, 645  ,  -1026, 595  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1094, 681  ,  -894, 681  ,  -894, 1001  ,  -1094, 1001  }
+                    shape = {  -926, 91  ,  -876, 91  ,  -876, 251  ,  -926, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -1094, 1001  ,  -894, 1001  ,  -894, 1167  ,  -1094, 1069  }
+                    shape = {  -926, 251  ,  -876, 251  ,  -876, 571  ,  -926, 571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -894, 521  ,  -694, 521  ,  -694, 681  ,  -894, 681  }
+                    shape = {  -926, 571  ,  -876, 571  ,  -876, 669  ,  -926, 645  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -894, 681  ,  -694, 681  ,  -694, 1001  ,  -894, 1001  }
+                    shape = {  -876, 91  ,  -864, 91  ,  -864, 251  ,  -876, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -894, 1001  ,  -694, 1001  ,  -694, 1187  ,  -894, 1167  }
+                    shape = {  -876, 251  ,  -864, 251  ,  -864, 571  ,  -876, 571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -694, 521  ,  -494, 521  ,  -494, 681  ,  -694, 681  }
+                    shape = {  -876, 571  ,  -864, 571  ,  -864, 673  ,  -876, 669  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -694, 681  ,  -494, 681  ,  -494, 1001  ,  -694, 1001  }
+                    shape = {  -860, -2231  ,  -852, -2231  ,  -852, -2071  ,  -860, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -694, 1001  ,  -494, 1001  ,  -494, 1175  ,  -694, 1187  }
+                    shape = {  -860, -2071  ,  -852, -2071  ,  -852, -1751  ,  -860, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -494, 521  ,  -294, 521  ,  -294, 681  ,  -494, 681  }
+                    shape = {  -860, -1751  ,  -852, -1751  ,  -852, -1111  ,  -860, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -494, 681  ,  -294, 681  ,  -294, 1001  ,  -494, 1001  }
+                    shape = {  -860, -1111  ,  -852, -1111  ,  -852, -847  ,  -860, -849  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -494, 1001  ,  -294, 1001  ,  -294, 1223  ,  -494, 1175  }
+                    shape = {  -864, 91  ,  -852, -279  ,  -852, -119  ,  -864, 251  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -294, 521  ,  -244, 521  ,  -244, 681  ,  -294, 681  }
+                    shape = {  -864, 251  ,  -852, -119  ,  -852, 201  ,  -864, 571  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -294, 681  ,  -244, 681  ,  -244, 1001  ,  -294, 1001  }
+                    shape = {  -864, 571  ,  -852, 201  ,  -852, 679  ,  -864, 673  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -294, 1001  ,  -244, 1001  ,  -244, 1249  ,  -294, 1223  }
+                    shape = {  -852, -2231  ,  -826, -2231  ,  -826, -2071  ,  -852, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -244, 521  ,  -232, 521  ,  -232, 681  ,  -244, 681  }
+                    shape = {  -852, -2071  ,  -826, -2071  ,  -826, -1751  ,  -852, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -244, 681  ,  -232, 681  ,  -232, 1001  ,  -244, 1001  }
+                    shape = {  -852, -1751  ,  -826, -1751  ,  -826, -1111  ,  -852, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -244, 1001  ,  -232, 1001  ,  -232, 1257  ,  -244, 1249  }
+                    shape = {  -852, -1111  ,  -826, -1111  ,  -826, -839  ,  -852, -847  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -232, 521  ,  -220, 367  ,  -220, 527  ,  -232, 681  }
+                    shape = {  -852, -279  ,  -826, -267  ,  -826, -107  ,  -852, -119  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -232, 681  ,  -220, 527  ,  -220, 847  ,  -232, 1001  }
+                    shape = {  -852, -119  ,  -826, -107  ,  -826, 213  ,  -852, 201  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -232, 1001  ,  -220, 847  ,  -220, 1263  ,  -232, 1257  }
+                    shape = {  -852, 201  ,  -826, 213  ,  -826, 689  ,  -852, 679  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, -2231  ,  -194, -2231  ,  -194, -2071  ,  -220, -2071  }
+                    shape = {  -826, -2231  ,  -626, -2231  ,  -626, -2071  ,  -826, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, -2071  ,  -194, -2071  ,  -194, -1751  ,  -220, -1751  }
+                    shape = {  -826, -2071  ,  -626, -2071  ,  -626, -1751  ,  -826, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, -1751  ,  -194, -1751  ,  -194, -1111  ,  -220, -1111  }
+                    shape = {  -826, -1751  ,  -626, -1751  ,  -626, -1111  ,  -826, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, -1111  ,  -194, -1111  ,  -194, -361  ,  -220, -365  }
+                    shape = {  -826, -1111  ,  -626, -1111  ,  -626, -773  ,  -826, -839  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 367  ,  -194, 375  ,  -194, 535  ,  -220, 527  }
+                    shape = {  -826, -267  ,  -626, -145  ,  -626, 15  ,  -826, -107  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 527  ,  -194, 535  ,  -194, 855  ,  -220, 847  }
+                    shape = {  -826, -107  ,  -626, 15  ,  -626, 335  ,  -826, 213  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -220, 847  ,  -194, 855  ,  -194, 1281  ,  -220, 1263  }
+                    shape = {  -826, 213  ,  -626, 335  ,  -626, 733  ,  -826, 689  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, -2231  ,  -94, -2231  ,  -94, -2071  ,  -194, -2071  }
+                    shape = {  -626, -2231  ,  -426, -2231  ,  -426, -2071  ,  -626, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, -2071  ,  -94, -2071  ,  -94, -1751  ,  -194, -1751  }
+                    shape = {  -626, -2071  ,  -426, -2071  ,  -426, -1751  ,  -626, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, -1751  ,  -94, -1751  ,  -94, -1111  ,  -194, -1111  }
+                    shape = {  -626, -1751  ,  -426, -1751  ,  -426, -1111  ,  -626, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, -1111  ,  -94, -1111  ,  -94, -233  ,  -194, -361  }
+                    shape = {  -626, -1111  ,  -426, -1111  ,  -426, -673  ,  -626, -773  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, 375  ,  -94, 419  ,  -94, 579  ,  -194, 535  }
+                    shape = {  -626, -145  ,  -426, -73  ,  -426, 87  ,  -626, 15  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, 535  ,  -94, 579  ,  -94, 899  ,  -194, 855  }
+                    shape = {  -626, 15  ,  -426, 87  ,  -426, 407  ,  -626, 335  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -194, 855  ,  -94, 899  ,  -94, 1353  ,  -194, 1281  }
+                    shape = {  -626, 335  ,  -426, 407  ,  -426, 753  ,  -626, 733  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, -2231  ,  106, -2231  ,  106, -2071  ,  -94, -2071  }
+                    shape = {  -426, -2231  ,  -226, -2231  ,  -226, -2071  ,  -426, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, -2071  ,  106, -2071  ,  106, -1751  ,  -94, -1751  }
+                    shape = {  -426, -2071  ,  -226, -2071  ,  -226, -1751  ,  -426, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, -1751  ,  106, -1751  ,  106, -1111  ,  -94, -1111  }
+                    shape = {  -426, -1751  ,  -226, -1751  ,  -226, -1111  ,  -426, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, -1111  ,  106, -1111  ,  106, -285  ,  -94, -233  }
+                    shape = {  -426, -1111  ,  -226, -1111  ,  -226, -599  ,  -426, -673  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, 419  ,  106, 541  ,  106, 701  ,  -94, 579  }
+                    shape = {  -426, -73  ,  -226, -43  ,  -226, 117  ,  -426, 87  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, 579  ,  106, 701  ,  106, 1021  ,  -94, 899  }
+                    shape = {  -426, 87  ,  -226, 117  ,  -226, 437  ,  -426, 407  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  -94, 899  ,  106, 1021  ,  106, 1443  ,  -94, 1353  }
+                    shape = {  -426, 407  ,  -226, 437  ,  -226, 831  ,  -426, 753  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, -2231  ,  306, -2231  ,  306, -2071  ,  106, -2071  }
+                    shape = {  -226, -2231  ,  -26, -2231  ,  -26, -2071  ,  -226, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, -2071  ,  306, -2071  ,  306, -1751  ,  106, -1751  }
+                    shape = {  -226, -2071  ,  -26, -2071  ,  -26, -1751  ,  -226, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, -1751  ,  306, -1751  ,  306, -1111  ,  106, -1111  }
+                    shape = {  -226, -1751  ,  -26, -1751  ,  -26, -1111  ,  -226, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, -1111  ,  306, -1111  ,  306, -203  ,  106, -285  }
+                    shape = {  -226, -1111  ,  -26, -1111  ,  -26, -553  ,  -226, -599  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, 541  ,  306, 607  ,  306, 767  ,  106, 701  }
+                    shape = {  -226, -43  ,  -26, 23  ,  -26, 183  ,  -226, 117  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, 701  ,  306, 767  ,  306, 1087  ,  106, 1021  }
+                    shape = {  -226, 117  ,  -26, 183  ,  -26, 503  ,  -226, 437  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  106, 1021  ,  306, 1087  ,  306, 1489  ,  106, 1443  }
+                    shape = {  -226, 437  ,  -26, 503  ,  -26, 985  ,  -226, 831  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, -2231  ,  506, -2231  ,  506, -2071  ,  306, -2071  }
+                    shape = {  -26, -2231  ,  174, -2231  ,  174, -2071  ,  -26, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, -2071  ,  506, -2071  ,  506, -1751  ,  306, -1751  }
+                    shape = {  -26, -2071  ,  174, -2071  ,  174, -1751  ,  -26, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, -1751  ,  506, -1751  ,  506, -1111  ,  306, -1111  }
+                    shape = {  -26, -1751  ,  174, -1751  ,  174, -1111  ,  -26, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, -1111  ,  506, -1111  ,  506, -129  ,  306, -203  }
+                    shape = {  -26, -1111  ,  174, -1111  ,  174, -479  ,  -26, -553  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, 607  ,  506, 635  ,  506, 795  ,  306, 767  }
+                    shape = {  -26, 23  ,  174, 143  ,  174, 303  ,  -26, 183  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, 767  ,  506, 795  ,  506, 1115  ,  306, 1087  }
+                    shape = {  -26, 183  ,  174, 303  ,  174, 623  ,  -26, 503  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  306, 1087  ,  506, 1115  ,  506, 1569  ,  306, 1489  }
+                    shape = {  -26, 503  ,  174, 623  ,  174, 1075  ,  -26, 985  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, -2231  ,  706, -2231  ,  706, -2071  ,  506, -2071  }
+                    shape = {  174, -2231  ,  374, -2231  ,  374, -2071  ,  174, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, -2071  ,  706, -2071  ,  706, -1751  ,  506, -1751  }
+                    shape = {  174, -2071  ,  374, -2071  ,  374, -1751  ,  174, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, -1751  ,  706, -1751  ,  706, -1111  ,  506, -1111  }
+                    shape = {  174, -1751  ,  374, -1751  ,  374, -1111  ,  174, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, -1111  ,  706, -1111  ,  706, -87  ,  506, -129  }
+                    shape = {  174, -1111  ,  374, -1111  ,  374, -385  ,  174, -479  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, 635  ,  706, 707  ,  706, 867  ,  506, 795  }
+                    shape = {  174, 143  ,  374, 295  ,  374, 455  ,  174, 303  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, 795  ,  706, 867  ,  706, 1187  ,  506, 1115  }
+                    shape = {  174, 303  ,  374, 455  ,  374, 775  ,  174, 623  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  506, 1115  ,  706, 1187  ,  706, 1663  ,  506, 1569  }
+                    shape = {  174, 623  ,  374, 775  ,  374, 931  ,  174, 1075  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, -2231  ,  906, -2231  ,  906, -2071  ,  706, -2071  }
+                    shape = {  374, -2231  ,  474, -2231  ,  474, -2071  ,  374, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, -2071  ,  906, -2071  ,  906, -1751  ,  706, -1751  }
+                    shape = {  374, -2071  ,  474, -2071  ,  474, -1751  ,  374, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, -1751  ,  906, -1751  ,  906, -1111  ,  706, -1111  }
+                    shape = {  374, -1751  ,  474, -1751  ,  474, -1111  ,  374, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, -1111  ,  906, -1111  ,  906, -21  ,  706, -87  }
+                    shape = {  374, -1111  ,  474, -1111  ,  474, -351  ,  374, -385  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, 707  ,  906, 829  ,  906, 989  ,  706, 867  }
+                    shape = {  374, 295  ,  474, 367  ,  474, 527  ,  374, 455  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, 867  ,  906, 989  ,  906, 1309  ,  706, 1187  }
+                    shape = {  374, 455  ,  474, 527  ,  474, 823  ,  374, 775  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  706, 1187  ,  906, 1309  ,  906, 1703  ,  706, 1663  }
+                    shape = {  374, 775  ,  474, 823  ,  374, 931  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, -2231  ,  1106, -2231  ,  1106, -2071  ,  906, -2071  }
+                    shape = {  474, -2231  ,  574, -2231  ,  574, -2071  ,  474, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, -2071  ,  1106, -2071  ,  1106, -1751  ,  906, -1751  }
+                    shape = {  474, -2071  ,  574, -2071  ,  574, -1751  ,  474, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, -1751  ,  1106, -1751  ,  1106, -1111  ,  906, -1111  }
+                    shape = {  474, -1751  ,  574, -1751  ,  574, -1111  ,  474, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, -1111  ,  1106, -1111  ,  1106, 79  ,  906, -21  }
+                    shape = {  474, -1111  ,  574, -1111  ,  574, -323  ,  474, -351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, 829  ,  1106, 899  ,  1106, 1059  ,  906, 989  }
+                    shape = {  474, 367  ,  574, 469  ,  574, 629  ,  474, 527  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, 989  ,  1106, 1059  ,  1106, 1379  ,  906, 1309  }
+                    shape = {  474, 527  ,  574, 629  ,  574, 699  ,  474, 823  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  906, 1309  ,  1106, 1379  ,  1106, 1723  ,  906, 1703  }
+                    shape = {  574, -2231  ,  598, -2231  ,  598, -2071  ,  574, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, -2231  ,  1306, -2231  ,  1306, -2071  ,  1106, -2071  }
+                    shape = {  574, -2071  ,  598, -2071  ,  598, -1751  ,  574, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, -2071  ,  1306, -2071  ,  1306, -1751  ,  1106, -1751  }
+                    shape = {  574, -1751  ,  598, -1751  ,  598, -1111  ,  574, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, -1751  ,  1306, -1751  ,  1306, -1111  ,  1106, -1111  }
+                    shape = {  574, -1111  ,  598, -1111  ,  598, -317  ,  574, -323  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, -1111  ,  1306, -1111  ,  1306, 153  ,  1106, 79  }
+                    shape = {  574, 469  ,  598, 527  ,  598, 637  ,  574, 699  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, 899  ,  1306, 927  ,  1306, 1087  ,  1106, 1059  }
+                    shape = {  598, -2231  ,  610, -2231  ,  610, -2071  ,  598, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, 1059  ,  1306, 1087  ,  1306, 1407  ,  1106, 1379  }
+                    shape = {  598, -2071  ,  610, -2071  ,  610, -1751  ,  598, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1106, 1379  ,  1306, 1407  ,  1306, 1807  ,  1106, 1723  }
+                    shape = {  598, -1751  ,  610, -1751  ,  610, -1111  ,  598, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, -2231  ,  1506, -2231  ,  1506, -2071  ,  1306, -2071  }
+                    shape = {  598, -1111  ,  610, -1111  ,  610, -313  ,  598, -317  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, -2071  ,  1506, -2071  ,  1506, -1751  ,  1306, -1751  }
+                    shape = {  610, -2231  ,  624, -2231  ,  624, -2071  ,  610, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, -1751  ,  1506, -1751  ,  1506, -1111  ,  1306, -1111  }
+                    shape = {  610, -2071  ,  624, -2071  ,  624, -1751  ,  610, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, -1111  ,  1506, -1111  ,  1506, 199  ,  1306, 153  }
+                    shape = {  610, -1751  ,  624, -1751  ,  624, -1111  ,  610, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, 927  ,  1506, 997  ,  1506, 1157  ,  1306, 1087  }
+                    shape = {  610, -1111  ,  624, -1111  ,  624, -307  ,  610, -313  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, 1087  ,  1506, 1157  ,  1506, 1477  ,  1306, 1407  }
+                    shape = {  624, -2231  ,  674, -2231  ,  674, -2071  ,  624, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1306, 1407  ,  1506, 1477  ,  1506, 1961  ,  1306, 1807  }
+                    shape = {  624, -2071  ,  674, -2071  ,  674, -1751  ,  624, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, -2231  ,  1706, -2231  ,  1706, -2071  ,  1506, -2071  }
+                    shape = {  624, -1751  ,  674, -1751  ,  674, -1111  ,  624, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, -2071  ,  1706, -2071  ,  1706, -1751  ,  1506, -1751  }
+                    shape = {  624, -1111  ,  674, -1111  ,  674, -297  ,  624, -307  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, -1751  ,  1706, -1751  ,  1706, -1111  ,  1506, -1111  }
+                    shape = {  674, -2231  ,  774, -2231  ,  774, -2071  ,  674, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, -1111  ,  1706, -1111  ,  1706, 169  ,  1506, 169  }
+                    shape = {  674, -2071  ,  774, -2071  ,  774, -1751  ,  674, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, 169  ,  1706, 169  ,  1706, 273  ,  1506, 199  }
+                    shape = {  674, -1751  ,  774, -1751  ,  774, -1111  ,  674, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, 997  ,  1706, 1119  ,  1706, 1279  ,  1506, 1157  }
+                    shape = {  674, -1111  ,  774, -1111  ,  774, -289  ,  674, -297  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, 1157  ,  1706, 1279  ,  1706, 1599  ,  1506, 1477  }
+                    shape = {  774, -2231  ,  974, -2231  ,  974, -2071  ,  774, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1506, 1477  ,  1706, 1599  ,  1706, 2045  ,  1506, 1961  }
+                    shape = {  774, -2071  ,  974, -2071  ,  974, -1751  ,  774, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, -2231  ,  1906, -2231  ,  1906, -2071  ,  1706, -2071  }
+                    shape = {  774, -1751  ,  974, -1751  ,  974, -1111  ,  774, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, -2071  ,  1906, -2071  ,  1906, -1751  ,  1706, -1751  }
+                    shape = {  774, -1111  ,  974, -1111  ,  974, -253  ,  774, -289  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, -1751  ,  1906, -1751  ,  1906, -1111  ,  1706, -1111  }
+                    shape = {  974, -2231  ,  1174, -2231  ,  1174, -2071  ,  974, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, -1111  ,  1906, -1111  ,  1906, 169  ,  1706, 169  }
+                    shape = {  974, -2071  ,  1174, -2071  ,  1174, -1751  ,  974, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, 169  ,  1906, 169  ,  1906, 369  ,  1706, 273  }
+                    shape = {  974, -1751  ,  1174, -1751  ,  1174, -1111  ,  974, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, 1119  ,  1906, 1273  ,  1906, 1433  ,  1706, 1279  }
+                    shape = {  974, -1111  ,  1174, -1111  ,  1174, -271  ,  974, -253  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, 1279  ,  1906, 1433  ,  1906, 1753  ,  1706, 1599  }
+                    shape = {  1174, -2231  ,  1194, -2231  ,  1194, -2071  ,  1174, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1706, 1599  ,  1906, 1753  ,  1906, 1885  ,  1706, 2045  }
+                    shape = {  1174, -2071  ,  1194, -2071  ,  1194, -1751  ,  1174, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, -2231  ,  2006, -2231  ,  2006, -2071  ,  1906, -2071  }
+                    shape = {  1174, -1751  ,  1194, -1751  ,  1194, -1111  ,  1174, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, -2071  ,  2006, -2071  ,  2006, -1751  ,  1906, -1751  }
+                    shape = {  1174, -1111  ,  1194, -1111  ,  1194, -319  ,  1174, -271  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, -1751  ,  2006, -1751  ,  2006, -1111  ,  1906, -1111  }
+                    shape = {  1194, -2231  ,  1204, -2231  ,  1204, -2071  ,  1194, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, -1111  ,  2006, -1111  ,  2006, 169  ,  1906, 169  }
+                    shape = {  1194, -2071  ,  1204, -2071  ,  1204, -1751  ,  1194, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, 169  ,  2006, 169  ,  2006, 401  ,  1906, 369  }
+                    shape = {  1194, -1751  ,  1204, -1751  ,  1204, -1111  ,  1194, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, 1273  ,  2006, 1343  ,  2006, 1503  ,  1906, 1433  }
+                    shape = {  1194, -1111  ,  1204, -1111  ,  1204, -351  ,  1194, -319  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, 1433  ,  2006, 1503  ,  2006, 1779  ,  1906, 1753  }
+                    shape = {  1204, -2231  ,  1214, -2231  ,  1214, -2071  ,  1204, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  1906, 1753  ,  2006, 1779  ,  1906, 1885  }
+                    shape = {  1204, -2071  ,  1214, -2071  ,  1214, -1751  ,  1204, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, -2231  ,  2056, -2231  ,  2056, -2071  ,  2006, -2071  }
+                    shape = {  1204, -1751  ,  1214, -1751  ,  1214, -1111  ,  1204, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, -2071  ,  2056, -2071  ,  2056, -1751  ,  2006, -1751  }
+                    shape = {  1204, -1111  ,  1214, -1111  ,  1214, -863  ,  1204, -351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, -1751  ,  2056, -1751  ,  2056, -1111  ,  2006, -1111  }
+                    shape = {  1204, -2231  ,  1214, -707  ,  1214, -547  ,  1204, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, -1111  ,  2056, -1111  ,  2056, 169  ,  2006, 169  }
+                    shape = {  1204, -2071  ,  1214, -547  ,  1214, -539  ,  1204, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, 169  ,  2056, 169  ,  2056, 413  ,  2006, 401  }
+                    shape = {  1204, -1751  ,  1214, -539  ,  1204, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, 1343  ,  2056, 1387  ,  2056, 1547  ,  2006, 1503  }
+                    shape = {  1204, -1111  ,  1214, -539  ,  1204, -351  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2006, 1503  ,  2056, 1547  ,  2056, 1725  ,  2006, 1779  }
+                    shape = {  1214, -2231  ,  1224, -1653  ,  1224, -1493  ,  1214, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, -2231  ,  2106, -2231  ,  2106, -2071  ,  2056, -2071  }
+                    shape = {  1214, -2071  ,  1224, -1493  ,  1224, -1173  ,  1214, -1751  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, -2071  ,  2106, -2071  ,  2106, -1751  ,  2056, -1751  }
+                    shape = {  1214, -1751  ,  1224, -1173  ,  1224, -923  ,  1214, -1111  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, -1751  ,  2106, -1751  ,  2106, -1111  ,  2056, -1111  }
+                    shape = {  1214, -1111  ,  1224, -923  ,  1214, -863  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, -1111  ,  2106, -1111  ,  2106, 169  ,  2056, 169  }
+                    shape = {  1224, -2231  ,  1234, -2231  ,  1234, -2071  ,  1224, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, 169  ,  2106, 169  ,  2106, 427  ,  2056, 413  }
+                    shape = {  1224, -2071  ,  1234, -2071  ,  1234, -1799  ,  1224, -1735  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, 1387  ,  2106, 1461  ,  2106, 1621  ,  2056, 1547  }
+                    shape = {  1224, -1653  ,  1234, -1567  ,  1234, -1407  ,  1224, -1493  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2056, 1547  ,  2106, 1621  ,  2106, 1641  ,  2056, 1725  }
+                    shape = {  1224, -1493  ,  1234, -1407  ,  1234, -1087  ,  1224, -1173  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, -2231  ,  2118, -2231  ,  2118, -2071  ,  2106, -2071  }
+                    shape = {  1224, -1173  ,  1234, -1087  ,  1234, -1065  ,  1224, -923  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, -2071  ,  2118, -2071  ,  2118, -1751  ,  2106, -1751  }
+                    shape = {  1234, -2231  ,  1244, -2209  ,  1244, -2049  ,  1234, -2071  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, -1751  ,  2118, -1751  ,  2118, -1111  ,  2106, -1111  }
+                    shape = {  1234, -2071  ,  1244, -2049  ,  1244, -2001  ,  1234, -1799  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, -1111  ,  2118, -1111  ,  2118, 169  ,  2106, 169  }
+                    shape = {  1234, -1567  ,  1244, -1369  ,  1244, -1209  ,  1234, -1407  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, 169  ,  2118, 169  ,  2118, 431  ,  2106, 427  }
+                    shape = {  1234, -1407  ,  1244, -1209  ,  1244, -1151  ,  1234, -1065  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2106, 1461  ,  2118, 1495  ,  2118, 1605  ,  2106, 1641  }
+                    shape = {  1244, -2209  ,  1252, -2155  ,  1252, -2091  ,  1244, -2001  }
                     }
                      ,
                     {
                     pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
                     filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2118, -2231  ,  2130, -2231  ,  2130, -2071  ,  2118, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2118, -2071  ,  2130, -2071  ,  2130, -1751  ,  2118, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2118, -1751  ,  2130, -1751  ,  2130, -1111  ,  2118, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2118, -1111  ,  2130, -1111  ,  2130, 169  ,  2118, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2118, 169  ,  2130, 169  ,  2130, 435  ,  2118, 431  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2130, -2231  ,  2156, -2231  ,  2156, -2071  ,  2130, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2130, -2071  ,  2156, -2071  ,  2156, -1751  ,  2130, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2130, -1751  ,  2156, -1751  ,  2156, -1111  ,  2130, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2130, -1111  ,  2156, -1111  ,  2156, 169  ,  2130, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2130, 169  ,  2156, 169  ,  2156, 443  ,  2130, 435  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2156, -2231  ,  2206, -2231  ,  2206, -2071  ,  2156, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2156, -2071  ,  2206, -2071  ,  2206, -1751  ,  2156, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2156, -1751  ,  2206, -1751  ,  2206, -1111  ,  2156, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2156, -1111  ,  2206, -1111  ,  2206, 169  ,  2156, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2156, 169  ,  2206, 169  ,  2206, 453  ,  2156, 443  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -2231  ,  2306, -2231  ,  2306, -2071  ,  2206, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -2071  ,  2306, -2071  ,  2306, -1751  ,  2206, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -1751  ,  2306, -1751  ,  2306, -1111  ,  2206, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, -1111  ,  2306, -1111  ,  2306, 169  ,  2206, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2206, 169  ,  2306, 169  ,  2306, 461  ,  2206, 453  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2306, -2231  ,  2506, -2231  ,  2506, -2071  ,  2306, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2306, -2071  ,  2506, -2071  ,  2506, -1751  ,  2306, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2306, -1751  ,  2506, -1751  ,  2506, -1111  ,  2306, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2306, -1111  ,  2506, -1111  ,  2506, 169  ,  2306, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2306, 169  ,  2506, 169  ,  2506, 497  ,  2306, 461  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2506, -2231  ,  2606, -2231  ,  2606, -2071  ,  2506, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2506, -2071  ,  2606, -2071  ,  2606, -1751  ,  2506, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2506, -1751  ,  2606, -1751  ,  2606, -1111  ,  2506, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2506, -1111  ,  2606, -1111  ,  2606, 169  ,  2506, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2506, 169  ,  2606, 169  ,  2606, 509  ,  2506, 497  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2606, -2231  ,  2656, -2231  ,  2656, -2071  ,  2606, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2606, -2071  ,  2656, -2071  ,  2656, -1751  ,  2606, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2606, -1751  ,  2656, -1751  ,  2656, -1111  ,  2606, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2606, -1111  ,  2656, -1111  ,  2656, 169  ,  2606, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2606, 169  ,  2656, 169  ,  2656, 513  ,  2606, 509  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2656, -2231  ,  2680, -2231  ,  2680, -2071  ,  2656, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2656, -2071  ,  2680, -2071  ,  2680, -1751  ,  2656, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2656, -1751  ,  2680, -1751  ,  2680, -1111  ,  2656, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2656, -1111  ,  2680, -1111  ,  2680, 169  ,  2656, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2656, 169  ,  2680, 169  ,  2680, 497  ,  2656, 513  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, -2231  ,  2706, -2211  ,  2706, -2051  ,  2680, -2071  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, -2071  ,  2706, -2051  ,  2706, -1731  ,  2680, -1751  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, -1751  ,  2706, -1731  ,  2706, -1091  ,  2680, -1111  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, -1111  ,  2706, -1091  ,  2706, 189  ,  2680, 169  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2680, 169  ,  2706, 189  ,  2706, 451  ,  2680, 497  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2706, -2211  ,  2722, -2113  ,  2722, -1953  ,  2706, -2051  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2706, -2051  ,  2722, -1953  ,  2722, -1633  ,  2706, -1731  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2706, -1731  ,  2722, -1633  ,  2722, -993  ,  2706, -1091  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2706, -1091  ,  2722, -993  ,  2722, 287  ,  2706, 189  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2706, 189  ,  2722, 287  ,  2722, 405  ,  2706, 451  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -2113  ,  2730, -2057  ,  2730, -1951  ,  2722, -1953  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -1953  ,  2730, -1951  ,  2722, -1633  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -1633  ,  2730, -1951  ,  2722, -993  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -993  ,  2730, -1951  ,  2722, 287  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, 287  ,  2730, -1951  ,  2722, 405  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -2113  ,  2730, -1767  ,  2730, -1607  ,  2722, -1953  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -1953  ,  2730, -1607  ,  2730, -1287  ,  2722, -1633  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -1633  ,  2730, -1287  ,  2730, -647  ,  2722, -993  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, -993  ,  2730, -647  ,  2730, -87  ,  2722, 287  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2722, 287  ,  2730, -87  ,  2722, 405  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, -1767  ,  2740, -1669  ,  2740, -1509  ,  2730, -1607  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, -1607  ,  2740, -1509  ,  2740, -1189  ,  2730, -1287  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, -1287  ,  2740, -1189  ,  2740, -549  ,  2730, -647  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, -647  ,  2740, -549  ,  2740, -151  ,  2730, -87  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, 5  ,  2736, 57  ,  2736, 175  ,  2730, 165  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2730, 165  ,  2736, 175  ,  2730, 353  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1669  ,  2748, -1545  ,  2748, -1385  ,  2740, -1509  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1509  ,  2748, -1385  ,  2748, -1065  ,  2740, -1189  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1189  ,  2748, -1065  ,  2748, -1015  ,  2740, -549  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -549  ,  2748, -1015  ,  2740, -151  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1669  ,  2748, -869  ,  2748, -709  ,  2740, -1509  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1509  ,  2748, -709  ,  2748, -389  ,  2740, -1189  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -1189  ,  2748, -389  ,  2748, -203  ,  2740, -549  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2740, -549  ,  2748, -203  ,  2740, -151  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2748, -1545  ,  2758, -1491  ,  2758, -1331  ,  2748, -1385  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2748, -1385  ,  2758, -1331  ,  2758, -1079  ,  2748, -1015  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2748, -869  ,  2758, -737  ,  2758, -577  ,  2748, -709  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2748, -709  ,  2758, -577  ,  2758, -357  ,  2748, -389  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2748, -389  ,  2758, -357  ,  2748, -203  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2758, -1491  ,  2766, -1453  ,  2766, -1293  ,  2758, -1331  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2758, -1331  ,  2766, -1293  ,  2766, -1279  ,  2758, -1079  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2758, -737  ,  2766, -605  ,  2766, -445  ,  2758, -577  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2758, -577  ,  2766, -445  ,  2766, -415  ,  2758, -357  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2766, -1453  ,  2772, -1407  ,  2772, -1343  ,  2766, -1279  }
-                    }
-                     ,
-                    {
-                    pe_fixture_id = "", density = 2, friction = 3, bounce = 0, 
-                    filter = { categoryBits = 1, maskBits = 65535, groupIndex = 0 },
-                    shape = {  2766, -605  ,  2776, -519  ,  2776, -489  ,  2766, -415  }
+                    shape = {  1244, -1369  ,  1256, -1267  ,  1256, -1237  ,  1244, -1151  }
                     }
 		}
 		,
