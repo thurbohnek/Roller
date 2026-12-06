@@ -11,7 +11,5 @@ return {
     dod = { x = 8679, y = 5536, rotasjon = 26.22 },
     mal2 = { x = 17359, y = 8856 },
     kamera = { x_maks = 15859, y_maks = 8148 },
-    -- BARE FOR TESTING: banen flyttes så marken starter 1500 px før slutten.
-    teststart = { x = 14659, y = 7473 },
     bakgrunn = { rotasjon = 27.03, steg_x = 1781, steg_y = 908 },
 }
