@@ -1347,35 +1347,47 @@ spillet så jevnt som mulig.
 ## Bane 5 som lukket jordhule (2026-12-06)
 
 Mathias ville at hulen skulle føles jordete, som en hule marken drar ned
-i, ikke svevende plattformer, med sprekker og fall man må hoppe over.
-`Util/baner/hule.py` har fått en hule-modus som bane 5 bruker
-(`g.lukket_hule(klaring, drypp)` øverst i `bane5()`):
+i, ikke plattformer, med sprekker og fall man må hoppe over. Første
+utgave (gulvbånd 450 px dype) ble avvist samme dag: når marken falt ned
+i en sprekk, så man bunnen av "hylla", og partiene så like ut. Han ba om
+noe mer dynamisk og ga fritt fram, så lenge det er en jordhule med
+plasser man må hoppe over.
 
-- **Gulvet går helt ned** (`UNDER_HULE` = 450 px under rulleflata, under
-  skjermkanten), og der det er et hopp, slutter gulvet med en loddrett,
-  litt ujevn vegg. Hoppene blir da sprekker som går ned i mørket, og de
-  utvider seg nedover, så marken ikke kiler seg fast.
-- **Taket går over hele banen** (`hultak`), `klaring` px over gulvet
-  (`tak_y`; bane 5: 250, for marken strekker seg nesten 200 px opp når
-  man holder, og må ikke treffe taket). Kameraet ser fremover og ned, så marken står
-  høyt oppe til venstre på skjermen, og taket synes i øvre høyre del. Etter
-  hver kant (sprekk eller fall) holdes taket over kanten 650 px, så marken
-  har luft i hoppet. Taket har `OVER_HULE` = 230 px stein over seg i
-  flisene.
-- **Rolige bølger i gulvet** (`felt_for(..., rolig=True)`, 7 px i stedet for 16), og bakkene er 20-28 grader, så marken ikke stopper på flate partier (den gjorde det ved 15 grader med store bølger).
-- **`g.fall(ned)`** er en brå kant ned til en lavere hylle i samme gulv
-  (ingen sprekk).
-- **Pynt** (`pynt_hule`): røtter som henger fra taket (ikke rett over et
-  hopp) og småstein i jorda. Bare tegnet, ingen kollisjon. Alle tilfeldige
-  valg gjøres likt for alle fliser.
+`Util/baner/jordhule.py` tegner nå bane 5 (hule.py bruker den når banen
+kaller `g.lukket_hule(klaring)`):
+
+- **Jorda fyller alt rundt gangen.** Lufta er området mellom taket og
+  gulvet; hoppene er sjakter som går rett ned i mørket (vegger 4000 px
+  ned). Jorda blir mørk (`MORK`) jo lenger den er fra lufta og mot kanten
+  av flisene, og `scenes/level5.lua` legger mørke rektangler i samme farge
+  over og under hver flis (`oppsett.mork`, bak flisene), så det ser ut som
+  jorda fortsetter uansett hvor kameraet er.
+- **Gulv og tak er egne linjer** med rolige bølger (gulvet 6 px, taket 18
+  px), og taket følger gulvet `klaring` px (250, marken strekker seg nesten
+  200 px opp når man holder) over. Etter hver kant holdes taket over kanten
+  650 px, så det er luft i hoppet.
+- **Partier** i `bane5()`: `bakke`, `hopp` (sprekk), `fall` (brå kant i
+  samme gulv), `rom(lengde, ekstra, drypp)` (hulerom: taket går opp, med
+  rotgardin og jorddrypp), `trang(lengde, klaring)` (lavere tak) og
+  `rotbro(bort, ned)` (bred sprekk med en tjukk rot over som marken ruller
+  på; rota har kollisjon).
+- **Pynt**: røtter fra taket (tett i hulerom), steiner i jorda, gamle
+  markganger like under gulvet. Jorddryppene har ingen kollisjon.
+- **Kollisjon** lages for gulvet og taket hver for seg (taket med maska
+  snudd opp-ned), så begge flatene blir nøyaktige, og bare de øverste
+  ca. 400 px under gulvet og 220 px over taket får klosser.
+- **5 fliser** (de andre grottebanene har 4): hulerom og jord over og under
+  tar mer høyde. `level5.lua` lager `firkant5` når `oppsett.fliser[5]`
+  finnes. `lib/teststart.lua` flytter også `mork`.
+- Bakkene er 21-34 grader. Ved 15 grader og store bølger stoppet marken.
 - `scenes/level5.lua` gir hulebakgrunnen et brunt jordskjær
   (`setFillColor( 1, 0.82, 0.62 )`).
-- Bane 6-9 er uendret (uten hule-modus).
 
 | Bane 5 | Bort | Ned | Av maks-hoppet |
 |---|---|---|---|
-| Sprekk 1 | 330 | 230 | 68 % |
-| Fall 1 | - | 180 | - |
+| Sprekk 1 | 330 | 220 | 70 % |
+| Hulerom med rotgardin, trapp med tre små fall | | | |
 | Sprekk 2 | 420 | 250 | 83 % |
-| Fall 2 | - | 200 | - |
-| Maks-hopp | 500 | 265 | 96 % |
+| Bratt (34 grader), så rotbro | 650 | 260 | (rulles) |
+| Trang gang, fall 200 | | | |
+| Maks-hopp i stort hulerom | 500 | 265 | 96 % |

@@ -43,6 +43,7 @@ from scipy import ndimage as nd
 
 sys.path.insert(0, "Util/baner")
 import lag_bane as L  # noqa: E402
+import jordhule as J  # noqa: E402
 
 W, H = L.W, L.H
 OVERLAPP = 350            # hvor mye neste flis starter før forrige slutter
@@ -65,10 +66,14 @@ class Grotte:
         self.overheng = []                       # isdaler: (x0, x1)
         self.soyler = set()                      # indekser til biter som er søyler
         self.merker = []                         # (x, y, tekst) til oversikten
-        # Lukket hule (bane 5 fra 2026-12-05): gulvet går helt ned, taket
-        # følger hele banen, og hopp blir sprekker med loddrette vegger.
-        self.hule = None                         # (klaring, drypp-x-er) når på
+        # Lukket jordhule (bane 5, se jordhule.py): jord rundt hele gangen,
+        # hopp blir sjakter ned i mørket.
+        self.hule = None                         # klaring når på
         self.kanter = []                         # toppen av hver fall-kant
+        self.rommene = []                        # hulerom: (x0, x1, ekstra høyde)
+        self.trange = []                         # trange ganger: (x0, x1, klaring)
+        self.broer = []                          # rotbroer: (kant, landing)
+        self.hule_drypp = []                     # (x, lengde) jorddrypp fra taket
 
     def punkt(self, x, y):
         self.x, self.y = x, y
@@ -98,18 +103,40 @@ class Grotte:
         self.kanter.append((self.x, self.y))
         self.punkt(self.x + bort, self.y + ned)
 
-    def lukket_hule(self, klaring, drypp=()):
-        """Gjør banen til en lukket hule: tak over hele banen `klaring` px
-        over gulvet (målt fra det høyeste gulvet like bak, så det er plass
-        etter fall og sprekker), drypp ved verdens-x i `drypp`."""
-        self.hule = (klaring, tuple(drypp))
+    def lukket_hule(self, klaring):
+        """Gjør banen til en lukket jordhule (se jordhule.py): taket ligger
+        `klaring` px over gulvet, høyere i hulerom og etter hver kant."""
+        self.hule = klaring
+
+    def rom(self, lengde, ekstra, drypp=()):
+        """Hulerom over de neste `lengde` px: taket går `ekstra` px høyere
+        (jevnt opp og ned igjen), med rotgardin. drypp: (andel, lengde)."""
+        self.rommene.append((self.x, self.x + lengde, ekstra))
+        for t, lang in drypp:
+            self.hule_drypp.append((self.x + lengde * t, lang))
+
+    def trang(self, lengde, klaring):
+        """Trang gang over de neste `lengde` px."""
+        self.trange.append((self.x, self.x + lengde, klaring))
+
+    def rotbro(self, bort, ned, tekst="rotbro"):
+        """Bred sprekk med en tjukk rot over, som marken ruller på."""
+        a = (self.x, self.y)
+        self.hopp(bort, ned, tekst)
+        self.broer.append((a, (self.x, self.y)))
+
+    def rom_styrke(self, x):
+        s = 0.0
+        for x0, x1, _ in self.rommene:
+            if x0 < x < x1:
+                s = max(s, math.sin(math.pi * (x - x0) / (x1 - x0)) ** 2)
+        return s
 
     def tak_y(self, x):
         """Underkanten av hule-taket i x."""
         if not hasattr(self, "_tak"):
-            klaring = self.hule[0]
             pts = [p for b in self.biter for p in b]
-            x0, x1 = min(p[0] for p in pts) - 600, max(p[0] for p in pts) + 600
+            x0, x1 = min(p[0] for p in pts) - 1200, max(p[0] for p in pts) + 1200
             xs = np.arange(x0, x1, 10.0)
             gy = np.array([self.gulv_y(x) for x in xs])
             # Taket følger gulvet, men etter hver kant (sprekk eller fall)
@@ -120,6 +147,14 @@ class Grotte:
                 sel = (xs >= kx - 60) & (xs <= kx + 650)
                 topp[sel] = np.minimum(topp[sel], ky)
             topp = nd.gaussian_filter1d(nd.minimum_filter1d(topp, 9), 6)
+            klaring = np.full_like(xs, float(self.hule))
+            for r0, r1, ekstra in self.rommene:
+                sel = (xs > r0) & (xs < r1)
+                klaring[sel] += ekstra * np.sin(np.pi * (xs[sel] - r0) / (r1 - r0)) ** 2
+            for t0, t1, kl in self.trange:
+                sel = (xs > t0 - 200) & (xs < t1 + 200)
+                u = np.clip(np.minimum(xs[sel] - (t0 - 200), (t1 + 200) - xs[sel]) / 200, 0, 1)
+                klaring[sel] = np.minimum(klaring[sel], kl + (self.hule - kl) * (1 - u))
             self._tak = (xs, topp - klaring)
         xs, ty = self._tak
         return float(np.interp(x, xs, ty))
@@ -176,6 +211,8 @@ class Grotte:
         rng = np.random.default_rng(fro)
         if hasattr(self, "_tak"):
             del self._tak                        # gulvet kan være kortet inn
+        if self.hule is not None:
+            return {}                            # tegnes av jordhule.py
         m = {}
         # gulvbiter: et bånd av stein som følger rulleflata, tynnere mot
         # endene så kantene blir runde. Søyler går dypere og smalner nedover.
@@ -189,25 +226,7 @@ class Grotte:
             lengde = xs[-1] - xs[0]
             fase = rng.uniform(0, 2 * math.pi, 2)
             u = (xs - xs[0]) / max(lengde, 1)
-            if self.hule is not None:
-                # gulvet går helt ned; ender mot en sprekk er loddrette,
-                # litt ujevne vegger
-                foran = i > 0
-                bak = i < len(self.biter) - 1
-                bolge = UNDER_HULE * (1 + 0.04 * np.sin(2 * math.pi * u * max(1, lengde / 700) + fase[0]))
-                bunn = []
-                if bak:
-                    for k in range(1, 6):
-                        bunn.append((xs[-1] + rng.uniform(-14, 10) - k * 6, ys[-1] + UNDER_HULE * k / 6))
-                else:
-                    bunn.append((xs[-1] + 200, ys[-1] + UNDER_HULE * 0.5))
-                bunn += [(x, y + t) for x, y, t in zip(xs[::-1], ys[::-1], bolge[::-1])]
-                if foran:
-                    for k in range(5, 0, -1):
-                        bunn.append((xs[0] + rng.uniform(-10, 14) + k * 6, ys[0] + UNDER_HULE * k / 6))
-                else:
-                    bunn.append((xs[0] - 300, ys[0] + UNDER_HULE * 0.5))
-            elif soyle:
+            if soyle:
                 dyp = rng.uniform(0.9, 1.0) * (UNDER_SOYLE - 60)
                 midt = (xs[0] + xs[-1]) / 2
                 bunn = [(xs[-1] - 10, ys[-1] + 140),
@@ -223,19 +242,6 @@ class Grotte:
                 tykk *= 0.5 + 0.5 * np.sqrt(ende)
                 bunn = [(x, y + t) for x, y, t in zip(xs[::-1], ys[::-1], tykk[::-1])]
             m["gulv%d" % i] = topp + bunn
-        if self.hule is not None:
-            pts = [p for b in self.biter for p in b]
-            x0, x1 = min(p[0] for p in pts) - 500, max(p[0] for p in pts) + 500
-            xs = np.arange(x0, x1 + 1, 110.0)
-            under = [(x, self.tak_y(x)) for x in xs]
-            over = [(x, y - 1400) for x, y in under[::-1]]
-            m["hultak"] = under + over
-            for k, x in enumerate(self.hule[1]):
-                y = self.tak_y(x)
-                lang = rng.uniform(45, 70)
-                b = rng.uniform(40, 60)
-                m["drypp_h%d" % k] = [(x - b, y - 40), (x - b * 0.3, y + lang * 0.6), (x, y + lang),
-                                      (x + b * 0.35, y + lang * 0.55), (x + b, y - 40)]
         # tak
         for j, (x0, x1, klaring, tykk, drypp) in enumerate(self.tak):
             xs = np.linspace(x0, x1, 18)
@@ -302,7 +308,7 @@ def organisk_kontur(pkt, fro, store=16.0, liten=False):
     return np.stack([x + nx * forsk, y + ny * forsk], axis=1)
 
 
-def felt_for(masser, ox, oy, bredde, hoyde, fro, rolig=False):
+def felt_for(masser, ox, oy, bredde, hoyde, fro):
     """Glatt felt (0..1) for et utsnitt av verden, pluss en maske per masse."""
     felt = np.zeros((hoyde, bredde), np.float32)
     per = {}
@@ -311,10 +317,7 @@ def felt_for(masser, ox, oy, bredde, hoyde, fro, rolig=False):
         ys = [p[1] - oy for p in pkt]
         if max(xs) < -200 or min(xs) > bredde + 200 or max(ys) < -200 or min(ys) > hoyde + 200:
             continue
-        # rolig: lukket hule, mindre bølger i gulvet, så marken ikke
-        # stopper på flate partier mellom bølgene
-        store = 7.0 if rolig and navn.startswith("gulv") else 16.0
-        kontur = organisk_kontur(pkt, fro + i, store=store, liten=navn.startswith("drypp"))
+        kontur = organisk_kontur(pkt, fro + i, liten=navn.startswith("drypp"))
         lokal = [(float(x - ox), float(y - oy)) for x, y in kontur]
         im = Image.new("L", (bredde, hoyde), 0)
         ImageDraw.Draw(im).polygon(lokal, fill=255)
@@ -360,17 +363,12 @@ def mal_is(bilde, felt, ismaske):
 
 UNDER = 330      # så mye plass under gulvet i hver flis (steinbåndet)
 UNDER_SOYLE = 620  # under søyler, som går dypere
-UNDER_HULE = 450  # lukket hule: gulvet går så dypt, under skjermkanten
-OVER_HULE = 230   # lukket hule: så mye tak over underkanten av taket
 OVER_FRI = 60    # over gulvet trengs bare plass der det er stein (tak, overheng)
 
 
 def over_behov(grotte, x0, x1):
     """Hvor høyt over gulvet det må være plass i x0..x1 (tak + drypp,
     overheng, ellers litt luft)."""
-    if grotte.hule is not None:
-        xs = np.linspace(x0, x1, 7)
-        return max(grotte.gulv_y(x) - grotte.tak_y(x) for x in xs) + OVER_HULE
     behov = OVER_FRI
     for t0, t1, klaring, tykk, _ in grotte.tak:
         if t1 > x0 and t0 < x1:
@@ -384,12 +382,18 @@ def over_behov(grotte, x0, x1):
 def under_behov(grotte, x):
     """Hvor mye plass under gulvet i x: mer der det står søyler."""
     if grotte.hule is not None:
-        return UNDER_HULE + 20
+        return J.UNDER + 20
     for i in grotte.soyler:
         b = grotte.biter[i]
         if b[0][0] - 60 <= x <= b[-1][0] + 60:
             return UNDER_SOYLE
     return UNDER
+
+
+def maks_fliser(grotte):
+    """Jordhulen (bane 5) har 5 fliser: hulerom og jord over og under
+    gangen tar mer høyde."""
+    return 5 if grotte.hule is not None else 4
 
 
 def plasser_fliser(grotte, masser):
@@ -401,13 +405,14 @@ def plasser_fliser(grotte, masser):
     ox = -520
     origo = []
     dekket = ox
-    for k in range(4):
+    grotte.dekning = []                      # (x0, x1) gulvet hver flis dekker
+    for k in range(maks_fliser(grotte)):
         beste = None
         for bredde in range(W - 2 * MARG, 600, -40):
             xs = np.linspace(ox + MARG, ox + MARG + bredde, 50)
             gy = np.array([grotte.gulv_y(x) for x in xs])
             if grotte.hule is not None:
-                topp = min(grotte.tak_y(x) for x in xs) - OVER_HULE
+                topp = min(grotte.tak_y(x) for x in xs) - J.OVER - 20
             else:
                 over = np.array([over_behov(grotte, x - 150, x + 150) for x in xs])
                 topp = (gy - over).min()
@@ -422,6 +427,7 @@ def plasser_fliser(grotte, masser):
         bredde, oy = beste
         origo.append((int(ox), oy))
         dekket = ox + MARG + bredde
+        grotte.dekning.append((ox + MARG, dekket))
         if dekket >= x_slutt + 300:
             break
         ox = dekket - OVERLAPP
@@ -447,23 +453,34 @@ def eier(origo):
 # ------------------------------------------------------------ baner
 
 def bane5(g):
-    """Lukket jordhule (2026-12-05, etter skisse til Mathias): tak over hele
-    banen, gulvet går helt ned, sprekker man må hoppe over og to brå fall
-    ned til en lavere hylle. Lettest av grottene: sprekkene er 70-100 %
-    av maks-hoppet i bane 4."""
-    g.lukket_hule(250, drypp=(1700, 2700, 4300, 7200))
-    g.bakke(1300, 28, bue=6)
-    g.hopp(330, 230, "sprekk")
-    g.bakke(1000, 22, bue=-4)
-    g.fall(180, tekst="fall")
-    g.bakke(1000, 22, bue=6)
+    """Lukket jordhule (2026-12-06): jord rundt hele gangen, sprekker som
+    går ned i mørket, et hulerom med rotgardin, en trapp av små fall, et
+    bratt stykke, en rotbro over en bred sprekk, en trang gang og
+    maks-hoppet i et stort rom til slutt. Se jordhule.py."""
+    g.lukket_hule(250)
+    g.bakke(1100, 28, bue=6)
+    g.hopp(330, 220, "sprekk")
+    g.rom(1500, 270, drypp=((0.3, 120), (0.55, 90), (0.75, 140)))
+    g.bakke(600, 23, bue=-4)
+    g.fall(90, bort=30, tekst="trapp")
+    g.bakke(220, 22)
+    g.fall(90, bort=30)
+    g.bakke(220, 22)
+    g.fall(90, bort=30)
+    g.bakke(500, 25, bue=4)
     g.hopp(420, 250, "sprekk")
-    g.bakke(1100, 22, bue=-4)
+    g.bakke(450, 34)
+    g.bakke(250, 21)
+    g.rotbro(650, 260)
+    g.trang(1000, 240)
+    g.bakke(1000, 22, bue=-4)
     g.fall(200, tekst="fall")
-    g.bakke(1100, 23, bue=6)
+    g.bakke(800, 24, bue=6)
+    g.rom(1400, 320, drypp=((0.2, 100), (0.8, 130)))
+    g.bakke(300, 26)
     g.hopp(500, 265, "maks-hopp")
-    g.bakke(1400, 22, bue=-4)
-    g.bakke(1000, 24)
+    g.bakke(1300, 22, bue=-4)
+    g.bakke(800, 23)
 
 
 def bane6(g):
@@ -560,11 +577,11 @@ def bygg(bane):
     while True:
         masser = g.masser(100 * bane)
         origo, dekket, x_slutt = plasser_fliser(g, masser)
-        if dekket >= x_slutt + 300 and len(origo) <= 4:
+        if dekket >= x_slutt + 300 and len(origo) <= maks_fliser(g):
             break
         siste = g.biter[-1]
         if len(siste) < 3 or siste[-1][0] - siste[0][0] < KAMERA_STOPP + 200:
-            raise SystemExit("bane %d får ikke plass i 4 fliser" % bane)
+            raise SystemExit("bane %d får ikke plass i %d fliser" % (bane, maks_fliser(g)))
         siste.pop()
         g.x, g.y = siste[-1]
     print("bane %d: %d fliser, gulvet dekket til x=%d av %d" % (bane, len(origo), dekket, x_slutt))
@@ -584,98 +601,17 @@ def innenfor(origo, ox, oy, bredde, hoyde):
     return nd.gaussian_filter(m.astype(np.float32), 18)
 
 
-def _rot(dr, x, y, lengde, rng, farge):
-    """Hengende rot: smalner nedover, svinger litt, med et par sidetråder."""
-    a = rng.uniform(0, 6.3)
-    sving = rng.uniform(8, 18)
-    pts = [(x + math.sin(a + t * 3.2) * sving * t, y + t * lengde) for t in np.linspace(0, 1, 16)]
-    tykk = rng.uniform(9, 13)
-    for farge_, ekstra in ((L.STREK, 3), (farge, 0)):
-        for i in range(len(pts) - 1):
-            w = max(1, int(round(tykk * (1 - i / len(pts)) ** 0.8)) + ekstra)
-            dr.line([pts[i], pts[i + 1]], fill=farge_ + (255,), width=w)
-            r = w / 2
-            dr.ellipse([pts[i + 1][0] - r, pts[i + 1][1] - r, pts[i + 1][0] + r, pts[i + 1][1] + r],
-                       fill=farge_ + (255,))
-    for _ in range(int(rng.integers(1, 3))):
-        i = int(rng.integers(4, 10))
-        x0, y0 = pts[i]
-        s = rng.choice([-1, 1])
-        lang = rng.uniform(18, 32)
-        trad = [(x0, y0), (x0 + s * lang * 0.5, y0 + lang * 0.5), (x0 + s * lang * 0.7, y0 + lang)]
-        dr.line(trad, fill=L.STREK + (255,), width=5)
-        dr.line(trad, fill=farge + (255,), width=3)
-
-
-def _stein(dr, x, y, rx, ry, rng, farge):
-    pts = []
-    for i in range(9):
-        a = i / 9 * 2 * math.pi + rng.uniform(-0.15, 0.15)
-        k = rng.uniform(0.82, 1.08)
-        pts.append((x + math.cos(a) * rx * k, y + math.sin(a) * ry * k))
-    dr.polygon(pts, fill=L.STREK + (255,))
-    inn = [(x + (px - x) * 0.86, y + (py - y) * 0.86) for px, py in pts]
-    dr.polygon(inn, fill=farge + (255,))
-    lys = tuple(min(255, c + 28) for c in farge)
-    dr.ellipse([x - rx * 0.5, y - ry * 0.6, x + rx * 0.05, y - ry * 0.15], fill=lys + (255,))
-
-
-def pynt_hule(bilde, g, maske, bx, by, fro):
-    """Røtter som henger fra taket og småstein i jorda, bare pynt (ingen
-    kollisjon). Samme frø for alle fliser, så pynten blir lik der fliser
-    overlapper."""
-    rng = np.random.default_rng(fro)
-    hoyde, bredde = maske.shape
-    dr = ImageDraw.Draw(bilde)
-    pts = [p for b in g.biter for p in b]
-    x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts)
-    rotfarge = (96, 60, 28)
-    steinfarge = (104, 94, 84)
-    hopp_x = [b[0][0] for b in g.biter[1:]] + [b[-1][0] for b in g.biter[:-1]]
-    # Alle tilfeldige valg gjøres først, likt for alle fliser, så pynten
-    # blir den samme uansett hvilken flis som tegner den.
-    rotter, steiner = [], []
-    x = x0 + rng.uniform(100, 300)
-    while x < x1:
-        rotter.append((x, rng.uniform(30, 85), int(rng.integers(1 << 30))))
-        x += rng.uniform(180, 420)
-    x = x0 + rng.uniform(50, 200)
-    while x < x1:
-        for over in (False, True):
-            dy = rng.uniform(30, 160) if over else rng.uniform(35, 260)
-            rx = rng.uniform(12, 26)
-            steiner.append((x, over, dy, rx, rx * rng.uniform(0.55, 0.75), rng.uniform() < 0.8,
-                            int(rng.integers(1 << 30))))
-        x += rng.uniform(260, 600)
-    # røtter langs taket, ikke rett over et hopp
-    for x, lang, fro_r in rotter:
-        ty = g.tak_y(x)
-        lx, ly = x - bx, ty - by
-        if 0 <= lx < bredde and 12 <= ly < hoyde - 20 and maske[int(ly - 12), int(lx)] \
-                and not maske[int(ly + 20), int(lx)] and min(abs(x - h) for h in hopp_x) > 120:
-            _rot(dr, lx, ly - 12, lang, np.random.default_rng(fro_r), rotfarge)
-    # småstein: i gulvet like under overflaten og i taket like over
-    for x, over, dy, rx, ry, med, fro_s in steiner:
-        y = g.tak_y(x) - dy if over else g.gulv_y(x) + dy
-        lx, ly = x - bx, y - by
-        if med and rx + 16 <= lx < bredde - rx - 16 and ry + 16 <= ly < hoyde - ry - 16:
-            if maske[int(ly - ry - 14):int(ly + ry + 14), int(lx - rx - 14):int(lx + rx + 14)].all():
-                _stein(dr, lx, ly, rx, ry, np.random.default_rng(fro_s), steinfarge)
-
-
 def tegn_flis(bane, g, masser, origo, k, pad=400):
     """Bilde, maske og is-maske for flis k. Tegnes med `pad` px nabostein
     rundt, så skyggen er lik på begge sider av en flisegrense."""
     ox, oy = origo[k]
     bx, by = ox - pad, oy - pad
     bw, bh = W + 2 * pad, H + 2 * pad
-    felt, per = felt_for(masser, bx, by, bw, bh, 1000 * bane, rolig=g.hule is not None)
+    felt, per = felt_for(masser, bx, by, bw, bh, 1000 * bane)
     felt = np.minimum(felt, innenfor(origo, bx, by, bw, bh))
     ism = is_maske(g, per, bx, by, bw, bh) & (felt >= 0.5)
     bilde = L.mal(felt, 10 * bane + k)
     bilde = mal_is(bilde, felt, ism)
-    if g.hule is not None:
-        pynt_hule(bilde, g, felt >= 0.5, bx, by, 77 * bane)
     crop = (pad, pad, pad + W, pad + H)
     bilde = bilde.crop(crop)
     e = eier(origo)[k]
@@ -742,6 +678,21 @@ KAMERA_STOPP = 900
 MAL_FOR_SLUTT = 150
 
 
+def mork_linjer(g, origo):
+    """Lukket jordhule: mørke rektangler over og under hver flis (der den
+    dekker gulvet), så jorda ser ut til å fortsette. Spillenheter:
+    x0, y0, x1, y1."""
+    if g.hule is None:
+        return []
+    ut = ["    -- mørk jord over og under flisene (levelN.lua legger dem bak flisene)",
+          "    mork = {"]
+    for (ox, oy), (x0, x1) in zip(origo, g.dekning):
+        for y0, y1 in ((oy - 20000, oy + MARG + 30), (oy + H - MARG - 30, oy + H + 20000)):
+            ut.append("        { %d, %d, %d, %d }," % (2 * (x0 - 10), 2 * y0, 2 * (x1 + 10), 2 * y1))
+    ut.append("    },")
+    return ut
+
+
 def skriv_oppsett(bane, g, origo, teststart=None):
     """teststart: px før slutten av gulvet der marken skal starte (bare
     for testing, se lib/teststart.lua)."""
@@ -771,6 +722,7 @@ def skriv_oppsett(bane, g, origo, teststart=None):
                "    -- BARE FOR TESTING: banen flyttes så marken starter %d px før slutten." % teststart,
                "    teststart = { x = %d, y = %d }," % teststart_pos(g, slutt[0] - teststart),
                ]) + [
+               ] + mork_linjer(g, origo) + [
                "    bakgrunn = { rotasjon = %.2f, steg_x = %d, steg_y = %d }," % (
                    math.degrees(vinkel), round(1999 * math.cos(vinkel)), round(1999 * math.sin(vinkel))),
                "}", ""]
@@ -792,6 +744,10 @@ def sjekk(g):
         bort, ned = b[0] - a[0], b[1] - a[1]
         # maks-hoppet i bane 4 er 520 bort / 265 ned etter 30 graders tilløp
         vanske = bort / 520 * math.sqrt(265 / max(ned, 1))
+        if any(a == br[0] for br in g.broer):
+            print("  rotbro %d: %d px bort, %d px ned, helling %.0f grader"
+                  % (i, bort, ned, math.degrees(math.atan2(ned, bort))))
+            continue
         print("  hopp %d: %d px bort, %d px ned, tilløp %.0f grader, %.0f %% av maks-hoppet i bane 4"
               % (i, bort, ned, vinkel, vanske * 100))
         ok &= vanske <= 1.02 and ned > 0
@@ -818,6 +774,14 @@ def main():
         setattr(L, nokkel, verdi)
     alle, alle_frik = [], []
     for k in range(len(origo)):
+        if g.hule is not None:
+            bilde, gulvdel, takdel = J.tegn_flis(bane, g, origo, k, palett(bane), W, H, MARG)
+            bilde.save("level%d/%d.png" % (bane, k + 1), optimize=True)
+            former = J.kollisjon(gulvdel, takdel)
+            alle.append(former)
+            alle_frik.append([3] * len(former))
+            print("level%d/%d.png skrevet, %d kollisjonsklosser" % (bane, k + 1, len(former)))
+            continue
         bilde, maske, ism = tegn_flis(bane, g, masser, origo, k)
         bilde.save("level%d/%d.png" % (bane, k + 1), optimize=True)
         former = L.kollisjon(maske)

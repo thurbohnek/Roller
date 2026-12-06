@@ -24,5 +24,11 @@ return function( o )
 	n.dod = { x = o.dod.x - s.x, y = o.dod.y - s.y, rotasjon = o.dod.rotasjon }
 	n.mal2 = { x = o.mal2.x - s.x, y = o.mal2.y - s.y }
 	n.kamera = { x_maks = o.kamera.x_maks - s.x, y_maks = o.kamera.y_maks - s.y }
+	if o.mork then
+		n.mork = {}
+		for i, r in ipairs( o.mork ) do
+			n.mork[i] = { r[1] - s.x, r[2] - s.y, r[3] - s.x, r[4] - s.y }
+		end
+	end
 	return n
 end

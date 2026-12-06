@@ -14,6 +14,10 @@ local GGData = require( "lib.GGData" )
 local M = {}
 
 M.NYHETER = {
+	{ nr = 5, dato = "2026-12-06", linjer = {
+		"Level 5 rebuilt: you are now deep inside the earth, with dark cracks that go all the way down.",
+		"New in the cave: a big chamber with hanging roots, little drops, a steep slide and a root bridge.",
+	} },
 	{ nr = 4, dato = "2026-12-06", linjer = {
 		"Level 5 is now a real earth cave: a roof with hanging roots above you, solid ground below.",
 		"Jump the cracks in the floor, and watch out for sudden drops.",

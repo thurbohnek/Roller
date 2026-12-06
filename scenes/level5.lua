@@ -1160,6 +1160,16 @@ local weldJoint9 = physics.newJoint( "weld", knott9, del9, knott9.x, knott9.x )
                                                 firkant4.y = oppsett.fliser[4].y
                                                 physics.addBody(firkant4,"static", physicsData:get("4") )
                                                 firkant4.myName = "firkant4"   
+                                      -- Bane 5 som jordhule (2026-12-06) har en femte flis.
+                                      local     firkant5
+                                      if oppsett.fliser[5] then
+                                                firkant5 = display.newImageRect("level5/5.png", 7680,4702)
+                                                firkant5.x = oppsett.fliser[5].x
+                                                firkant5.y = oppsett.fliser[5].y
+                                                physics.addBody(firkant5,"static", physicsData:get("5") )
+                                                firkant5.myName = "firkant5"
+                                                firkant5.type = "firkant5"
+                                      end
                                                 
                                                 
 
@@ -1349,7 +1359,8 @@ if
     (event.object1.type == "del6" and event.object2.type == "firkant4") or
     (event.object1.type == "del7" and event.object2.type == "firkant4") or
     (event.object1.type == "del8" and event.object2.type == "firkant4") or
-    (event.object1.type == "del9" and event.object2.type == "firkant4") then
+    (event.object1.type == "del9" and event.object2.type == "firkant4") or
+    (event.object2.type == "firkant5" and string.sub( tostring( event.object1.type ), 1, 3 ) == "del") then
 
 
 
@@ -1965,10 +1976,18 @@ Runtime:addEventListener("collision", knekk)
     camera:add (background19,3,false)
     camera:add (background20,3,false)
     -----------------------------------
+    -- Jordhulen: mørk jord over og under flisene, bak dem (se
+    -- Util/baner/jordhule.py), så jorda ser ut til å fortsette.
+    for _, r in ipairs( oppsett.mork or {} ) do
+        local m = display.newRect( (r[1] + r[3]) / 2, (r[2] + r[4]) / 2, r[3] - r[1], r[4] - r[2] )
+        m:setFillColor( 14 / 255, 6 / 255, 1 / 255 )
+        camera:add( m, 1, false )
+    end
     camera:add (firkant1,1,false)
     camera:add (firkant2,1,false)
     camera:add (firkant3,1,false)
     camera:add (firkant4,1,false)
+    if firkant5 then camera:add (firkant5,1,false) end
     ----------------------------------
     camera:add (punkt,1,false)
     camera:add (del1,1,false)
@@ -2025,6 +2044,7 @@ require( "lib.banenummer" ).vis( 5 )
 -- ekte bakke-kunsten lå den 160 enheter OVER bakken på slutten av bane 1
 -- og 3, altså midt i der spilleren faktisk går).
 local flisene = { firkant1, firkant2, firkant3, firkant4 }
+if firkant5 then flisene[5] = firkant5 end
 local FALL_UNDER_FLIS = 600
 
 local function bunnlinjeVed( x )
@@ -2038,7 +2058,7 @@ local function bunnlinjeVed( x )
 end
 
 local baneVenstre = firkant1.x - firkant1.width
-local baneHoyre = firkant4.x + firkant4.width
+local baneHoyre = flisene[#flisene].x + flisene[#flisene].width
 local harFaltUtAvBanen = false
 
 sjekkUtenforBanen = function()
