@@ -448,7 +448,7 @@ def bane5(g):
     banen, gulvet går helt ned, sprekker man må hoppe over og to brå fall
     ned til en lavere hylle. Lettest av grottene: sprekkene er 70-100 %
     av maks-hoppet i bane 4."""
-    g.lukket_hule(170, drypp=(1700, 2700, 4300, 7200))
+    g.lukket_hule(250, drypp=(1700, 2700, 4300, 7200))
     g.bakke(1300, 28, bue=6)
     g.hopp(330, 230, "sprekk")
     g.bakke(1000, 18, bue=-6)
