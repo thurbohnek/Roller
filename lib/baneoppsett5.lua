@@ -3,10 +3,10 @@
 -- i spillenheter. Marken står som i alle baner i del1 = (0, 0).
 return {
     fliser = {
-        { x = 2800, y = 1273 },
-        { x = 7580, y = 3427 },
-        { x = 12680, y = 5723 },
-        { x = 17380, y = 7983 },
+        { x = 2800, y = 1315 },
+        { x = 7580, y = 3627 },
+        { x = 12680, y = 5919 },
+        { x = 18020, y = 8423 },
     },
     dod = { x = 8679, y = 5169, rotasjon = 24.07 },
     mal2 = { x = 17359, y = 8035 },

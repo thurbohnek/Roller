@@ -68,6 +68,7 @@ class Grotte:
         # Lukket hule (bane 5 fra 2026-12-05): gulvet går helt ned, taket
         # følger hele banen, og hopp blir sprekker med loddrette vegger.
         self.hule = None                         # (klaring, drypp-x-er) når på
+        self.kanter = []                         # toppen av hver fall-kant
 
     def punkt(self, x, y):
         self.x, self.y = x, y
@@ -94,6 +95,7 @@ class Grotte:
         """Brå kant ned til en lavere hylle i samme gulv (ingen sprekk)."""
         if tekst:
             self.merker.append((self.x + bort / 2, self.y - 120, tekst))
+        self.kanter.append((self.x, self.y))
         self.punkt(self.x + bort, self.y + ned)
 
     def lukket_hule(self, klaring, drypp=()):
@@ -110,9 +112,14 @@ class Grotte:
             x0, x1 = min(p[0] for p in pts) - 600, max(p[0] for p in pts) + 600
             xs = np.arange(x0, x1, 10.0)
             gy = np.array([self.gulv_y(x) for x in xs])
-            # høyeste gulv i [x-250, x+100], så hopp og fall får luft over seg
-            topp = np.array([gy[max(0, i - 25):i + 11].min() for i in range(len(xs))])
-            topp = nd.gaussian_filter1d(nd.minimum_filter1d(topp, 9), 14)
+            # Taket følger gulvet, men etter hver kant (sprekk eller fall)
+            # holdes det over kanten et stykke, så marken har luft i hoppet.
+            kanter = [b[-1] for b in self.biter[:-1]] + self.kanter
+            topp = gy.copy()
+            for kx, ky in kanter:
+                sel = (xs >= kx - 60) & (xs <= kx + 650)
+                topp[sel] = np.minimum(topp[sel], ky)
+            topp = nd.gaussian_filter1d(nd.minimum_filter1d(topp, 9), 6)
             self._tak = (xs, topp - klaring)
         xs, ty = self._tak
         return float(np.interp(x, xs, ty))
@@ -441,7 +448,7 @@ def bane5(g):
     banen, gulvet går helt ned, sprekker man må hoppe over og to brå fall
     ned til en lavere hylle. Lettest av grottene: sprekkene er 70-100 %
     av maks-hoppet i bane 4."""
-    g.lukket_hule(190, drypp=(1700, 2700, 4300, 7200))
+    g.lukket_hule(170, drypp=(1700, 2700, 4300, 7200))
     g.bakke(1300, 28, bue=6)
     g.hopp(330, 230, "sprekk")
     g.bakke(1000, 18, bue=-6)
