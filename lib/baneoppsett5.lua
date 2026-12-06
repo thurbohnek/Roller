@@ -12,8 +12,8 @@ return {
     dod = { x = 9010, y = 6018, rotasjon = 27.06 },
     mal2 = { x = 18020, y = 9539 },
     kamera = { x_maks = 16520, y_maks = 8874 },
-    -- BARE FOR TESTING: banen flyttes så marken starter 5850 px før slutten.
-    teststart = { x = 6620, y = 3911 },
+    -- BARE FOR TESTING: banen flyttes så marken starter 3300 px før slutten.
+    teststart = { x = 11720, y = 6472 },
     -- mørk jord over og under flisene (levelN.lua legger dem bak flisene)
     mork = {
         { -940, -41176, 4220, -996 },
