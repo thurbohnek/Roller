@@ -3,13 +3,13 @@
 -- i spillenheter. Marken står som i alle baner i del1 = (0, 0).
 return {
     fliser = {
-        { x = 2800, y = 1911 },
-        { x = 9660, y = 3647 },
-        { x = 13720, y = 7053 },
-        { x = 20580, y = 8585 },
+        { x = 2800, y = 1053 },
+        { x = 7420, y = 3155 },
+        { x = 11800, y = 5185 },
+        { x = 15860, y = 7015 },
     },
-    dod = { x = 10810, y = 6023, rotasjon = 23.41 },
-    mal2 = { x = 21620, y = 9599 },
-    kamera = { x_maks = 20120, y_maks = 8891 },
-    bakgrunn = { rotasjon = 23.94, steg_x = 1827, steg_y = 811 },
+    dod = { x = 8679, y = 5169, rotasjon = 24.07 },
+    mal2 = { x = 17359, y = 8035 },
+    kamera = { x_maks = 15859, y_maks = 7449 },
+    bakgrunn = { rotasjon = 24.84, steg_x = 1814, steg_y = 840 },
 }

@@ -1343,3 +1343,35 @@ slik det var før redesignet (commit 8e499d0, grenen
 Videre arbeid: bygge på hans egne tegninger og hans bevegelse, og gjøre
 spillet så jevnt som mulig.
 
+
+## Bane 5 som lukket jordhule (2026-12-06)
+
+Mathias ville at hulen skulle føles jordete, som en hule marken drar ned
+i, ikke svevende plattformer, med sprekker og fall man må hoppe over.
+`Util/baner/hule.py` har fått en hule-modus som bane 5 bruker
+(`g.lukket_hule(klaring, drypp)` øverst i `bane5()`):
+
+- **Gulvet går helt ned** (`UNDER_HULE` = 450 px under rulleflata, under
+  skjermkanten), og der det er et hopp, slutter gulvet med en loddrett,
+  litt ujevn vegg. Hoppene blir da sprekker som går ned i mørket, og de
+  utvider seg nedover, så marken ikke kiler seg fast.
+- **Taket går over hele banen** (`hultak`), `klaring` px over det høyeste
+  gulvet like bak (`tak_y`, vindu x-250..x+100, glattet), så det er plass
+  over hopp og fall. Taket har `OVER_HULE` = 230 px stein over seg i
+  flisene.
+- **`g.fall(ned)`** er en brå kant ned til en lavere hylle i samme gulv
+  (ingen sprekk).
+- **Pynt** (`pynt_hule`): røtter som henger fra taket (ikke rett over et
+  hopp) og småstein i jorda. Bare tegnet, ingen kollisjon. Alle tilfeldige
+  valg gjøres likt for alle fliser.
+- `scenes/level5.lua` gir hulebakgrunnen et brunt jordskjær
+  (`setFillColor( 1, 0.82, 0.62 )`).
+- Bane 6-9 er uendret (uten hule-modus).
+
+| Bane 5 | Bort | Ned | Av maks-hoppet |
+|---|---|---|---|
+| Sprekk 1 | 330 | 230 | 68 % |
+| Fall 1 | - | 180 | - |
+| Sprekk 2 | 420 | 250 | 83 % |
+| Fall 2 | - | 200 | - |
+| Maks-hopp | 500 | 265 | 96 % |

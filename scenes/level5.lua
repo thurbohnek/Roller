@@ -16,6 +16,11 @@ local scaleFactor = 1.0
 -- langs grotta. Posisjonene til flisene, dod og mal2 kommer fra
 -- lib/baneoppsett5.lua, som genereres sammen med bildene.
 local physicsData = (require "lib.shapedefs5").physicsData(scaleFactor)
+-- Bane 5 er en lukket jordhule (2026-12-05): hulebakgrunnen til Mathias får
+-- et brunt jordskjær her, og blir gråere i banene lenger ned.
+local function jordskjaer( bilde )
+    bilde:setFillColor( 1, 0.82, 0.62 )
+end
 local oppsett = require( "lib.teststart" )( require "lib.baneoppsett5" )
 local centerX = display.contentCenterX
 local centerY = display.contentCenterY
@@ -238,6 +243,7 @@ timer.performWithDelay(3000, hent, 1)
     -- Bane 5: bakgrunnen ligger langs linja fra spawn til målet, ikke langs
     -- 31,48 grader som i de andre banene (se lib/baneoppsett5.lua).
     local background = display.newImageRect( "background/1dirt1.png", 1920*40, 1080*5 )
+    jordskjaer( background )
     background.anchorX = 0.5
     background.anchorY = 0.5
     background.x = bredde-bredde-bredde
@@ -247,6 +253,9 @@ timer.performWithDelay(3000, hent, 1)
 
 
     local background1 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+
+    jordskjaer( background1 )
     background1.anchorX = 1
     background1.anchorY = 0.5
     background1.x = bredde-bredde
@@ -255,6 +264,8 @@ timer.performWithDelay(3000, hent, 1)
     background1.alpha = 1
 
     local background2 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background2 )
     background2.anchorX = 1
     background2.anchorY = 0.5
     background2.x = background1.x+ justerside  
@@ -263,6 +274,8 @@ timer.performWithDelay(3000, hent, 1)
     background2.alpha = 1
 
     local background3 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background3 )
     background3.anchorX = 1
     background3.anchorY = 0.5
     background3.x = background2.x+ justerside
@@ -271,6 +284,8 @@ timer.performWithDelay(3000, hent, 1)
     background3.alpha = 1
 
     local background4 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background4 )
     background4.anchorX = 1
     background4.anchorY = 0.5
     background4.x = background3.x+ justerside
@@ -279,6 +294,8 @@ timer.performWithDelay(3000, hent, 1)
     background4.alpha = 1
 
     local background5 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background5 )
     background5.anchorX = 1
     background5.anchorY = 0.5
     background5.x = background4.x+ justerside
@@ -287,6 +304,8 @@ timer.performWithDelay(3000, hent, 1)
     background5.alpha = 1
 
     local background6 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background6 )
     background6.anchorX = 1
     background6.anchorY = 0.5
     background6.x = background5.x+ justerside
@@ -295,6 +314,8 @@ timer.performWithDelay(3000, hent, 1)
     background6.alpha = 1
 
     local background7 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background7 )
     background7.anchorX = 1
     background7.anchorY = 0.5
     background7.x = background6.x+ justerside
@@ -303,6 +324,8 @@ timer.performWithDelay(3000, hent, 1)
     background7.alpha = 1
 
     local background8 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background8 )
     background8.anchorX = 1
     background8.anchorY = 0.5
     background8.x = background7.x+ justerside
@@ -311,6 +334,8 @@ timer.performWithDelay(3000, hent, 1)
     background8.alpha = 1
 
     local background9 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background9 )
     background9.anchorX = 1
     background9.anchorY = 0.5
     background9.x = background8.x+ justerside
@@ -319,6 +344,8 @@ timer.performWithDelay(3000, hent, 1)
     background9.alpha = 1
 
     local background10 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background10 )
     background10.anchorX = 1
     background10.anchorY = 0.5
     background10.x = background9.x+ justerside
@@ -328,6 +355,9 @@ timer.performWithDelay(3000, hent, 1)
 
 
     local background11 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+
+    jordskjaer( background11 )
     background11.anchorX = 1
     background11.anchorY = 0.5
     background11.x = background10.x+ justerside
@@ -336,6 +366,8 @@ timer.performWithDelay(3000, hent, 1)
     background11.alpha = 1
 
     local background12 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background12 )
     background12.anchorX = 1
     background12.anchorY = 0.5
     background12.x = background11.x+ justerside
@@ -344,6 +376,8 @@ timer.performWithDelay(3000, hent, 1)
     background12.alpha = 1
 
     local background13 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background13 )
     background13.anchorX = 1
     background13.anchorY = 0.5
     background13.x = background12.x+ justerside
@@ -352,6 +386,8 @@ timer.performWithDelay(3000, hent, 1)
     background13.alpha = 1
 
     local background14 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background14 )
     background14.anchorX = 1
     background14.anchorY = 0.5
     background14.x = background13.x+ justerside
@@ -360,6 +396,8 @@ timer.performWithDelay(3000, hent, 1)
     background14.alpha = 1
 
     local background15 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background15 )
     background15.anchorX = 1
     background15.anchorY = 0.5
     background15.x = background14.x+ justerside
@@ -368,6 +406,8 @@ timer.performWithDelay(3000, hent, 1)
     background15.alpha = 1
 
     local background16 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background16 )
     background16.anchorX = 1
     background16.anchorY = 0.5
     background16.x = background15.x+ justerside
@@ -376,6 +416,8 @@ timer.performWithDelay(3000, hent, 1)
     background16.alpha = 1
 
     local background17 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background17 )
     background17.anchorX = 1
     background17.anchorY = 0.5
     background17.x = background16.x+ justerside
@@ -384,6 +426,8 @@ timer.performWithDelay(3000, hent, 1)
     background17.alpha = 1
 
     local background18 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background18 )
     background18.anchorX = 1
     background18.anchorY = 0.5
     background18.x = background17.x+ justerside
@@ -392,6 +436,8 @@ timer.performWithDelay(3000, hent, 1)
     background18.alpha = 1
 
     local background19 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background19 )
     background19.anchorX = 1
     background19.anchorY = 0.5
     background19.x = background18.x+ justerside
@@ -400,6 +446,8 @@ timer.performWithDelay(3000, hent, 1)
     background19.alpha = 1
 
     local background20 = display.newImageRect( "background/1back_cave.png", 2000, 6000 )
+
+    jordskjaer( background20 )
     background20.anchorX = 1
     background20.anchorY = 0.5
     background20.x = background19.x+ justerside
@@ -409,6 +457,8 @@ timer.performWithDelay(3000, hent, 1)
    ------
 
     local background1a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background1a )
     background1a.anchorX = 1
     background1a.anchorY = 0.5
     background1a.x = bredde-bredde
@@ -417,6 +467,8 @@ timer.performWithDelay(3000, hent, 1)
     background1a.alpha = 1
 
     local background2a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background2a )
     background2a.anchorX = 1
     background2a.anchorY = 0.5
     background2a.x = background1a.x+ justerside  
@@ -425,6 +477,8 @@ timer.performWithDelay(3000, hent, 1)
     background2a.alpha = 1
 
     local background3a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background3a )
     background3a.anchorX = 1
     background3a.anchorY = 0.5
     background3a.x = background2a.x+ justerside
@@ -433,6 +487,8 @@ timer.performWithDelay(3000, hent, 1)
     background3a.alpha = 1
 
     local background4a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background4a )
     background4a.anchorX = 1
     background4a.anchorY = 0.5
     background4a.x = background3a.x+ justerside
@@ -441,6 +497,8 @@ timer.performWithDelay(3000, hent, 1)
     background4a.alpha = 1
 
     local background5a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background5a )
     background5a.anchorX = 1
     background5a.anchorY = 0.5
     background5a.x = background4a.x+ justerside
@@ -449,6 +507,8 @@ timer.performWithDelay(3000, hent, 1)
     background5a.alpha = 1
 
     local background6a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background6a )
     background6a.anchorX = 1
     background6a.anchorY = 0.5
     background6a.x = background5a.x+ justerside
@@ -457,6 +517,8 @@ timer.performWithDelay(3000, hent, 1)
     background6a.alpha = 1
 
     local background7a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background7a )
     background7a.anchorX = 1
     background7a.anchorY = 0.5
     background7a.x = background6a.x+ justerside
@@ -465,6 +527,8 @@ timer.performWithDelay(3000, hent, 1)
     background7a.alpha = 1
 
     local background8a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background8a )
     background8a.anchorX = 1
     background8a.anchorY = 0.5
     background8a.x = background7a.x+ justerside
@@ -473,6 +537,8 @@ timer.performWithDelay(3000, hent, 1)
     background8a.alpha = 1
 
     local background9a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background9a )
     background9a.anchorX = 1
     background9a.anchorY = 0.5
     background9a.x = background8a.x+ justerside
@@ -481,6 +547,8 @@ timer.performWithDelay(3000, hent, 1)
     background9a.alpha = 1
 
     local background10a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background10a )
     background10a.anchorX = 1
     background10a.anchorY = 0.5
     background10a.x = background9a.x+ justerside
@@ -490,6 +558,9 @@ timer.performWithDelay(3000, hent, 1)
 
 
     local background11a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+
+    jordskjaer( background11a )
     background11a.anchorX = 1
     background11a.anchorY = 0.5
     background11a.x = background10a.x+ justerside
@@ -498,6 +569,8 @@ timer.performWithDelay(3000, hent, 1)
     background11a.alpha = 1
 
     local background12a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background12a )
     background12a.anchorX = 1
     background12a.anchorY = 0.5
     background12a.x = background11a.x+ justerside
@@ -506,6 +579,8 @@ timer.performWithDelay(3000, hent, 1)
     background12a.alpha = 1
 
     local background13a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background13a )
     background13a.anchorX = 1
     background13a.anchorY = 0.5
     background13a.x = background12a.x+ justerside
@@ -514,6 +589,8 @@ timer.performWithDelay(3000, hent, 1)
     background13a.alpha = 1
 
     local background14a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background14a )
     background14a.anchorX = 1
     background14a.anchorY = 0.5
     background14a.x = background13a.x+ justerside
@@ -522,6 +599,8 @@ timer.performWithDelay(3000, hent, 1)
     background14a.alpha = 1
 
     local background15a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background15a )
     background15a.anchorX = 1
     background15a.anchorY = 0.5
     background15a.x = background14a.x+ justerside
@@ -530,6 +609,8 @@ timer.performWithDelay(3000, hent, 1)
     background15a.alpha = 1
 
     local background16a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background16a )
     background16a.anchorX = 1
     background16a.anchorY = 0.5
     background16a.x = background15a.x+ justerside
@@ -538,6 +619,8 @@ timer.performWithDelay(3000, hent, 1)
     background16a.alpha = 1
 
     local background17a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background17a )
     background17a.anchorX = 1
     background17a.anchorY = 0.5
     background17a.x = background16a.x+ justerside
@@ -546,6 +629,8 @@ timer.performWithDelay(3000, hent, 1)
     background17a.alpha = 1
 
     local background18a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background18a )
     background18a.anchorX = 1
     background18a.anchorY = 0.5
     background18a.x = background17a.x+ justerside
@@ -554,6 +639,8 @@ timer.performWithDelay(3000, hent, 1)
     background18a.alpha = 1
 
     local background19a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background19a )
     background19a.anchorX = 1
     background19a.anchorY = 0.5
     background19a.x = background18a.x+ justerside
@@ -562,6 +649,8 @@ timer.performWithDelay(3000, hent, 1)
     background19a.alpha = 1
 
     local background20a = display.newImageRect( "background/1back_cave1.png", 2000, 6000 )
+
+    jordskjaer( background20a )
     background20a.anchorX = 1
     background20a.anchorY = 0.5
     background20a.x = background19a.x+ justerside
@@ -572,6 +661,8 @@ timer.performWithDelay(3000, hent, 1)
     -------
 
     local background1b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background1b )
     background1b.anchorX = 1
     background1b.anchorY = 0.5
     background1b.x = bredde-bredde
@@ -580,6 +671,8 @@ timer.performWithDelay(3000, hent, 1)
     background1b.alpha = 1
 
     local background2b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background2b )
     background2b.anchorX = 1
     background2b.anchorY = 0.5
     background2b.x = background1b.x+ justerside  
@@ -588,6 +681,8 @@ timer.performWithDelay(3000, hent, 1)
     background2b.alpha = 1
 
     local background3b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background3b )
     background3b.anchorX = 1
     background3b.anchorY = 0.5
     background3b.x = background2b.x+ justerside
@@ -596,6 +691,8 @@ timer.performWithDelay(3000, hent, 1)
     background3b.alpha = 1
 
     local background4b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background4b )
     background4b.anchorX = 1
     background4b.anchorY = 0.5
     background4b.x = background3b.x+ justerside
@@ -604,6 +701,8 @@ timer.performWithDelay(3000, hent, 1)
     background4b.alpha = 1
 
     local background5b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background5b )
     background5b.anchorX = 1
     background5b.anchorY = 0.5
     background5b.x = background4b.x+ justerside
@@ -612,6 +711,8 @@ timer.performWithDelay(3000, hent, 1)
     background5b.alpha = 1
 
     local background6b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background6b )
     background6b.anchorX = 1
     background6b.anchorY = 0.5
     background6b.x = background5b.x+ justerside
@@ -620,6 +721,8 @@ timer.performWithDelay(3000, hent, 1)
     background6b.alpha = 1
 
     local background7b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background7b )
     background7b.anchorX = 1
     background7b.anchorY = 0.5
     background7b.x = background6b.x+ justerside
@@ -628,6 +731,8 @@ timer.performWithDelay(3000, hent, 1)
     background7b.alpha = 1
 
     local background8b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background8b )
     background8b.anchorX = 1
     background8b.anchorY = 0.5
     background8b.x = background7b.x+ justerside
@@ -636,6 +741,8 @@ timer.performWithDelay(3000, hent, 1)
     background8b.alpha = 1
 
     local background9b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background9b )
     background9b.anchorX = 1
     background9b.anchorY = 0.5
     background9b.x = background8b.x+ justerside
@@ -644,6 +751,8 @@ timer.performWithDelay(3000, hent, 1)
     background9b.alpha = 1
 
     local background10b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background10b )
     background10b.anchorX = 1
     background10b.anchorY = 0.5
     background10b.x = background9b.x+ justerside
@@ -653,6 +762,9 @@ timer.performWithDelay(3000, hent, 1)
 
 
     local background11b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+
+    jordskjaer( background11b )
     background11b.anchorX = 1
     background11b.anchorY = 0.5
     background11b.x = background10b.x+ justerside
@@ -661,6 +773,8 @@ timer.performWithDelay(3000, hent, 1)
     background11b.alpha = 1
 
     local background12b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background12b )
     background12b.anchorX = 1
     background12b.anchorY = 0.5
     background12b.x = background11b.x+ justerside
@@ -669,6 +783,8 @@ timer.performWithDelay(3000, hent, 1)
     background12b.alpha = 1
 
     local background13b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background13b )
     background13b.anchorX = 1
     background13b.anchorY = 0.5
     background13b.x = background12b.x+ justerside
@@ -677,6 +793,8 @@ timer.performWithDelay(3000, hent, 1)
     background13b.alpha = 1
 
     local background14b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background14b )
     background14b.anchorX = 1
     background14b.anchorY = 0.5
     background14b.x = background13b.x+ justerside
@@ -685,6 +803,8 @@ timer.performWithDelay(3000, hent, 1)
     background14b.alpha = 1
 
     local background15b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background15b )
     background15b.anchorX = 1
     background15b.anchorY = 0.5
     background15b.x = background14b.x+ justerside
@@ -693,6 +813,8 @@ timer.performWithDelay(3000, hent, 1)
     background15b.alpha = 1
 
     local background16b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background16b )
     background16b.anchorX = 1
     background16b.anchorY = 0.5
     background16b.x = background15b.x+ justerside
@@ -701,6 +823,8 @@ timer.performWithDelay(3000, hent, 1)
     background16b.alpha = 1
 
     local background17b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background17b )
     background17b.anchorX = 1
     background17b.anchorY = 0.5
     background17b.x = background16b.x+ justerside
@@ -709,6 +833,8 @@ timer.performWithDelay(3000, hent, 1)
     background17b.alpha = 1
 
     local background18b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background18b )
     background18b.anchorX = 1
     background18b.anchorY = 0.5
     background18b.x = background17b.x+ justerside
@@ -717,6 +843,8 @@ timer.performWithDelay(3000, hent, 1)
     background18b.alpha = 1
 
     local background19b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background19b )
     background19b.anchorX = 1
     background19b.anchorY = 0.5
     background19b.x = background18b.x+ justerside
@@ -725,6 +853,8 @@ timer.performWithDelay(3000, hent, 1)
     background19b.alpha = 1
 
     local background20b = display.newImageRect( "background/1back_cave2.png", 2000, 6000 )
+
+    jordskjaer( background20b )
     background20b.anchorX = 1
     background20b.anchorY = 0.5
     background20b.x = background19b.x+ justerside
